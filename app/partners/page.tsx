@@ -167,14 +167,7 @@ export default function PartnersPage() {
               <div className={`h-2 ${partner.type === "testing" ? "bg-red-500" : "bg-primary"}`}></div>
               <div className="p-6">
                 <div className="flex justify-between items-start mb-4">
-                  <div className="relative h-16 w-40">
-                    <Image
-                      src={partner.logo || `/placeholder.svg?height=80&width=200&text=${partner.name}`}
-                      alt={`${partner.name} logo`}
-                      fill
-                      className="object-contain"
-                    />
-                  </div>
+              
                   <span
                     className={`text-xs font-medium px-2 py-1 rounded-full ${
                       partner.type === "testing" ? "bg-red-100 text-red-800" : "bg-blue-100 text-blue-800"

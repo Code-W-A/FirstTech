@@ -31,7 +31,7 @@ export default function NewsPage() {
       excerpt:
         'F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span> introduces a new product line of emergency showers from BROEN LAB, designed for laboratory and industrial safety applications.',
       category: "Product Launch",
-      image: "/images/hero-industrial.png",
+      image: "/images/news-product-launch.png",
     },
     {
       id: 3,
@@ -43,7 +43,7 @@ export default function NewsPage() {
       excerpt:
         "Join our technical seminar on advanced cable monitoring systems featuring the latest technologies from AP SENSING.",
       category: "Event",
-      image: "/images/hero-industrial.png",
+      image: "/images/news-seminar.png",
     },
     {
       id: 4,
@@ -56,7 +56,7 @@ export default function NewsPage() {
       excerpt:
         "We are excited to announce the expansion of our operations to Eastern Europe, with new offices opening in Poland and Hungary.",
       category: "Company News",
-      image: "/images/hero-industrial.png",
+      image: "/images/news-expansion.png",
     },
     {
       id: 5,
@@ -68,7 +68,7 @@ export default function NewsPage() {
       excerpt:
         "In this industry insights article, we explore the future of industrial valve technology and the innovations that are shaping the industry.",
       category: "Industry Insights",
-      image: "/images/hero-industrial.png",
+      image: "/images/news-insights.png",
     },
     {
       id: 6,
@@ -80,7 +80,7 @@ export default function NewsPage() {
       excerpt:
         "This case study examines how F1RSTtech implemented advanced testing solutions for a major power utility company, resulting in improved reliability and efficiency.",
       category: "Case Study",
-      image: "/images/hero-industrial.png",
+      image: "/images/news-case-study.png",
     },
   ]
 

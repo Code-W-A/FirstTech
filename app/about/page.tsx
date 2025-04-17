@@ -229,64 +229,7 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* Global Presence - Modern split layout with consistent colors */}
-          <div className="mb-24">
-            <div className="flex items-center mb-12">
-              <div className="h-10 w-1.5 bg-primary rounded-full mr-4"></div>
-              <h2 className="text-3xl font-bold">Global Presence</h2>
-            </div>
-
-            <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
-              <div className="grid md:grid-cols-2">
-                <div className="relative h-96 md:h-auto">
-                  <Image src="/images/news-expansion.png" alt="F1RSTtech Global Map" fill className="object-cover" />
-                  <div className="absolute inset-0 bg-gradient-to-r from-primary/60 to-transparent md:hidden"></div>
-                </div>
-
-                <div className="p-8 md:p-12 flex flex-col justify-center">
-                  <h3 className="text-2xl font-bold mb-6">Worldwide Operations</h3>
-                  <p className="text-lg text-gray-700 mb-8">
-                    F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span> has
-                    established a strong global presence, serving customers across Europe, Asia, and the Middle East
-                    with reliable industrial solutions.
-                  </p>
-
-                  <div className="space-y-4">
-                    {[
-                      {
-                        title: "European Market",
-                        description: "Strong presence in Eastern and Central Europe",
-                        color: "bg-primary",
-                      },
-                      {
-                        title: "Asian Expansion",
-                        description: "Growing network in Southeast Asia and Middle East",
-                        color: "bg-primary",
-                      },
-                      {
-                        title: "International Partnerships",
-                        description: "Strategic alliances with global manufacturers",
-                        color: "bg-red-500",
-                      },
-                      {
-                        title: "Local Support",
-                        description: "Regional offices providing localized customer service",
-                        color: "bg-red-500",
-                      },
-                    ].map((item, index) => (
-                      <div key={index} className="flex items-start gap-4">
-                        <div className={`${item.color} w-2 h-full rounded-full flex-shrink-0 mt-1`}></div>
-                        <div>
-                          <h4 className="font-bold text-gray-900">{item.title}</h4>
-                          <p className="text-gray-600">{item.description}</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+  
 
           {/* Leadership Team - Modern profile cards with consistent colors */}
           <div id="leadership" className="mb-24 scroll-mt-24">
