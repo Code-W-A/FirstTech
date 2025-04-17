@@ -9,13 +9,15 @@ import { useState } from "react"
 export default function PartnersPage() {
   const [activeTab, setActiveTab] = useState("all")
 
-  const partners = [
+  // Testing & Monitoring partners with their products
+  const testingPartners = [
     {
       name: "OMICRON",
       category: "HV Testing Equipments",
       description: "Leading provider of testing solutions for electrical power systems",
       logo: "/placeholder.svg?height=80&width=200&text=OMICRON",
       type: "testing",
+      productLink: "/products/omicron",
     },
     {
       name: "EAGLE EYE",
@@ -23,6 +25,7 @@ export default function PartnersPage() {
       description: "Advanced battery testing and monitoring solutions for critical power applications",
       logo: "/placeholder.svg?height=80&width=200&text=EAGLE+EYE",
       type: "testing",
+      productLink: "/products/eagle-eye",
     },
     {
       name: "ELABO",
@@ -30,6 +33,7 @@ export default function PartnersPage() {
       description: "Ergonomic and customizable working stations for industrial environments",
       logo: "/placeholder.svg?height=80&width=200&text=ELABO",
       type: "testing",
+      productLink: "/products/elabo",
     },
     {
       name: "INEPRO",
@@ -37,6 +41,7 @@ export default function PartnersPage() {
       description: "Comprehensive metering solutions for energy management",
       logo: "/placeholder.svg?height=80&width=200&text=INEPRO",
       type: "testing",
+      productLink: "/products/inepro",
     },
     {
       name: "AP SENSING",
@@ -44,6 +49,7 @@ export default function PartnersPage() {
       description: "Fiber optic sensing solutions for temperature and acoustic monitoring",
       logo: "/placeholder.svg?height=80&width=200&text=AP+SENSING",
       type: "testing",
+      productLink: "/products/ap-sensing",
     },
     {
       name: "B2",
@@ -51,13 +57,19 @@ export default function PartnersPage() {
       description: "Very low frequency testing equipment for medium voltage cables",
       logo: "/placeholder.svg?height=80&width=200&text=B2",
       type: "testing",
+      productLink: "/products/b2",
     },
+  ]
+
+  // Industrial Valves partners with their products
+  const valvesPartners = [
     {
       name: "BROEN",
       category: "On-Off Ball Valves",
       description: "High-quality ball valves for various industrial applications",
       logo: "/placeholder.svg?height=80&width=200&text=BROEN",
       type: "valves",
+      productLink: "/products/broen",
     },
     {
       name: "TOSACA",
@@ -65,6 +77,7 @@ export default function PartnersPage() {
       description: "Safety valves designed for pressure relief in critical systems",
       logo: "/placeholder.svg?height=80&width=200&text=TOSACA",
       type: "valves",
+      productLink: "/products/tosaca",
     },
     {
       name: "ADCA",
@@ -72,6 +85,7 @@ export default function PartnersPage() {
       description: "Specialized solutions for steam systems and applications",
       logo: "/placeholder.svg?height=80&width=200&text=ADCA",
       type: "valves",
+      productLink: "/products/adca",
     },
     {
       name: "LDM",
@@ -79,6 +93,7 @@ export default function PartnersPage() {
       description: "Precision control valves for industrial process control",
       logo: "/placeholder.svg?height=80&width=200&text=LDM",
       type: "valves",
+      productLink: "/products/ldm",
     },
     {
       name: "ATAGOR",
@@ -86,6 +101,7 @@ export default function PartnersPage() {
       description: "Specialized solutions for corrosion prevention in industrial systems",
       logo: "/placeholder.svg?height=80&width=200&text=ATAGOR",
       type: "valves",
+      productLink: "/products/atagor",
     },
     {
       name: "BROEN LAB",
@@ -93,6 +109,7 @@ export default function PartnersPage() {
       description: "Safety showers and eyewash stations for laboratory environments",
       logo: "/placeholder.svg?height=80&width=200&text=BROEN+LAB",
       type: "valves",
+      productLink: "/products/broen-lab",
     },
     {
       name: "DENZ",
@@ -100,6 +117,7 @@ export default function PartnersPage() {
       description: "Specialized valves for water and waste management systems",
       logo: "/placeholder.svg?height=80&width=200&text=DENZ",
       type: "valves",
+      productLink: "/products/denz",
     },
     {
       name: "FLOW-MON",
@@ -107,11 +125,16 @@ export default function PartnersPage() {
       description: "Visual and electronic flow indicators for process monitoring",
       logo: "/placeholder.svg?height=80&width=200&text=FLOW-MON",
       type: "valves",
+      productLink: "/products/flow-mon",
     },
   ]
 
+  // Combine all partners
+  const allPartners = [...testingPartners, ...valvesPartners]
+
   // Filter partners based on active tab
-  const filteredPartners = activeTab === "all" ? partners : partners.filter((partner) => partner.type === activeTab)
+  const filteredPartners =
+    activeTab === "all" ? allPartners : activeTab === "testing" ? testingPartners : valvesPartners
 
   return (
     <div className="py-12 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
@@ -167,7 +190,16 @@ export default function PartnersPage() {
               <div className={`h-2 ${partner.type === "testing" ? "bg-red-500" : "bg-primary"}`}></div>
               <div className="p-6">
                 <div className="flex justify-between items-start mb-4">
-              
+                  <div className="relative h-16 w-40">
+                    <Image
+                      src={
+                        partner.logo || `/placeholder.svg?height=80&width=200&text=${encodeURIComponent(partner.name)}`
+                      }
+                      alt={`${partner.name} logo`}
+                      fill
+                      className="object-contain"
+                    />
+                  </div>
                   <span
                     className={`text-xs font-medium px-2 py-1 rounded-full ${
                       partner.type === "testing" ? "bg-red-100 text-red-800" : "bg-blue-100 text-blue-800"
@@ -183,7 +215,7 @@ export default function PartnersPage() {
 
                 <div className="flex justify-between items-center">
                   <Link
-                    href={`/products/${partner.name.toLowerCase().replace(/\s+/g, "-")}`}
+                    href={partner.productLink}
                     className="text-sm font-medium text-primary hover:text-primary/80 flex items-center"
                   >
                     View Products

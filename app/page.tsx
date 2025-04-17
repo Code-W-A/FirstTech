@@ -61,7 +61,7 @@ export default function Home() {
       excerpt:
         'F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span> introduces a new product line of emergency showers from BROEN LAB, designed for laboratory and industrial safety applications.',
       category: "Product Launch",
-      image: "/images/news-product-launch.png",
+      image: "/images/news-partnership.png",
     },
     {
       id: 3,
@@ -70,7 +70,7 @@ export default function Home() {
       excerpt:
         "Join our technical seminar on advanced cable monitoring systems featuring the latest technologies from AP SENSING.",
       category: "Event",
-      image: "/images/news-seminar.png",
+      image: "/images/news-partnership.png",
     },
   ]
 

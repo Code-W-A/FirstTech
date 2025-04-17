@@ -2,7 +2,6 @@ import { notFound } from "next/navigation"
 import ContactButton from "@/components/contact-button"
 import PDFLink from "@/components/pdf-link"
 import Link from "next/link"
-import Image from "next/image"
 import { ArrowLeft, CheckCircle, Download, FileText } from "lucide-react"
 
 // This would typically come from a database or CMS
@@ -432,23 +431,13 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
           </div>
 
           <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
-            <div className="grid md:grid-cols-2 gap-8 items-center mb-6">
-              <div>
-                <p className="text-lg">{product.description}</p>
-                <p className="mt-6">
-                  For more detailed information about {product.name} products and their applications, please contact our
-                  technical team. We can provide you with comprehensive product documentation, technical specifications,
-                  and customized solutions based on your specific requirements.
-                </p>
-              </div>
-              <div className="relative h-64 rounded-lg overflow-hidden">
-                <Image
-                  src={product.image || "/placeholder.svg"}
-                  alt={`${product.name} products`}
-                  fill
-                  className="object-cover"
-                />
-              </div>
+            <div className="mb-6">
+              <p className="text-lg">{product.description}</p>
+              <p className="mt-6">
+                For more detailed information about {product.name} products and their applications, please contact our
+                technical team. We can provide you with comprehensive product documentation, technical specifications,
+                and customized solutions based on your specific requirements.
+              </p>
             </div>
           </div>
 

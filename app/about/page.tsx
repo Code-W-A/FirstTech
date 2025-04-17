@@ -229,8 +229,6 @@ export default function AboutPage() {
             </div>
           </div>
 
-  
-
           {/* Leadership Team - Modern profile cards with consistent colors */}
           <div id="leadership" className="mb-24 scroll-mt-24">
             <div className="flex items-center mb-12">
