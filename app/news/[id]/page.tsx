@@ -2,7 +2,7 @@
 import Link from "next/link"
 import Image from "next/image"
 import { useParams, notFound } from "next/navigation"
-import { ArrowLeft, Calendar, Clock, Share2, ChevronRight } from "lucide-react"
+import { ArrowLeft, Calendar, Clock, ChevronRight } from "lucide-react"
 
 export default function NewsArticlePage() {
   const params = useParams()
@@ -151,8 +151,6 @@ export default function NewsArticlePage() {
           {/* Article Content */}
           <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 md:p-8 mb-12">
             <div className="prose prose-lg max-w-none" dangerouslySetInnerHTML={{ __html: article.content }}></div>
-
-     
           </div>
 
           {/* Related Articles */}

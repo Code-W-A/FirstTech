@@ -17,96 +17,22 @@ export default function Footer() {
               Providing industrial equipment solutions since 2000. Specializing in HV/MV/LV Testing & Monitoring Systems
               and Industrial Valves.
             </p>
-            <div className="flex space-x-4 mt-6">
-              <a href="#" className="text-gray-400 hover:text-white">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="h-5 w-5"
-                >
-                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                </svg>
-              </a>
-              <a href="#" className="text-gray-400 hover:text-white">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="h-5 w-5"
-                >
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                  <rect x="2" y="9" width="4" height="12"></rect>
-                  <circle cx="4" cy="4" r="2"></circle>
-                </svg>
-              </a>
-            </div>
           </div>
           <div>
             <h3 className="text-lg font-semibold text-white mb-4">Quick Links</h3>
             <nav className="flex flex-col space-y-2">
-              <a
-                href="#"
-                onClick={(e) => {
-                  e.preventDefault()
-                  document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })
-                }}
-                className="hover:text-white"
-              >
+              <Link href="/" className="hover:text-white">
+                Home
+              </Link>
+              <Link href="/about" className="hover:text-white">
                 About Us
-              </a>
-              <a
-                href="#"
-                onClick={(e) => {
-                  e.preventDefault()
-                  document.getElementById("testing-section")?.scrollIntoView({ behavior: "smooth" })
-                }}
-                className="hover:text-white"
-              >
-                Testing & Monitoring
-              </a>
-              <a
-                href="#"
-                onClick={(e) => {
-                  e.preventDefault()
-                  document.getElementById("valves-section")?.scrollIntoView({ behavior: "smooth" })
-                }}
-                className="hover:text-white"
-              >
-                Industrial Valves
-              </a>
-              <a
-                href="#"
-                onClick={(e) => {
-                  e.preventDefault()
-                  document.getElementById("partners")?.scrollIntoView({ behavior: "smooth" })
-                }}
-                className="hover:text-white"
-              >
+              </Link>
+              <Link href="/partners" className="hover:text-white">
                 Partners
-              </a>
-              <a
-                href="#"
-                onClick={(e) => {
-                  e.preventDefault()
-                  document.getElementById("news")?.scrollIntoView({ behavior: "smooth" })
-                }}
-                className="hover:text-white"
-              >
+              </Link>
+              <Link href="/news" className="hover:text-white">
                 News
-              </a>
+              </Link>
               <Link href="/contact" className="hover:text-white">
                 Contact
               </Link>
@@ -163,6 +89,17 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} F<span className="text-red-600">1</span>RST
             <span className="font-normal italic">tech</span>. All rights reserved.
+          </p>
+          <p className="mt-2">
+            Developed by{" "}
+            <a
+              href="https://www.webappdynamicx.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-300 hover:text-white transition-colors duration-200"
+            >
+              Web App Dynamicx
+            </a>
           </p>
         </div>
       </div>

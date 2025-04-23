@@ -3,7 +3,7 @@
 import Link from "next/link"
 import Image from "next/image"
 import PDFLink from "@/components/pdf-link"
-import { ArrowLeft, FileText, Download, Users, Target, Lightbulb, ChevronRight } from "lucide-react"
+import { ArrowLeft, Users, Target, Lightbulb } from "lucide-react"
 import { useEffect, useRef } from "react"
 
 export default function AboutPage() {
@@ -39,8 +39,6 @@ export default function AboutPage() {
             <ArrowLeft className="h-4 w-4 mr-2" />
             Back to Home
           </Link>
-
-
 
           {/* Company Overview - Modern card with offset image */}
           <div id="our-story" className="mb-24 scroll-mt-24">
@@ -92,8 +90,6 @@ export default function AboutPage() {
             </div>
           </div>
 
-
-
           {/* Our Values - Modern floating cards with consistent colors */}
           <div className="mb-24">
             <div className="flex items-center mb-12">
@@ -142,7 +138,6 @@ export default function AboutPage() {
             </div>
           </div>
 
-
           {/* Company Documents - Modern tabbed layout with consistent colors */}
           <div className="mb-24">
             <div className="flex items-center mb-12">
@@ -161,11 +156,7 @@ export default function AboutPage() {
                     <PDFLink href="/documents/case-studies.pdf" label="Case Studies (PDF)" />
                     <PDFLink href="/documents/sample-document.pdf" label="Sample Document (PDF)" />
                   </div>
-
-            
                 </div>
-
-        
               </div>
             </div>
           </div>

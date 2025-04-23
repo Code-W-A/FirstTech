@@ -59,7 +59,7 @@ export default function Home() {
                 ))}
               </div>
 
-              <div className="mt-auto">
+              <div className="mt-auto flex justify-start">
                 <ContactButton email="tehnic@firsttech.ro" phone="+40726722011" label="Contact Technical Support" />
               </div>
             </div>
@@ -93,7 +93,7 @@ export default function Home() {
                 ))}
               </div>
 
-              <div className="mt-auto md:text-right">
+              <div className="mt-auto flex md:justify-end justify-start">
                 <ContactButton email="office@firsttech.ro" phone="+40723229022" label="Contact Sales Office" />
               </div>
             </div>

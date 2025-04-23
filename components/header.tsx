@@ -78,10 +78,10 @@ export default function Header() {
         {/* Logo in center */}
         <Link href="/" className="absolute left-1/2 transform -translate-x-1/2 flex items-center">
           <div className="flex items-baseline">
-            <span className="text-2xl font-bold text-black">
+            <span className="text-3xl font-bold text-black">
               F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span>
             </span>
-            <span className="text-[10px] ml-1 text-black font-normal">since 2000</span>
+            <span className="text-[14px] ml-1 text-black font-normal">since 2000</span>
           </div>
         </Link>
 
@@ -123,10 +123,10 @@ export default function Header() {
             {/* Header - Sticky at the top */}
             <div className="sticky top-0 flex items-center justify-between p-4 border-b border-gray-300 bg-[#d8e0e9] z-10">
               <div className="flex items-baseline">
-                <span className="text-2xl font-bold text-black">
+                <span className="text-3xl font-bold text-black">
                   F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span>
                 </span>
-                <span className="text-[10px] ml-1 text-black font-normal">since 2000</span>
+                <span className="text-[14px] ml-1 text-black font-normal">since 2000</span>
               </div>
               <button
                 className="bg-[#c4ccd6] p-1.5 rounded border border-black text-black"
