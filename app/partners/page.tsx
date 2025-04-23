@@ -1,16 +1,15 @@
 "use client"
 
 import Link from "next/link"
-import Image from "next/image"
 import { ArrowLeft, ExternalLink } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { useState } from "react"
 
-export default function PartnersPage() {
+export default function CollaborationsPage() {
   const [activeTab, setActiveTab] = useState("all")
 
-  // Testing & Monitoring partners with their products
-  const testingPartners = [
+  // Testing & Monitoring collaborations with their products
+  const testingCollaborations = [
     {
       name: "OMICRON",
       category: "HV Testing Equipments",
@@ -61,8 +60,8 @@ export default function PartnersPage() {
     },
   ]
 
-  // Industrial Valves partners with their products
-  const valvesPartners = [
+  // Industrial Valves collaborations with their products
+  const valvesCollaborations = [
     {
       name: "BROEN",
       category: "On-Off Ball Valves",
@@ -129,12 +128,12 @@ export default function PartnersPage() {
     },
   ]
 
-  // Combine all partners
-  const allPartners = [...testingPartners, ...valvesPartners]
+  // Combine all collaborations
+  const allCollaborations = [...testingCollaborations, ...valvesCollaborations]
 
-  // Filter partners based on active tab
-  const filteredPartners =
-    activeTab === "all" ? allPartners : activeTab === "testing" ? testingPartners : valvesPartners
+  // Filter collaborations based on active tab
+  const filteredCollaborations =
+    activeTab === "all" ? allCollaborations : activeTab === "testing" ? testingCollaborations : valvesCollaborations
 
   return (
     <div className="py-12 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
@@ -148,10 +147,10 @@ export default function PartnersPage() {
 
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div>
-              <h1 className="text-4xl font-bold mb-4">Our Partners</h1>
+              <h1 className="text-4xl font-bold mb-4">Our Collaborations</h1>
               <p className="text-lg text-gray-700 max-w-2xl">
                 F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span> has
-                established strong partnerships with leading manufacturers worldwide to provide our customers with the
+                established strong collaborations with leading manufacturers worldwide to provide our customers with the
                 highest quality industrial equipment and solutions.
               </p>
             </div>
@@ -164,52 +163,39 @@ export default function PartnersPage() {
             className={`px-4 py-2 font-medium ${activeTab === "all" ? "text-primary border-b-2 border-primary" : "text-gray-600 hover:text-primary"}`}
             onClick={() => setActiveTab("all")}
           >
-            All Partners
-          </button>
-          <button
-            className={`px-4 py-2 font-medium ${activeTab === "testing" ? "text-primary border-b-2 border-primary" : "text-gray-600 hover:text-primary"}`}
-            onClick={() => setActiveTab("testing")}
-          >
-            Testing & Monitoring
-          </button>
-          <button
-            className={`px-4 py-2 font-medium ${activeTab === "valves" ? "text-primary border-b-2 border-primary" : "text-gray-600 hover:text-primary"}`}
-            onClick={() => setActiveTab("valves")}
-          >
-            Industrial Valves
+            All Collaborations
           </button>
         </div>
 
-        {/* Partners grid */}
+        {/* Collaborations grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredPartners.map((partner) => (
+          {filteredCollaborations.map((collaboration) => (
             <div
-              key={partner.name}
+              key={collaboration.name}
               className="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 overflow-hidden group"
             >
-              <div className={`h-2 ${partner.type === "testing" ? "bg-red-500" : "bg-primary"}`}></div>
+              <div className={`h-2 ${collaboration.type === "testing" ? "bg-red-500" : "bg-primary"}`}></div>
               <div className="p-6">
                 <div className="flex justify-between items-start mb-4">
-        
                   <span
                     className={`text-xs font-medium px-2 py-1 rounded-full ${
-                      partner.type === "testing" ? "bg-red-100 text-red-800" : "bg-blue-100 text-blue-800"
+                      collaboration.type === "testing" ? "bg-red-100 text-red-800" : "bg-blue-100 text-blue-800"
                     }`}
                   >
-                    {partner.type === "testing" ? "Testing" : "Valves"}
+                    {collaboration.type === "testing" ? "Testing" : "Valves"}
                   </span>
                 </div>
 
-                <h3 className="text-xl font-bold mb-1">{partner.name}</h3>
-                <p className="text-sm text-primary font-medium mb-3">{partner.category}</p>
-                <p className="text-gray-600 text-sm mb-4">{partner.description}</p>
+                <h3 className="text-xl font-bold mb-1">{collaboration.name}</h3>
+                <p className="text-sm text-primary font-medium mb-3">{collaboration.category}</p>
+                <p className="text-gray-600 text-sm mb-4">{collaboration.description}</p>
 
                 <div className="flex justify-between items-center">
                   <Link
-                    href={partner.productLink}
+                    href={collaboration.productLink}
                     className="text-sm font-medium text-primary hover:text-primary/80 flex items-center"
                   >
-                    View Products
+                    View Description
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       className="h-4 w-4 ml-1 transition-transform group-hover:translate-x-1"
@@ -224,7 +210,7 @@ export default function PartnersPage() {
                   <a
                     href="#"
                     className="text-sm text-gray-500 hover:text-gray-700 flex items-center"
-                    aria-label={`Visit ${partner.name} website`}
+                    aria-label={`Visit ${collaboration.name} website`}
                   >
                     <ExternalLink className="h-4 w-4" />
                   </a>
@@ -234,9 +220,9 @@ export default function PartnersPage() {
           ))}
         </div>
 
-        {/* Partnership benefits */}
+        {/* Collaboration benefits */}
         <div className="mt-16 bg-white rounded-xl shadow-sm border border-gray-100 p-8">
-          <h2 className="text-2xl font-bold mb-6">Partnership Benefits</h2>
+          <h2 className="text-2xl font-bold mb-6">Collaboration Benefits</h2>
 
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-[#d8e0e9]/30 rounded-lg p-5">
@@ -258,7 +244,7 @@ export default function PartnersPage() {
               </div>
               <h3 className="text-lg font-bold mb-2">Quality Assurance</h3>
               <p className="text-gray-600">
-                All our partners are industry leaders with proven track records of quality and reliability.
+                All our collaborations are with industry leaders with proven track records of quality and reliability.
               </p>
             </div>
 
@@ -276,7 +262,7 @@ export default function PartnersPage() {
               </div>
               <h3 className="text-lg font-bold mb-2">Technical Expertise</h3>
               <p className="text-gray-600">
-                Our team is trained directly by our partners to provide expert advice and support.
+                Our team is trained directly by our collaborators to provide expert advice and support.
               </p>
             </div>
 
@@ -299,17 +285,17 @@ export default function PartnersPage() {
               </div>
               <h3 className="text-lg font-bold mb-2">Comprehensive Solutions</h3>
               <p className="text-gray-600">
-                Our diverse partnerships allow us to offer complete solutions for complex industrial needs.
+                Our diverse collaborations allow us to offer complete solutions for complex industrial needs.
               </p>
             </div>
           </div>
         </div>
 
-        {/* Become a partner CTA */}
+        {/* Become a collaborator CTA */}
         <div className="mt-12 bg-gradient-to-r from-primary to-primary/80 rounded-xl p-8 text-white">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
-              <h2 className="text-2xl font-bold mb-2">Interested in becoming a partner?</h2>
+              <h2 className="text-2xl font-bold mb-2">Interested in becoming a collaborator?</h2>
               <p className="text-white/90">
                 Join our network of industry-leading manufacturers and expand your market reach.
               </p>

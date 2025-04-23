@@ -40,43 +40,7 @@ export default function AboutPage() {
             Back to Home
           </Link>
 
-          {/* Hero Section - Modern asymmetrical design with consistent colors */}
-          <div className="relative w-full rounded-2xl overflow-hidden mb-16 bg-gradient-to-r from-gray-900 to-primary">
-            <div className="absolute top-0 right-0 w-2/3 h-full opacity-20">
-              <div className="w-full h-full bg-pattern-dots"></div>
-            </div>
 
-            <div className="grid md:grid-cols-2 gap-8 items-center py-12 md:py-16 px-8 md:px-12">
-              <div className="z-10">
-                <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                  About F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span>
-                </h1>
-                <p className="text-xl text-white/90 mb-8 leading-relaxed">
-                  F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span> -
-                  Industrial equipment specialists since 2000, delivering excellence in testing systems and industrial
-                  valves across Europe and beyond.
-                </p>
-                <div className="flex flex-wrap gap-4">
-                  <a
-                    href="#our-story"
-                    className="px-6 py-3 bg-white text-primary rounded-full font-medium hover:bg-gray-100 transition-colors flex items-center"
-                  >
-                    Our Story
-                    <ChevronRight className="ml-2 h-4 w-4" />
-                  </a>
-                  <a
-                    href="#leadership"
-                    className="px-6 py-3 bg-transparent border border-white text-white rounded-full font-medium hover:bg-white/10 transition-colors"
-                  >
-                    Meet Our Team
-                  </a>
-                </div>
-              </div>
-              <div className="relative h-64 md:h-80 lg:h-96 rounded-xl overflow-hidden shadow-2xl transform md:translate-x-12">
-                <Image src="/images/company-facility.png" alt="F1RSTtech Headquarters" fill className="object-cover" />
-              </div>
-            </div>
-          </div>
 
           {/* Company Overview - Modern card with offset image */}
           <div id="our-story" className="mb-24 scroll-mt-24">
@@ -128,58 +92,7 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* Our Journey - Modern horizontal timeline with consistent colors */}
-          <div className="mb-24">
-            <div className="flex items-center mb-12">
-              <div className="h-10 w-1.5 bg-primary rounded-full mr-4"></div>
-              <h2 className="text-3xl font-bold">Our Journey</h2>
-            </div>
 
-            <div className="relative">
-              <div className="absolute left-0 right-0 h-1 bg-gray-200 top-16 hidden md:block"></div>
-
-              <div className="grid md:grid-cols-3 gap-8">
-                {[
-                  {
-                    year: "2000",
-                    title: "Foundation",
-                    description: "F1RSTtech was founded in Bucharest, Romania",
-                    color: "bg-red-500",
-                  },
-                  {
-                    year: "2010",
-                    title: "Market Growth",
-                    description: "Became a leading supplier in Eastern Europe",
-                    color: "bg-primary",
-                  },
-                  {
-                    year: "2023",
-                    title: "Innovation",
-                    description: "Launched new product lines and digital solutions",
-                    color: "bg-red-500",
-                  },
-                ].map((item, index) => (
-                  <div key={index} className="relative">
-                    <div
-                      className={`hidden md:flex items-center justify-center w-12 h-12 ${item.color} rounded-full mx-auto mb-6 z-10 shadow-lg`}
-                    >
-                      <span className="text-white font-bold">{index + 1}</span>
-                    </div>
-
-                    <div className="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow border-t-4 border-t-primary">
-                      <div
-                        className={`${item.color} text-white text-sm font-bold px-3 py-1 rounded-full inline-block mb-3`}
-                      >
-                        {item.year}
-                      </div>
-                      <h3 className="text-xl font-bold mb-2">{item.title}</h3>
-                      <p className="text-gray-600">{item.description}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
 
           {/* Our Values - Modern floating cards with consistent colors */}
           <div className="mb-24">
@@ -229,65 +142,6 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* Leadership Team - Modern profile cards with consistent colors */}
-          <div id="leadership" className="mb-24 scroll-mt-24">
-            <div className="flex items-center mb-12">
-              <div className="h-10 w-1.5 bg-red-500 rounded-full mr-4"></div>
-              <h2 className="text-3xl font-bold">Leadership Team</h2>
-            </div>
-
-            <div className="grid md:grid-cols-3 gap-8">
-              {[
-                {
-                  name: "Alexandru Popescu",
-                  position: "Chief Executive Officer",
-                  bio: "With over 25 years of experience in industrial equipment, Alexandru leads our company vision and strategy.",
-                  color: "bg-primary",
-                  image: "/images/team-member.png",
-                },
-                {
-                  name: "Maria Ionescu",
-                  position: "Technical Director",
-                  bio: "Maria brings extensive expertise in electrical testing systems and ensures the highest technical standards.",
-                  color: "bg-red-500",
-                  image: "/images/team-member.png",
-                },
-                {
-                  name: "Cristian Dumitrescu",
-                  position: "Sales Director",
-                  bio: "Cristian oversees our global sales operations and develops strategic partnerships worldwide.",
-                  color: "bg-primary",
-                  image: "/images/team-member.png",
-                },
-              ].map((person, index) => (
-                <div key={index} className="group">
-                  <div className="bg-white rounded-2xl shadow-lg overflow-hidden transform group-hover:-translate-y-2 transition-all duration-300">
-                    <div className={`h-24 ${person.color}`}></div>
-                    <div className="relative px-6 pt-12 pb-6 text-center">
-                      <div className="absolute -top-12 left-1/2 transform -translate-x-1/2">
-                        <div className="w-24 h-24 rounded-full overflow-hidden border-4 border-white shadow-md">
-                          <Image
-                            src={person.image || "/placeholder.svg"}
-                            alt={person.name}
-                            width={96}
-                            height={96}
-                            className="object-cover"
-                          />
-                        </div>
-                      </div>
-                      <h3 className="text-xl font-bold mb-1">{person.name}</h3>
-                      <p
-                        className={`text-sm font-medium mb-4 ${person.color === "bg-primary" ? "text-primary" : "text-red-500"}`}
-                      >
-                        {person.position}
-                      </p>
-                      <p className="text-gray-600">{person.bio}</p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
 
           {/* Company Documents - Modern tabbed layout with consistent colors */}
           <div className="mb-24">
@@ -308,50 +162,10 @@ export default function AboutPage() {
                     <PDFLink href="/documents/sample-document.pdf" label="Sample Document (PDF)" />
                   </div>
 
-                  <div className="mt-8">
-                    <h4 className="font-bold text-lg mb-4">Annual Reports</h4>
-                    <div className="grid grid-cols-2 gap-3">
-                      {[2023, 2022, 2021, 2020].map((year) => (
-                        <a
-                          key={year}
-                          href={`/documents/annual-report-${year}.pdf`}
-                          download
-                          className="flex items-center p-3 bg-gray-50 rounded-lg border border-gray-200 hover:bg-gray-100 transition-colors"
-                        >
-                          <FileText className="h-5 w-5 text-primary mr-2" />
-                          <span>{year} Report</span>
-                        </a>
-                      ))}
-                    </div>
-                  </div>
+            
                 </div>
 
-                <div className="flex flex-col justify-center">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-200">
-                    <div className="flex items-center mb-6">
-                      <FileText className="h-12 w-12 text-red-500 mr-4" />
-                      <div>
-                        <h4 className="text-xl font-bold">Corporate Brochure</h4>
-                        <p className="text-gray-500">Complete overview of our company</p>
-                      </div>
-                    </div>
-
-                    <p className="text-gray-600 mb-6">
-                      Download our comprehensive corporate brochure to learn more about F
-                      <span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span>'s
-                      history, products, services, and global operations.
-                    </p>
-
-                    <a
-                      href="/documents/f1rsttech-corporate-brochure.pdf"
-                      download
-                      className="flex items-center justify-center w-full px-6 py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors"
-                    >
-                      <Download className="h-5 w-5 mr-2" />
-                      Download Brochure (3.5 MB)
-                    </a>
-                  </div>
-                </div>
+        
               </div>
             </div>
           </div>
