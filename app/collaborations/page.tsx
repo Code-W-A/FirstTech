@@ -3,137 +3,56 @@
 import Link from "next/link"
 import { ArrowLeft, ExternalLink } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { useState } from "react"
 
 export default function CollaborationsPage() {
-  const [activeTab, setActiveTab] = useState("all")
-
-  // Testing & Monitoring collaborations with their products
-  const testingCollaborations = [
+  // Collaborations data from the provided image
+  const collaborations = [
     {
-      name: "OMICRON",
-      category: "HV Testing Equipments",
-      description: "Leading provider of testing solutions for electrical power systems",
-      logo: "/placeholder.svg?height=80&width=200&text=OMICRON",
-      type: "testing",
-      productLink: "/products/omicron",
+      name: "IBC Valves",
+      country: "Cz",
+      category: "Industrial valves EN/API",
+      description: "EN/ANSI-CE-ISO-API-ATEX-3.1-EN12569 / threaded-flanges-wafer-welding ends",
+      logo: "/placeholder.svg?height=80&width=200&text=IBC+VALVES",
+      type: "valves",
+      slug: "ibc-valves",
     },
     {
-      name: "EAGLE EYE",
-      category: "Battery Testing & Monitoring",
-      description: "Advanced battery testing and monitoring solutions for critical power applications",
-      logo: "/placeholder.svg?height=80&width=200&text=EAGLE+EYE",
-      type: "testing",
-      productLink: "/products/eagle-eye",
+      name: "Hove",
+      country: "Dk",
+      category: "High-end Lubrication Tools and Grease Cartridge Solutions",
+      description: "Portable lubrication pump for port cranes, Advanced solutions for lubricating mechanical bearings.",
+      logo: "/placeholder.svg?height=80&width=200&text=HOVE",
+      type: "tools",
+      slug: "hove",
     },
     {
-      name: "ELABO",
-      category: "Specialized Working Stations",
-      description: "Ergonomic and customizable working stations for industrial environments",
-      logo: "/placeholder.svg?height=80&width=200&text=ELABO",
-      type: "testing",
-      productLink: "/products/elabo",
+      name: "BROEN SEI",
+      country: "srl",
+      category: "Specialized On/Off Ball Valves for District Heating & Gas",
+      description: "CE-EHP-EN488-3.1-ISO / threaded-flanges-welding ends",
+      logo: "/placeholder.svg?height=80&width=200&text=BROEN+SEI",
+      type: "valves",
+      slug: "broen-sei",
     },
     {
-      name: "INEPRO",
-      category: "Electricity Metering Solutions",
-      description: "Comprehensive metering solutions for energy management",
-      logo: "/placeholder.svg?height=80&width=200&text=INEPRO",
-      type: "testing",
-      productLink: "/products/inepro",
+      name: "Electromontaj",
+      country: "SA",
+      category: "Construction company on Romanian energy market",
+      description: "Design and construction of electric power lines, stations and substations.",
+      logo: "/placeholder.svg?height=80&width=200&text=ELECTROMONTAJ",
+      type: "construction",
+      slug: "electromontaj",
     },
     {
-      name: "AP SENSING",
-      category: "Cable Monitoring Systems",
-      description: "Fiber optic sensing solutions for temperature and acoustic monitoring",
-      logo: "/placeholder.svg?height=80&width=200&text=AP+SENSING",
-      type: "testing",
-      productLink: "/products/ap-sensing",
-    },
-    {
-      name: "B2",
-      category: "VLF Testing Equipments",
-      description: "Very low frequency testing equipment for medium voltage cables",
-      logo: "/placeholder.svg?height=80&width=200&text=B2",
-      type: "testing",
-      productLink: "/products/b2",
+      name: "NKT Cables",
+      country: "SRL",
+      category: "Power cable and accessories manufacturer",
+      description: "Romanian subsidiary of NKT Cables GmbH Germany - producer of cable solutions.",
+      logo: "/placeholder.svg?height=80&width=200&text=NKT+CABLES",
+      type: "cables",
+      slug: "nkt-cables",
     },
   ]
-
-  // Industrial Valves collaborations with their products
-  const valvesCollaborations = [
-    {
-      name: "BROEN",
-      category: "On-Off Ball Valves",
-      description: "High-quality ball valves for various industrial applications",
-      logo: "/placeholder.svg?height=80&width=200&text=BROEN",
-      type: "valves",
-      productLink: "/products/broen",
-    },
-    {
-      name: "TOSACA",
-      category: "Safety Valves",
-      description: "Safety valves designed for pressure relief in critical systems",
-      logo: "/placeholder.svg?height=80&width=200&text=TOSACA",
-      type: "valves",
-      productLink: "/products/tosaca",
-    },
-    {
-      name: "ADCA",
-      category: "Steam Expert",
-      description: "Specialized solutions for steam systems and applications",
-      logo: "/placeholder.svg?height=80&width=200&text=ADCA",
-      type: "valves",
-      productLink: "/products/adca",
-    },
-    {
-      name: "LDM",
-      category: "Control & Regulating Valves",
-      description: "Precision control valves for industrial process control",
-      logo: "/placeholder.svg?height=80&width=200&text=LDM",
-      type: "valves",
-      productLink: "/products/ldm",
-    },
-    {
-      name: "ATAGOR",
-      category: "Anticorrosion Expert",
-      description: "Specialized solutions for corrosion prevention in industrial systems",
-      logo: "/placeholder.svg?height=80&width=200&text=ATAGOR",
-      type: "valves",
-      productLink: "/products/atagor",
-    },
-    {
-      name: "BROEN LAB",
-      category: "Emergency Showers",
-      description: "Safety showers and eyewash stations for laboratory environments",
-      logo: "/placeholder.svg?height=80&width=200&text=BROEN+LAB",
-      type: "valves",
-      productLink: "/products/broen-lab",
-    },
-    {
-      name: "DENZ",
-      category: "Water/Waste Valves",
-      description: "Specialized valves for water and waste management systems",
-      logo: "/placeholder.svg?height=80&width=200&text=DENZ",
-      type: "valves",
-      productLink: "/products/denz",
-    },
-    {
-      name: "FLOW-MON",
-      category: "Flow Indicators",
-      description: "Visual and electronic flow indicators for process monitoring",
-      logo: "/placeholder.svg?height=80&width=200&text=FLOW-MON",
-      type: "valves",
-      productLink: "/products/flow-mon",
-    },
-  ]
-
-  // Combine all collaborations
-  const allCollaborations = [...testingCollaborations, ...valvesCollaborations]
-
-  // Filter collaborations based on active tab
-  const filteredCollaborations =
-    activeTab === "all" ? allCollaborations : activeTab === "testing" ? testingCollaborations : valvesCollaborations
 
   return (
     <div className="py-12 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
@@ -148,7 +67,7 @@ export default function CollaborationsPage() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div>
               <h1 className="text-4xl font-bold mb-4">Our Collaborations</h1>
-              <p className="text-lg text-gray-700 max-w-2xl">
+              <p className="text-lg text-gray-700 max-w-2xl text-justify">
                 F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span> has
                 established strong collaborations with leading manufacturers worldwide to provide our customers with the
                 highest quality industrial equipment and solutions.
@@ -157,45 +76,38 @@ export default function CollaborationsPage() {
           </div>
         </div>
 
-        {/* Tabs */}
-        <div className="flex border-b border-gray-200 mb-8 overflow-x-auto pb-1">
-          <button
-            className={`px-4 py-2 font-medium ${activeTab === "all" ? "text-primary border-b-2 border-primary" : "text-gray-600 hover:text-primary"}`}
-            onClick={() => setActiveTab("all")}
-          >
-            All Collaborations
-          </button>
-        </div>
-
-        {/* Collaborations grid */}
+        {/* Collaborations grid - Original 3-column layout */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredCollaborations.map((collaboration) => (
+          {collaborations.map((collaboration) => (
             <div
               key={collaboration.name}
               className="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 overflow-hidden group"
             >
-              <div className={`h-2 ${collaboration.type === "testing" ? "bg-red-500" : "bg-primary"}`}></div>
+              <div className={`h-2 ${collaboration.type === "valves" ? "bg-red-500" : "bg-primary"}`}></div>
               <div className="p-6">
                 <div className="flex justify-between items-start mb-4">
                   <span
                     className={`text-xs font-medium px-2 py-1 rounded-full ${
-                      collaboration.type === "testing" ? "bg-red-100 text-red-800" : "bg-blue-100 text-blue-800"
+                      collaboration.type === "valves" ? "bg-red-100 text-red-800" : "bg-blue-100 text-blue-800"
                     }`}
                   >
-                    {collaboration.type === "testing" ? "Testing" : "Valves"}
+                    {collaboration.type.charAt(0).toUpperCase() + collaboration.type.slice(1)}
                   </span>
                 </div>
 
-                <h3 className="text-xl font-bold mb-1">{collaboration.name}</h3>
+                <div className="flex items-center gap-2 mb-3">
+                  <h3 className="text-xl font-bold">{collaboration.name}</h3>
+                  <span className="text-sm text-gray-500">({collaboration.country})</span>
+                </div>
                 <p className="text-sm text-primary font-medium mb-3">{collaboration.category}</p>
-                <p className="text-gray-600 text-sm mb-4">{collaboration.description}</p>
+                <p className="text-gray-600 text-sm mb-4 text-justify">{collaboration.description}</p>
 
                 <div className="flex justify-between items-center">
                   <Link
-                    href={collaboration.productLink}
+                    href={`/collaborations/${collaboration.slug}`}
                     className="text-sm font-medium text-primary hover:text-primary/80 flex items-center"
                   >
-                    View Description
+                    View Details
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       className="h-4 w-4 ml-1 transition-transform group-hover:translate-x-1"
@@ -243,7 +155,7 @@ export default function CollaborationsPage() {
                 </svg>
               </div>
               <h3 className="text-lg font-bold mb-2">Quality Assurance</h3>
-              <p className="text-gray-600">
+              <p className="text-gray-600 text-justify">
                 All our collaborations are with industry leaders with proven track records of quality and reliability.
               </p>
             </div>
@@ -261,7 +173,7 @@ export default function CollaborationsPage() {
                 </svg>
               </div>
               <h3 className="text-lg font-bold mb-2">Technical Expertise</h3>
-              <p className="text-gray-600">
+              <p className="text-gray-600 text-justify">
                 Our team is trained directly by our collaborators to provide expert advice and support.
               </p>
             </div>
@@ -284,7 +196,7 @@ export default function CollaborationsPage() {
                 </svg>
               </div>
               <h3 className="text-lg font-bold mb-2">Comprehensive Solutions</h3>
-              <p className="text-gray-600">
+              <p className="text-gray-600 text-justify">
                 Our diverse collaborations allow us to offer complete solutions for complex industrial needs.
               </p>
             </div>
@@ -296,7 +208,7 @@ export default function CollaborationsPage() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
               <h2 className="text-2xl font-bold mb-2">Interested in becoming a collaborator?</h2>
-              <p className="text-white/90">
+              <p className="text-white/90 text-justify">
                 Join our network of industry-leading manufacturers and expand your market reach.
               </p>
             </div>

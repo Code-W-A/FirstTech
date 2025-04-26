@@ -17,7 +17,7 @@ export default function ContactPage() {
             <div className="space-y-6">
               <div>
                 <h3 className="text-xl font-semibold mb-4">Get in Touch</h3>
-                <p className="text-gray-600 mb-6">
+                <p className="text-gray-600 mb-6 text-justify">
                   We're here to help with any questions about our products and services. Reach out to us using any of
                   the contact methods below.
                 </p>
@@ -36,10 +36,22 @@ export default function ContactPage() {
                         <span className="text-sm text-gray-500 ml-2">(Technical Support)</span>
                       </p>
                       <p>
+                        <a href="mailto:comercial@firsttech.ro" className="text-blue-600 hover:underline">
+                          comercial@firsttech.ro
+                        </a>
+                        <span className="text-sm text-gray-500 ml-2">(Commercial Dep)</span>
+                      </p>
+                      <p>
+                        <a href="mailto:ofertare@firsttech.ro" className="text-blue-600 hover:underline">
+                          ofertare@firsttech.ro
+                        </a>
+                        <span className="text-sm text-gray-500 ml-2">(General Inquiries)</span>
+                      </p>
+                      <p>
                         <a href="mailto:office@firsttech.ro" className="text-blue-600 hover:underline">
                           office@firsttech.ro
                         </a>
-                        <span className="text-sm text-gray-500 ml-2">(General Inquiries)</span>
+                        <span className="text-sm text-gray-500 ml-2">(Office)</span>
                       </p>
                     </div>
                   </div>
@@ -55,6 +67,12 @@ export default function ContactPage() {
                           +40 726 722 011
                         </a>
                         <span className="text-sm text-gray-500 ml-2">(Technical Support)</span>
+                      </p>
+                      <p>
+                        <a href="tel:+40723687211" className="text-blue-600 hover:underline">
+                          +40 723 687 211
+                        </a>
+                        <span className="text-sm text-gray-500 ml-2">(Commercial Dep)</span>
                       </p>
                       <p>
                         <a href="tel:+40723229022" className="text-blue-600 hover:underline">

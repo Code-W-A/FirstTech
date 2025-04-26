@@ -88,10 +88,10 @@ export default function Header() {
         {/* Right navigation buttons - hidden on mobile */}
         <div className="hidden md:flex items-center space-x-2">
           <Link
-            href="/partners"
+            href="/collaborations"
             className="bg-[#c4ccd6] px-4 py-1.5 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors"
           >
-            Partners
+            Collaborations
           </Link>
           <Link
             href="/contact"
@@ -162,11 +162,11 @@ export default function Header() {
                   News
                 </Link>
                 <Link
-                  href="/partners"
+                  href="/collaborations"
                   className="bg-[#c4ccd6] px-4 py-2.5 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
-                  Partners
+                  Collaborations
                 </Link>
                 <Link
                   href="/contact"

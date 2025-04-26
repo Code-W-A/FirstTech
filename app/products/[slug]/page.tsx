@@ -114,149 +114,7 @@ const products = [
       },
     ],
   },
-  {
-    slug: "ldm",
-    name: "LDM",
-    title: "Control & Regulating Valves",
-    description:
-      "LDM is a Czech export-oriented company with more than 220 employees. LDM industrial valves can be found worldwide particularly in power generation, industrial processes, heating, cooling and refrigeration. As an industry leader, LDM produces high-quality control valves, shut-off valves, safety valves, and other industrial valve solutions.",
-    email: "office@firsttech.ro",
-    phone: "+40723229022",
-    category: "valves",
-    image: "/images/ldm-valves.png",
-    documents: [
-      { href: "/documents/ldm-catalog.pdf", label: "Product Catalog" },
-      { href: "/documents/ldm-technical-data.pdf", label: "Technical Data Sheets" },
-      { href: "/documents/ldm-selection-guide.pdf", label: "Selection Guide" },
-    ],
-    productLines: [
-      {
-        name: "Control & Shut-Off valves",
-        products: [
-          {
-            code: "RV306",
-            description: "2/3-ways, body material Cl-CS-SS, DN15-300, PN16-40, Tmax 550°C",
-            specs: [
-              "Sizes: DN15-300",
-              "Pressure rating: PN16-40",
-              "Temperature: up to 550°C",
-              "Materials: Cast Iron, Carbon Steel, Stainless Steel",
-            ],
-          },
-          {
-            code: "RV805",
-            description: "2-ways, body material CS-SS, DN15-600, PN16-400, Tmax 600°C",
-            specs: [
-              "Sizes: DN15-600",
-              "Pressure rating: PN16-400",
-              "Temperature: up to 600°C",
-              "Materials: Carbon Steel, Stainless Steel",
-            ],
-          },
-        ],
-      },
-      {
-        name: "Control valves",
-        products: [
-          {
-            code: "G92",
-            description: "2-ways, body material CS-SS, DN15-150, PN16-40, Tmax 400°C",
-            specs: [
-              "Sizes: DN15-150",
-              "Pressure rating: PN16-40",
-              "Temperature: up to 400°C",
-              "Materials: Carbon Steel, Stainless Steel",
-            ],
-          },
-          {
-            code: "G93",
-            description: "3-ways, body material CS-SS, DN15-150, PN16-40, Tmax 400°C",
-            specs: [
-              "Sizes: DN15-150",
-              "Pressure rating: PN16-40",
-              "Temperature: up to 400°C",
-              "Materials: Carbon Steel, Stainless Steel",
-            ],
-          },
-        ],
-      },
-      {
-        name: "Pressure & temperature regulators",
-        products: [
-          {
-            code: "RD102",
-            description: "2-ways, body material CS-SS, DN15-150, pressure ranges PN16-40, Tmax 350°C",
-            specs: [
-              "Sizes: DN15-150",
-              "Pressure rating: PN16-40",
-              "Temperature: up to 350°C",
-              "Materials: Carbon Steel, Stainless Steel",
-            ],
-          },
-          {
-            code: "RD103",
-            description: "3-ways, body material CS-SS, DN15-150, pressure ranges PN16-40, Tmax 350°C",
-            specs: [
-              "Sizes: DN15-150",
-              "Pressure rating: PN16-40",
-              "Temperature: up to 350°C",
-              "Materials: Carbon Steel, Stainless Steel",
-            ],
-          },
-        ],
-      },
-      {
-        name: "Safety valves",
-        products: [
-          {
-            code: "PV61",
-            description: "body material CI-CS-SS, DN15-200, ranges PN16-100, Tmax 450°C, full lift open bonnet",
-            specs: [
-              "Sizes: DN15-200",
-              "Pressure rating: PN16-100",
-              "Temperature: up to 450°C",
-              "Materials: Cast Iron, Carbon Steel, Stainless Steel",
-            ],
-          },
-          {
-            code: "PV62",
-            description: "body material CI-CS-SS, DN15-200, ranges PN16-100, Tmax 450°C, full lift closed bonnet",
-            specs: [
-              "Sizes: DN15-200",
-              "Pressure rating: PN16-100",
-              "Temperature: up to 450°C",
-              "Materials: Cast Iron, Carbon Steel, Stainless Steel",
-            ],
-          },
-        ],
-      },
-      {
-        name: "Check valves",
-        products: [
-          {
-            code: "KV",
-            description: "body material CS-SS, DN15-300, PN16-400, Tmax 600°C",
-            specs: [
-              "Sizes: DN15-300",
-              "Pressure rating: PN16-400",
-              "Temperature: up to 600°C",
-              "Materials: Carbon Steel, Stainless Steel",
-            ],
-          },
-          {
-            code: "UV",
-            description: "body material CS-SS, DN15-150, pressure ranges PN16-320, Tmax 550°C",
-            specs: [
-              "Sizes: DN15-150",
-              "Pressure rating: PN16-320",
-              "Temperature: up to 550°C",
-              "Materials: Carbon Steel, Stainless Steel",
-            ],
-          },
-        ],
-      },
-    ],
-  },
+
   {
     slug: "elabo",
     name: "ELABO",
@@ -432,8 +290,8 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
 
           <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
             <div className="mb-6">
-              <p className="text-lg">{product.description}</p>
-              <p className="mt-6">
+              <p className="text-lg text-justify">{product.description}</p>
+              <p className="mt-6 text-justify">
                 For more detailed information about {product.name} products and their applications, please contact our
                 technical team. We can provide you with comprehensive product documentation, technical specifications,
                 and customized solutions based on your specific requirements.
@@ -463,7 +321,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                             </div>
 
                             <div className="md:w-3/4">
-                              <p className="text-gray-700 mb-3">{prod.description}</p>
+                              <p className="text-gray-700 mb-3 text-justify">{prod.description}</p>
 
                               <div className="bg-gray-50 p-3 rounded-md border border-gray-200">
                                 <h4 className="text-sm font-medium text-gray-700 mb-2">Technical Specifications:</h4>

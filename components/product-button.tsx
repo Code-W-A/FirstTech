@@ -14,7 +14,7 @@ export default function ProductButton({ name, href }: ProductButtonProps) {
       <div className="absolute inset-0 bg-gradient-to-r from-gray-100 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
       <div className="relative z-10">
         <div className="flex items-center justify-between">
-          <h3 className="font-medium">{name}</h3>
+          <h3 className="font-medium text-left">{name}</h3>
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="24"

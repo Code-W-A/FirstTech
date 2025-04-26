@@ -11,7 +11,7 @@ export default function Home() {
     { name: "ELABO – Specialized Working Stations", href: "/products/elabo" },
     { name: "INEPRO – Electricity Metering Solutions", href: "/products/inepro" },
     { name: "AP SENSING – Cable Monitoring Systems", href: "/products/ap-sensing" },
-    { name: "B2 – VLF Testing Equipments", href: "/products/b2" },
+    { name: "B2 Electronics – VLF Testing & Diagnostics", href: "/products/b2-electronics" },
   ]
 
   const valveProducts = [
@@ -31,69 +31,71 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
             {/* Testing & Monitoring Column */}
             <div className="flex flex-col bg-gradient-to-b from-red-50 to-white p-6 rounded-xl">
-              <div className="mb-6 text-center">
+              <div className="mb-6 text-center min-h-[180px] flex flex-col">
                 <h2 className="section-heading text-red-700">HV/MV/LV Testing & Monitoring Systems</h2>
-                <p className="text-gray-700 md:text-lg mt-3">
+                <p className="text-gray-700 md:text-lg mt-3 text-justify flex-grow">
                   Comprehensive solutions for high, medium, and low voltage testing and monitoring systems for
                   industrial applications. Our equipment ensures reliability, safety, and compliance with industry
                   standards.
                 </p>
               </div>
 
-              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-8">
+              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-8 h-[300px]">
                 <Image
-                  src="/images/testing-equipment.png"
+                  src="/images/monitoring-systems.jpg"
                   width={600}
                   height={400}
-                  alt="HV/MV/LV Testing Equipment"
-                  className="object-cover w-full"
+                  alt="HV/MV/LV Testing & Monitoring Systems"
+                  className="object-cover w-full h-full"
                 />
                 <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
-                  <p className="text-white font-medium">High Voltage Testing Equipment</p>
+                  <p className="text-white font-medium">Power Infrastructure & Monitoring</p>
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8 h-[280px] overflow-y-auto">
                 {testingProducts.map((product) => (
                   <ProductButton key={product.href} name={product.name} href={product.href} />
                 ))}
               </div>
 
-              <div className="mt-auto flex justify-start">
+              <div className="mt-auto flex justify-start h-[50px]">
                 <ContactButton email="tehnic@firsttech.ro" phone="+40726722011" label="Contact Technical Support" />
               </div>
             </div>
 
             {/* Industrial Valves Column */}
             <div className="flex flex-col bg-gradient-to-b from-blue-50 to-white p-6 rounded-xl">
-              <div className="mb-6 text-center">
-                <h2 className="section-heading blue text-blue-700">Industrial Valves & Accessories</h2>
-                <p className="text-gray-700 md:text-lg mt-3">
+              <div className="mb-6 text-center min-h-[180px] flex flex-col">
+                <h2 className="section-heading blue text-blue-700">
+                  Control, Regulating, Safety & On/Off Industrial Valves
+                </h2>
+                <p className="text-gray-700 md:text-lg mt-3 text-justify flex-grow">
                   High-quality industrial valves and accessories for various applications, ensuring reliability and
                   performance in demanding industrial environments.
                 </p>
               </div>
 
-              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-8">
+              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-8 h-[300px]">
                 <Image
-                  src="/images/industrial-valves.png"
+                  src="/images/valves.jpg"
                   width={600}
                   height={400}
                   alt="Industrial Valves"
-                  className="object-cover w-full"
+                  className="object-cover w-full h-full"
                 />
                 <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
                   <p className="text-white font-medium">Industrial Valve Systems</p>
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8 h-[280px] overflow-y-auto">
                 {valveProducts.map((product) => (
                   <ProductButton key={product.href} name={product.name} href={product.href} />
                 ))}
               </div>
 
-              <div className="mt-auto flex md:justify-end justify-start">
+              <div className="mt-auto flex justify-start h-[50px]">
                 <ContactButton email="office@firsttech.ro" phone="+40723229022" label="Contact Sales Office" />
               </div>
             </div>

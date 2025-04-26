@@ -13,7 +13,7 @@ export default function Footer() {
               </h3>
               <span className="text-[10px] ml-1 text-gray-400 font-normal">since 2000</span>
             </div>
-            <p className="text-sm mt-6">
+            <p className="text-sm mt-6 text-justify">
               Providing industrial equipment solutions since 2000. Specializing in HV/MV/LV Testing & Monitoring Systems
               and Industrial Valves.
             </p>
@@ -27,8 +27,8 @@ export default function Footer() {
               <Link href="/about" className="hover:text-white">
                 About Us
               </Link>
-              <Link href="/partners" className="hover:text-white">
-                Partners
+              <Link href="/collaborations" className="hover:text-white">
+                Collaborations
               </Link>
               <Link href="/news" className="hover:text-white">
                 News
@@ -42,7 +42,7 @@ export default function Footer() {
             <h3 className="text-lg font-semibold text-white mb-4">Testing & Monitoring</h3>
             <nav className="flex flex-col space-y-2">
               <Link href="/products/omicron" className="hover:text-white">
-                OMICRON
+                OMICRON Electronics
               </Link>
               <Link href="/products/eagle-eye" className="hover:text-white">
                 EAGLE EYE
@@ -51,13 +51,13 @@ export default function Footer() {
                 ELABO
               </Link>
               <Link href="/products/inepro" className="hover:text-white">
-                INEPRO
+                INEPRO Metering
               </Link>
               <Link href="/products/ap-sensing" className="hover:text-white">
                 AP SENSING
               </Link>
-              <Link href="/products/b2" className="hover:text-white">
-                B2
+              <Link href="/products/b2-electronics" className="hover:text-white">
+                B2 Electronics
               </Link>
             </nav>
           </div>
