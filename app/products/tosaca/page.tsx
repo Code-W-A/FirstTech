@@ -16,7 +16,7 @@ export default function TosacaPage() {
           {/* Background Image with Overlay */}
           <div className="absolute inset-0 z-0">
             <Image
-              src="/placeholder.svg?height=1200&width=1600&query=industrial safety valves"
+              src="/images/tosaca/tosaca-valves.png"
               alt="TOSACA Safety Valves"
               fill
               className="object-cover opacity-25"
@@ -58,78 +58,85 @@ export default function TosacaPage() {
             </div>
 
             <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
-              <h2 className="text-2xl font-semibold mb-4 text-shadow-strong">Welcome to TOSACA</h2>
+              <h2 className="text-2xl font-semibold mb-4 text-shadow-strong">Welcome to Tosaca world</h2>
               <p className="text-justify text-shadow-light">
-                TOSACA is a leading manufacturer of high-quality safety valves for industrial applications. With decades
-                of experience in valve design and manufacturing, TOSACA has established itself as a trusted provider of
-                pressure relief solutions for critical systems in various industries.
+                TOSACA is the specialist manufacturer of safety relief valves with a complete range of the size DN15-400
+                (½ to 20″), rating PN16-100 (class150-2500), and all types of materials such as nodular, carbon steel,
+                low temperature carbon steel, stainless steel, Inconel, Duplex, SuperDuplex and special coating in
+                ECTFE/Halar/Niflon.
               </p>
 
               <p className="text-justify text-shadow-light">
-                Our safety valves are designed to protect equipment and personnel by reliably relieving excess pressure
-                in systems, preventing potential damage and hazardous situations. TOSACA valves are known for their
-                precision, durability, and compliance with international standards.
+                All TOSACA safety relief valves are designed, manufactured and certified according CE/ASME regulations.
+                The products comply with the Pressure Equipment Directives 2014/68/EU and ATEX 2014/34/EU, as well as
+                with the regulations in force for each of the sectors and corresponding applications. They are designed
+                and manufactured under strict quality control ISO 9001: 2015.
               </p>
 
-              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Safety Valve Solutions</h3>
+              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">OPERATION</h3>
               <p className="text-justify text-shadow-light">
-                TOSACA offers a comprehensive range of safety valves for different applications and industries. Our
-                product line includes conventional safety valves, pilot-operated safety valves, and specialized valves
-                for specific media and operating conditions. Each valve is designed to provide reliable pressure relief
-                while maintaining system integrity and safety.
+                TOSACA safety relief valves are a direct spring-loaded suitable for gas, liquid and steam service. The
+                seat can be metal-metal, PTFE or Viton. The safety valves are set at ambient temperature.
               </p>
 
-              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Key Benefits</h3>
+              <p className="text-justify text-shadow-light">
+                Backpressure 10%. If backpressure is {">"}10% of set pressure, then you must put bellows. The allowable
+                tolerances or limits as applicable on the operating characteristics are as follows:
+              </p>
+
               <ul className="space-y-2">
                 <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-justify text-shadow-light">Reliable pressure relief for system protection</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                   <span className="text-justify text-shadow-light">
-                    High-quality materials and construction for durability
+                    Set pressure: +- 3% of set pressure. The operating pressure should not exceed 90% of set pressure.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                   <span className="text-justify text-shadow-light">
-                    Compliance with international standards and certifications
+                    Lift: not lower than the value specified by the manufacturer.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                   <span className="text-justify text-shadow-light">
-                    Precise set pressure and tight reseating for optimal performance
+                    Overpressure: Compressible fluids: 10%, Incompressible fluids: 25%, Fire case: 21%
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-justify text-shadow-light">
+                    Blowdown: not greater than the value stated by the TOSACA, but within the following limits:
+                    Compressible fluids: minimum 7% maximum 10%, Incompressible fluids: minimum: 7% maximum: 20%
                   </span>
                 </li>
               </ul>
 
-              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Applications:</h3>
+              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Key Features</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Steam and boiler systems</span>
+                  <span className="text-shadow-light">Complete size range: DN15-400</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Oil and gas processing</span>
+                  <span className="text-shadow-light">High pressure rating: PN16-100</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Chemical and petrochemical industries</span>
+                  <span className="text-shadow-light">Various material options available</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Power generation</span>
+                  <span className="text-shadow-light">CE/ASME certified products</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Pharmaceutical manufacturing</span>
+                  <span className="text-shadow-light">Compliant with PED and ATEX directives</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Food and beverage processing</span>
+                  <span className="text-shadow-light">ISO 9001:2015 quality control</span>
                 </div>
               </div>
 
@@ -194,15 +201,15 @@ export default function TosacaPage() {
           <div className="relative rounded-lg overflow-hidden border border-gray-200">
             <div className="aspect-[16/9] relative">
               <Image
-                src="/placeholder.svg?height=900&width=1600&query=safety valve diagram industrial"
-                alt="TOSACA Safety Valve Solutions Diagram"
+                src="/images/tosaca/tosaca-valves.png"
+                alt="TOSACA Safety Valve Models and Options"
                 fill
                 className="object-contain"
               />
             </div>
           </div>
           <p className="text-sm text-gray-500 mt-2 text-center">
-            Comprehensive overview of TOSACA safety valves for various industrial applications
+            Comprehensive overview of TOSACA safety valve models and available options
           </p>
         </div>
       </div>

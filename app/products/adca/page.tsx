@@ -15,12 +15,7 @@ export default function AdcaPage() {
         <div className="industrial-card p-8 mb-8 relative overflow-hidden">
           {/* Background Image with Overlay */}
           <div className="absolute inset-0 z-0">
-            <Image
-              src="/placeholder.svg?height=1200&width=1600&query=steam traps and valves industrial"
-              alt="ADCA Steam Expert"
-              fill
-              className="object-cover opacity-25"
-            />
+            <Image src="/images/adca/adca-valves.png" alt="ADCA Valves" fill className="object-cover opacity-25" />
             <div className="absolute inset-0 bg-gradient-to-r from-white/60 to-white/40"></div>
           </div>
 
@@ -58,82 +53,196 @@ export default function AdcaPage() {
             </div>
 
             <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
-              <h2 className="text-2xl font-semibold mb-4 text-shadow-strong">Welcome to ADCA</h2>
-              <p className="text-justify text-shadow-light">
-                ADCA is a leading manufacturer of steam equipment and industrial valves with over 40 years of
-                experience. Specializing in the design and production of high-quality steam traps, pressure reducing
-                stations, control valves, and condensate recovery systems, ADCA provides comprehensive solutions for
-                steam and industrial fluid systems.
-              </p>
+              <h2 className="text-2xl font-semibold mb-4 text-shadow-strong">VALSTEAM – ADCA – ADCAPure – ADCAMat</h2>
 
-              <p className="text-justify text-shadow-light">
-                Our products are designed to improve energy efficiency, reduce operational costs, and ensure reliable
-                performance in demanding industrial environments. With a commitment to quality and innovation, ADCA has
-                established itself as a trusted partner for industries worldwide.
-              </p>
+              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">
+                ADCA – Complete range for steam and industrial fluid systems
+              </h3>
 
-              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Steam System Solutions</h3>
-              <p className="text-justify text-shadow-light">
-                ADCA offers a comprehensive range of products for steam systems, including steam traps, pressure
-                reducing valves, control valves, separators, and condensate recovery equipment. Our solutions are
-                designed to optimize steam system performance, improve energy efficiency, and reduce maintenance costs.
-              </p>
-
-              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Key Benefits</h3>
+              <h4 className="text-lg font-medium mt-6 mb-3">Steam Traps</h4>
               <ul className="space-y-2">
                 <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-justify text-shadow-light">
-                    Improved energy efficiency and reduced operational costs
+                  <span className="text-shadow-light">
+                    Thermodinamic DN10-25 / PN40 / 400˚C / threaded/flanged/welded ends / CS-SS
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-justify text-shadow-light">
-                    High-quality materials and construction for durability in harsh environments
+                  <span className="text-shadow-light">
+                    Float & Thermostatic DN15-100 / PN16-40 / 250˚C / threaded/flanged/welded ends / CI-CS-SS
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-justify text-shadow-light">
-                    Comprehensive range of products for complete steam system solutions
+                  <span className="text-shadow-light">
+                    Inverted Bucked DN15-50 / PN16-40 / 400˚C / threaded/flanged/welded ends / CI-CS-SS
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-justify text-shadow-light">
-                    Technical expertise and support for system design and optimization
+                  <span className="text-shadow-light">
+                    Thermostatic DN10-50 / PN16-40 / 250˚C / threaded/flanged/welded ends / Brass-CS-SS
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">
+                    Bimetallic DN15-125 / PN16-100 / 525˚C / threaded/flanged/welded ends / CS-SS
                   </span>
                 </li>
               </ul>
 
-              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Applications:</h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="flex items-start gap-2">
+              <h4 className="text-lg font-medium mt-6 mb-3">Pressure Regulators</h4>
+              <ul className="space-y-2">
+                <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Food and beverage processing</span>
-                </div>
-                <div className="flex items-start gap-2">
+                  <span className="text-shadow-light">
+                    Pressure reducing valves DN15-150 / PN16-40 / 250˚C / threaded/flanged/welded ends / CI-CS-SS
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Pharmaceutical manufacturing</span>
-                </div>
-                <div className="flex items-start gap-2">
+                  <span className="text-shadow-light">
+                    Pressure sustaining valves DN15-100 / PN16-40 / 300˚C / threaded/flanged/welded ends / CS-SS
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Chemical processing</span>
-                </div>
-                <div className="flex items-start gap-2">
+                  <span className="text-shadow-light">
+                    Blanketing valves DN15-25 / PN16 / 130˚C / flanged ends / SS
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Textile industry</span>
-                </div>
-                <div className="flex items-start gap-2">
+                  <span className="text-shadow-light">Pressure reducing stations</span>
+                </li>
+              </ul>
+
+              <h4 className="text-lg font-medium mt-6 mb-3">Control Valves</h4>
+              <ul className="space-y-2">
+                <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">District heating systems</span>
-                </div>
-                <div className="flex items-start gap-2">
+                  <span className="text-shadow-light">
+                    2-way control valves DN15-200 / PN16-40 / 400˚C / threaded/flanged ends / CI-CS-SS
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-shadow-light">Power generation</span>
-                </div>
-              </div>
+                  <span className="text-shadow-light">
+                    3-way control valves DN15-150 / PN16-40 / 300˚C / flanged ends / CI-CS-SS
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">
+                    Blow down valves DN20-50 / PN16-40 / 400˚C / flanged ends / CS-SS
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">TDS valves DN15-40 / PN16-40 / 400˚C / flanged ends / CS-SS</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">
+                    Overflow valves DN15-80 / PN16-40 / 400˚C / flanged ends / CS-SS
+                  </span>
+                </li>
+              </ul>
+
+              <h4 className="text-lg font-medium mt-6 mb-3">Self-acting temperature control valves</h4>
+              <ul className="space-y-2">
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">
+                    Direct acting TR valves DN15-25 / PN16-40 / 400˚C / flanged/threaded ends / CS-SS
+                  </span>
+                </li>
+              </ul>
+
+              <h4 className="text-lg font-medium mt-6 mb-3">Instrumentation</h4>
+              <p className="text-shadow-light">
+                Pressure transmitters, digital controllers, temperature probes, conductivity probes, 3/2 way solenoid
+                valves, digital indicators, filter regulators, position indicators, etc.
+              </p>
+
+              <h4 className="text-lg font-medium mt-6 mb-3">Pipeline ancillaries</h4>
+              <p className="text-shadow-light">
+                Air & Gas vents, Strainers, Check valves, On-Off valves, Vacuum breakers, Sight glasses, Pressure &
+                level gauges, Cocks & Siphones
+              </p>
+
+              <h4 className="text-lg font-medium mt-6 mb-3">Actuators</h4>
+              <p className="text-shadow-light">Pneumatic and electric linear actuators & accessories</p>
+
+              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">
+                ADCAPure – Complete range for Pharmaceutical, Food, Cosmetic, Fine chemical industries, clean steam,
+                clean air, nitrogen, oxygen, WFI, etc.
+              </h3>
+
+              <h4 className="text-lg font-medium mt-6 mb-3">Steam Traps</h4>
+              <ul className="space-y-2">
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">
+                    Thermostatic DN8-25 / PN6 / 165˚C / ASME-ISO-DIN Clamp ends / SS
+                  </span>
+                </li>
+              </ul>
+
+              <h4 className="text-lg font-medium mt-6 mb-3">Pressure Regulators</h4>
+              <ul className="space-y-2">
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">
+                    Pressure reducing valves DN8-80 / PN8-16 / 180˚C / ASME-ISO-DIN Clamp ends / SS
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">
+                    Pressure sustaining valves DN8-50 / PN8 / 180˚C / ASME-ISO-DIN Clamp ends / SS
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">
+                    Blanketing valves DN15-25 / PN6-16 / 130˚C / ASME-ISO-DIN Clamp ends / SS
+                  </span>
+                </li>
+              </ul>
+
+              <h4 className="text-lg font-medium mt-6 mb-3">Control Valves</h4>
+              <ul className="space-y-2">
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">
+                    2-way control valves DN15-100 / PN16 / 170˚C / ASME Clamp or ETO ends / SS
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <span className="text-shadow-light">
+                    3-way control valves DN15-100 / PN16 / 170˚C / ASME Clamp or ETO ends / SS
+                  </span>
+                </li>
+              </ul>
+
+              <h4 className="text-lg font-medium mt-6 mb-3">Safety valves</h4>
+              <p className="text-shadow-light">DN20-40 / PN16 / 180˚C / ASME Clamp ends / SS</p>
+
+              <h4 className="text-lg font-medium mt-6 mb-3">Pipeline ancillaries</h4>
+              <p className="text-shadow-light">
+                Air vents, Check valves, On-Off valves, Vacuum breakers, Sight glasses, Pressure gauges
+              </p>
+
+              <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">ADCAMat</h3>
+              <p className="text-shadow-light">
+                Mechanical or electric condensate recovery units, Flash steam heat recovery systems, Pressure reducing
+                stations, Heat transfer stations, Sampling stations, Pumps & pump traps, Humidity separators, Steam
+                injectors, Steam-water mixers, Packaged Units, Skids, Sample coolers, Direct steam humidifiers, etc.
+              </p>
 
               {/* Certification Banner */}
               <div className="mt-8 mb-4">
@@ -192,19 +301,14 @@ export default function AdcaPage() {
 
         {/* Full-size diagram image */}
         <div className="industrial-card p-8">
-          <h3 className="text-xl font-semibold mb-6">ADCA Steam System Solutions</h3>
+          <h3 className="text-xl font-semibold mb-6">ADCA Product Catalog</h3>
           <div className="relative rounded-lg overflow-hidden border border-gray-200">
             <div className="aspect-[16/9] relative">
-              <Image
-                src="/placeholder.svg?height=900&width=1600&query=steam system diagram industrial"
-                alt="ADCA Steam System Solutions Diagram"
-                fill
-                className="object-contain"
-              />
+              <Image src="/images/adca/adca-valves.png" alt="ADCA Product Catalog" fill className="object-contain" />
             </div>
           </div>
           <p className="text-sm text-gray-500 mt-2 text-center">
-            Comprehensive overview of ADCA steam traps, valves, and condensate recovery systems
+            Comprehensive overview of ADCA valve models and options
           </p>
         </div>
       </div>
