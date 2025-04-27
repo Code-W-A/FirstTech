@@ -12,67 +12,29 @@ export default function EagleEyePage() {
           Back to Home
         </Link>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-8">
-          {/* Product Images */}
-          <div className="lg:col-span-5 order-2 lg:order-1">
-            <ProductImageGallery
-              images={[
-                {
-                  src: "/images/eagle-eye/battery-monitoring-system.jpeg",
-                  alt: "Eagle Eye Battery Monitoring System",
-                },
-                {
-                  src: "/images/eagle-eye/battery-load-bank.jpeg",
-                  alt: "Eagle Eye Battery Load Bank",
-                },
-                {
-                  src: "/images/eagle-eye/portable-case.jpeg",
-                  alt: "Eagle Eye Portable Equipment Case",
-                },
-                {
-                  src: "/images/eagle-eye/specific-gravity-testers.jpeg",
-                  alt: "Eagle Eye Specific Gravity Testers",
-                },
-                {
-                  src: "/images/eagle-eye/monitoring-system-components.jpeg",
-                  alt: "Eagle Eye Monitoring System Components",
-                },
-                {
-                  src: "/images/eagle-eye/portable-battery-tester.jpeg",
-                  alt: "Eagle Eye Portable Battery Tester",
-                },
-              ]}
-            />
+        <div className="industrial-card p-8 mb-8">
+          <div className="mb-6">
+            <div className="inline-block rounded-md px-3 py-1 text-sm mb-3 bg-blue-100 text-blue-800 border border-blue-200">
+              Testing & Monitoring
+            </div>
+            <h1 className="text-3xl font-bold">EAGLE EYE</h1>
+            <p className="text-xl text-muted-foreground mt-2">Battery Testing & Monitoring</p>
           </div>
 
-          {/* Product Information */}
-          <div className="lg:col-span-7 order-1 lg:order-2">
-            <div className="industrial-card p-8 h-full">
-              <div className="mb-6">
-                <div className="inline-block rounded-md px-3 py-1 text-sm mb-3 bg-blue-100 text-blue-800 border border-blue-200">
-                  Testing & Monitoring
-                </div>
-                <h1 className="text-3xl font-bold">EAGLE EYE</h1>
-                <p className="text-xl text-muted-foreground mt-2">Battery Testing & Monitoring</p>
-              </div>
+          <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
+            <h2 className="text-2xl font-semibold mb-4">Welcome to Eagle Eye Power Solutions</h2>
+            <p className="text-justify">
+              Eagle Eye Mission is a producer for Battery Monitoring systems, Portable Testers and Load Banks. Eagle Eye
+              has become the global leader when combining Critical DC Power Education, Solutions, and Services. The
+              Eagler Eye Mission is to lead the industry in battery testing education, training, products and support.
+            </p>
+          </div>
 
-              <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
-                <h2 className="text-2xl font-semibold mb-4">Welcome to Eagle Eye Power Solutions</h2>
-                <p className="text-justify">
-                  Eagle Eye Mission is a producer for Battery Monitoring systems, Portable Testers and Load Banks. Eagle
-                  Eye has become the global leader when combining Critical DC Power Education, Solutions, and Services.
-                  The Eagler Eye Mission is to lead the industry in battery testing education, training, products and
-                  support.
-                </p>
-              </div>
-
-              {/* Certification Banner */}
-              <div className="mt-8 mb-4">
-                <p className="text-center mb-4 font-medium">
-                  Eagle Eye Power Solutions LLC is an ISO 9001:2015 Certified company.
-                </p>
-              </div>
-            </div>
+          {/* Certification Banner */}
+          <div className="mt-8 mb-4">
+            <p className="text-center mb-4 font-medium">
+              Eagle Eye Power Solutions LLC is an ISO 9001:2015 Certified company.
+            </p>
           </div>
         </div>
 
@@ -161,7 +123,7 @@ export default function EagleEyePage() {
         </div>
 
         {/* Contact Section */}
-        <div className="industrial-card p-8">
+        <div className="industrial-card p-8 mb-8">
           <h3 className="text-xl font-semibold mb-4">Contact Us for EAGLE EYE Solutions</h3>
           <p className="mb-6 text-justify">
             For more information about EAGLE EYE products and their applications, please contact our technical team. We
@@ -172,6 +134,39 @@ export default function EagleEyePage() {
           <div className="flex flex-col sm:flex-row gap-4 mb-6">
             <ContactButton email="tehnic@firsttech.ro" phone="+40726722011" label="Contact Technical Support" />
           </div>
+        </div>
+
+        {/* Product Images - Now below all content */}
+        <div className="industrial-card p-8">
+          <h3 className="text-xl font-semibold mb-6">Product Images</h3>
+          <ProductImageGallery
+            images={[
+              {
+                src: "/images/eagle-eye/battery-monitoring-system.jpeg",
+                alt: "Eagle Eye Battery Monitoring System",
+              },
+              {
+                src: "/images/eagle-eye/battery-load-bank.jpeg",
+                alt: "Eagle Eye Battery Load Bank",
+              },
+              {
+                src: "/images/eagle-eye/portable-case.jpeg",
+                alt: "Eagle Eye Portable Equipment Case",
+              },
+              {
+                src: "/images/eagle-eye/specific-gravity-testers.jpeg",
+                alt: "Eagle Eye Specific Gravity Testers",
+              },
+              {
+                src: "/images/eagle-eye/monitoring-system-components.jpeg",
+                alt: "Eagle Eye Monitoring System Components",
+              },
+              {
+                src: "/images/eagle-eye/portable-battery-tester.jpeg",
+                alt: "Eagle Eye Portable Battery Tester",
+              },
+            ]}
+          />
         </div>
       </div>
     </div>

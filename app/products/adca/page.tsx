@@ -16,55 +16,38 @@ export default function AdcaPage() {
           Back to Home
         </Link>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-8">
-          {/* Product Images */}
-          <div className="lg:col-span-5 order-2 lg:order-1">
-            <ProductImageGallery
-              images={[
-                {
-                  src: "/images/adca/adca-valves.png",
-                  alt: "ADCA Valves",
-                },
-              ]}
-            />
+        <div className="industrial-card p-8 mb-8">
+          <div className="mb-6">
+            <div className="inline-block rounded-md px-3 py-1 text-sm mb-3 bg-blue-100 text-blue-800 border border-blue-200">
+              Industrial Valves
+            </div>
+            <h1 className="text-3xl font-bold">ADCA</h1>
+            <p className="text-xl text-muted-foreground mt-2">Steam Expert</p>
           </div>
 
-          {/* Product Information */}
-          <div className="lg:col-span-7 order-1 lg:order-2">
-            <div className="industrial-card p-8 h-full">
-              <div className="mb-6">
-                <div className="inline-block rounded-md px-3 py-1 text-sm mb-3 bg-blue-100 text-blue-800 border border-blue-200">
-                  Industrial Valves
-                </div>
-                <h1 className="text-3xl font-bold">ADCA</h1>
-                <p className="text-xl text-muted-foreground mt-2">Steam Expert</p>
-              </div>
+          <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
+            <h2 className="text-2xl font-semibold mb-4">VALSTEAM – ADCA – ADCAPure – ADCAMat</h2>
+            <p className="text-justify">
+              ADCA offers a complete range of high-quality valves and solutions for steam and industrial fluid systems.
+              With decades of experience, ADCA has established itself as a leading manufacturer in the industry,
+              providing reliable products for various applications.
+            </p>
+          </div>
 
-              <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
-                <h2 className="text-2xl font-semibold mb-4">VALSTEAM – ADCA – ADCAPure – ADCAMat</h2>
-                <p className="text-justify">
-                  ADCA offers a complete range of high-quality valves and solutions for steam and industrial fluid
-                  systems. With decades of experience, ADCA has established itself as a leading manufacturer in the
-                  industry, providing reliable products for various applications.
-                </p>
-              </div>
-
-              {/* Certification Banner */}
-              <div className="mt-8 mb-4">
-                <div className="relative h-16 md:h-20 bg-transparent">
-                  <Image
-                    src="/diverse-certification-marks.png"
-                    alt="ADCA Certifications and Quality Standards"
-                    fill
-                    className="object-contain"
-                    style={{ objectPosition: "center" }}
-                  />
-                </div>
-                <p className="text-xs text-center text-gray-500 mt-2">
-                  ADCA products are certified to the highest international standards and quality requirements
-                </p>
-              </div>
+          {/* Certification Banner */}
+          <div className="mt-8 mb-4">
+            <div className="relative h-16 md:h-20 bg-transparent">
+              <Image
+                src="/diverse-certification-marks.png"
+                alt="ADCA Certifications and Quality Standards"
+                fill
+                className="object-contain"
+                style={{ objectPosition: "center" }}
+              />
             </div>
+            <p className="text-xs text-center text-gray-500 mt-2">
+              ADCA products are certified to the highest international standards and quality requirements
+            </p>
           </div>
         </div>
 
@@ -118,7 +101,7 @@ export default function AdcaPage() {
         </div>
 
         {/* Contact Section */}
-        <div className="industrial-card p-8">
+        <div className="industrial-card p-8 mb-8">
           <h3 className="text-xl font-semibold mb-4">Contact Us for ADCA Solutions</h3>
           <p className="mb-6 text-justify">
             For more information about ADCA products and their applications, please contact our sales team. We can
@@ -129,6 +112,19 @@ export default function AdcaPage() {
           <div className="flex flex-col sm:flex-row gap-4 mb-6">
             <ContactButton email="office@firsttech.ro" phone="+40723229022" label="Contact Sales Office" />
           </div>
+        </div>
+
+        {/* Product Images - Now below all content */}
+        <div className="industrial-card p-8">
+          <h3 className="text-xl font-semibold mb-6">Product Images</h3>
+          <ProductImageGallery
+            images={[
+              {
+                src: "/images/adca/adca-valves.png",
+                alt: "ADCA Valves",
+              },
+            ]}
+          />
         </div>
       </div>
     </div>
