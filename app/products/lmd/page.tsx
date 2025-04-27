@@ -5,18 +5,7 @@ import ContactButton from "@/components/contact-button"
 
 export default function LmdPage() {
   return (
-    <div
-      className="container py-12 md:py-24"
-      style={{
-        backgroundImage:
-          "url('https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Omicron-9gPKAHyGPS8wvO8W14LqPWy8Z17CyA.png')",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundAttachment: "fixed",
-        backgroundBlendMode: "overlay",
-        backgroundColor: "rgba(255, 255, 255, 0.95)",
-      }}
-    >
+    <div className="container py-12 md:py-24">
       <div className="max-w-5xl mx-auto">
         <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
           <ArrowLeft className="h-4 w-4 mr-2" />
