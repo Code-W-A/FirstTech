@@ -177,13 +177,13 @@ export default function BroenLabPage() {
         title="Documentatie"
         folder="BROEN LAB/Documentatie/"
         zipAll
-        downloadLabel="Descarcă toate"
+        downloadLabel="Descarcă"
       />
          <DocumentDownloadCard
         title="UniFlex Fittings Docs"
         folder="BROEN LAB/Documentatie/UniFlex Fittings"
         zipAll
-        downloadLabel="Descarcă toate"
+        downloadLabel="Descarcă"
       />
       
           </div>
