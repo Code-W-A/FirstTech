@@ -33,7 +33,7 @@ export default function AboutPage() {
         }}
       ></div>
 
-      <div className="container py-12 md:py-24 relative">
+      <div className="container py-8 md:py-24 relative">
         <div className="max-w-6xl mx-auto">
           <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
             <ArrowLeft className="h-4 w-4 mr-2" />
@@ -48,7 +48,7 @@ export default function AboutPage() {
             </div>
 
             <div className="relative">
-              <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 overflow-hidden">
+              <div className="bg-white rounded-2xl shadow-xl p-5 md:p-12 overflow-hidden">
                 <div className="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-gray-50 to-transparent"></div>
 
                 {/* Image at the top */}
@@ -134,7 +134,7 @@ export default function AboutPage() {
               <h2 className="text-3xl font-bold">Our Values</h2>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
               {[
                 {
                   icon: <Target className="h-12 w-12 text-red-500" />,
@@ -183,7 +183,7 @@ export default function AboutPage() {
             </div>
 
             <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
-              <div className="grid md:grid-cols-2 gap-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12">
                 <div>
                   <h3 className="text-2xl font-bold mb-6">Industrial Valves</h3>
                   <div className="space-y-3">
@@ -212,7 +212,7 @@ export default function AboutPage() {
           <div className="relative mb-12">
             <div className="absolute inset-0 bg-gradient-to-r from-gray-100 to-white rounded-3xl transform -rotate-1 -z-10"></div>
 
-            <div className="grid md:grid-cols-2 gap-8 p-8 md:p-12 bg-white rounded-2xl shadow-xl">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 p-5 md:p-12 bg-white rounded-2xl shadow-xl">
               <div className="relative">
                 <div className="absolute top-0 left-0 w-20 h-20 bg-primary/10 rounded-full -z-10 transform -translate-x-1/2 -translate-y-1/2"></div>
                 <h3 className="text-2xl font-bold mb-6 text-primary">Our Mission</h3>

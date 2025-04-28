@@ -45,7 +45,7 @@ export default function NewsPage() {
   const regularArticles = newsItems.filter((item) => !item.featured)
 
   return (
-    <div className="py-12 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
+    <div className="py-8 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
       <div className="container">
         <div className="max-w-5xl mx-auto">
           <h1 className="text-3xl md:text-4xl font-bold mb-12 text-center">Latest News</h1>
@@ -54,8 +54,8 @@ export default function NewsPage() {
           {featuredArticle && (
             <div className="mb-16">
               <div className="bg-white rounded-xl shadow-sm overflow-hidden border border-gray-100 transition-all duration-300 hover:shadow-md">
-                <div className="md:flex">
-                  <div className="md:w-1/2 relative h-64 md:h-auto">
+                <div className="flex flex-col md:flex-row">
+                  <div className="w-full md:w-1/2 relative h-48 md:h-auto">
                     <Image
                       src={featuredArticle.image || "/placeholder.svg"}
                       alt={featuredArticle.title}
@@ -98,7 +98,7 @@ export default function NewsPage() {
 
           {/* Regular Articles */}
           {regularArticles.length > 0 && (
-            <div className="grid md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
               {regularArticles.map((item) => (
                 <Link
                   key={item.id}

@@ -37,6 +37,41 @@ export default function TosacaPage() {
               the regulations in force for each of the sectors and corresponding applications. They are designed and
               manufactured under strict quality control ISO 9001: 2015.
             </p>
+
+            <h3 className="text-xl font-semibold mt-8 mb-4">OPERATION</h3>
+            <p className="text-justify">
+              TOSACA safety relief valves are a direct spring-loaded suitable for gas, liquid and steam service. The
+              seat can be metal-metal, PTFE or Viton. The safety valves are set at ambient temperature.
+            </p>
+
+            <p className="text-justify">
+              Backpressure 10%. If backpressure is {">"}10% of set pressure, then you must put bellows. The allowable
+              tolerances or limits as applicable on the operating characteristics are as follows:
+            </p>
+
+            <ul className="space-y-4 mt-6">
+              <li className="flex items-start gap-3">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                <span>
+                  Set pressure: +- 3% of set pressure. The operating pressure should not exceed 90% of set pressure.
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                <span>Lift: not lower than the value specified by the manufacturer.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                <span>Overpressure: Compressible fluids: 10%, Incompressible fluids: 25%, Fire case: 21%</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                <span>
+                  Blowdown: not greater than the value stated by the TOSACA, but within the following limits:
+                  Compressible fluids: minimum 7% maximum 10%, Incompressible fluids: minimum: 7% maximum: 20%
+                </span>
+              </li>
+            </ul>
           </div>
 
           {/* Certification Banner */}
@@ -54,44 +89,6 @@ export default function TosacaPage() {
               TOSACA products are certified to the highest international standards and quality requirements
             </p>
           </div>
-        </div>
-
-        {/* Operation Section */}
-        <div className="industrial-card p-8 mb-8">
-          <h3 className="text-xl font-semibold mb-6">OPERATION</h3>
-          <p className="text-justify mb-4">
-            TOSACA safety relief valves are a direct spring-loaded suitable for gas, liquid and steam service. The seat
-            can be metal-metal, PTFE or Viton. The safety valves are set at ambient temperature.
-          </p>
-
-          <p className="text-justify mb-4">
-            Backpressure 10%. If backpressure is {">"}10% of set pressure, then you must put bellows. The allowable
-            tolerances or limits as applicable on the operating characteristics are as follows:
-          </p>
-
-          <ul className="space-y-4 mt-6">
-            <li className="flex items-start gap-3">
-              <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
-              <span>
-                Set pressure: +- 3% of set pressure. The operating pressure should not exceed 90% of set pressure.
-              </span>
-            </li>
-            <li className="flex items-start gap-3">
-              <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
-              <span>Lift: not lower than the value specified by the manufacturer.</span>
-            </li>
-            <li className="flex items-start gap-3">
-              <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
-              <span>Overpressure: Compressible fluids: 10%, Incompressible fluids: 25%, Fire case: 21%</span>
-            </li>
-            <li className="flex items-start gap-3">
-              <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
-              <span>
-                Blowdown: not greater than the value stated by the TOSACA, but within the following limits: Compressible
-                fluids: minimum 7% maximum 10%, Incompressible fluids: minimum: 7% maximum: 20%
-              </span>
-            </li>
-          </ul>
         </div>
 
         {/* Key Features Section */}

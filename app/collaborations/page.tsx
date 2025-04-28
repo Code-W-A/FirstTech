@@ -55,7 +55,7 @@ export default function CollaborationsPage() {
   ]
 
   return (
-    <div className="py-12 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
+    <div className="py-8 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
       <div className="container">
         {/* Header section */}
         <div className="mb-12">
@@ -77,7 +77,7 @@ export default function CollaborationsPage() {
         </div>
 
         {/* Collaborations grid - Original 3-column layout */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
           {collaborations.map((collaboration) => (
             <div
               key={collaboration.name}
@@ -136,7 +136,7 @@ export default function CollaborationsPage() {
         <div className="mt-16 bg-white rounded-xl shadow-sm border border-gray-100 p-8">
           <h2 className="text-2xl font-bold mb-6">Collaboration Benefits</h2>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
             <div className="bg-[#d8e0e9]/30 rounded-lg p-5">
               <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center mb-4">
                 <svg
@@ -205,7 +205,7 @@ export default function CollaborationsPage() {
 
         {/* Become a collaborator CTA */}
         <div className="mt-12 bg-gradient-to-r from-primary to-primary/80 rounded-xl p-8 text-white">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-6">
             <div>
               <h2 className="text-2xl font-bold mb-2">Interested in becoming a collaborator?</h2>
               <p className="text-white/90 text-justify">

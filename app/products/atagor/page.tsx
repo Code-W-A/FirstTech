@@ -47,9 +47,10 @@ export default function AtagorPage() {
           </div>
 
           <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
-            <h2 className="text-2xl font-semibold mb-4 text-shadow-strong">
+            <h2 className="text-2xl font-semibold mb-4 text-shadow-strong">A T A G O R</h2>
+            <p className="text-justify text-shadow-light">
               Active and passive corrosion protection for gas/power pipes & fittings
-            </h2>
+            </p>
             <p className="text-justify text-shadow-light">
               Since 15 years we proudly operate as leaders in our trade. We employ a variety of advanced anticorrosive
               pipeline protection systems. We are proud that during the same time we induced many technologies ingas and
@@ -86,8 +87,8 @@ export default function AtagorPage() {
 
             <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Inover Wax</h3>
             <p className="text-justify text-shadow-light">
-              Cold applied petrolatum tape complies with PN EN12068 (world&apos;s first passive corrosion prevention
-              system for pipelines), -30…+50˚C, class A acc DIN30672 & EN12068.
+              Cold applied petrolatum tape complies with PN EN12068 (world's first passive corrosion prevention system
+              for pipelines), -30…+50˚C, class A acc DIN30672 & EN12068.
             </p>
 
             <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Inover Casing Filler</h3>

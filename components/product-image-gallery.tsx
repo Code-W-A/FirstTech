@@ -65,8 +65,9 @@ export function ProductImageGallery({ images, mainImageIndex = 0 }: ProductImage
                 e.stopPropagation()
                 handlePrevious()
               }}
-              className="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 p-1 rounded-full shadow-md hover:bg-white transition-colors"
+              className="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 p-2 rounded-full shadow-md hover:bg-white transition-colors"
               aria-label="Previous image"
+              style={{ minHeight: "40px", minWidth: "40px" }}
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
@@ -75,8 +76,9 @@ export function ProductImageGallery({ images, mainImageIndex = 0 }: ProductImage
                 e.stopPropagation()
                 handleNext()
               }}
-              className="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 p-1 rounded-full shadow-md hover:bg-white transition-colors"
+              className="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 p-2 rounded-full shadow-md hover:bg-white transition-colors"
               aria-label="Next image"
+              style={{ minHeight: "40px", minWidth: "40px" }}
             >
               <ChevronRight className="h-5 w-5" />
             </button>
@@ -86,12 +88,12 @@ export function ProductImageGallery({ images, mainImageIndex = 0 }: ProductImage
 
       {/* Thumbnail navigation - only show if more than one image */}
       {images.length > 1 && (
-        <div className="flex gap-2 overflow-x-auto pb-2">
+        <div className="flex gap-2 overflow-x-auto pb-2 -mx-2 px-2">
           {images.map((image, index) => (
             <button
               key={index}
               onClick={() => setCurrentIndex(index)}
-              className={`relative h-16 w-16 flex-shrink-0 rounded-md overflow-hidden border-2 transition-all ${
+              className={`relative h-14 w-14 md:h-16 md:w-16 flex-shrink-0 rounded-md overflow-hidden border-2 transition-all ${
                 index === currentIndex ? "border-primary" : "border-gray-200"
               }`}
               aria-label={`View ${image.alt}`}

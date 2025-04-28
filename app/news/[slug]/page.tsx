@@ -146,7 +146,7 @@ export default function NewsArticlePage() {
   }
 
   return (
-    <div className="py-12 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
+    <div className="py-8 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
       <div className="container">
         <div className="max-w-4xl mx-auto">
           {/* Breadcrumb */}
@@ -158,7 +158,7 @@ export default function NewsArticlePage() {
           </div>
 
           {/* Article Header */}
-          <div className="mb-8">
+          <div className="mb-6 md:mb-8">
             <div className="flex items-center gap-3 mb-4">
               <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">
                 {article.category}
@@ -184,7 +184,7 @@ export default function NewsArticlePage() {
 
           {/* Featured Image */}
           <div
-            className="relative h-64 md:h-96 rounded-xl overflow-hidden mb-8 cursor-pointer"
+            className="relative h-48 md:h-96 rounded-xl overflow-hidden mb-6 md:mb-8 cursor-pointer"
             onClick={() => openModal(article.image, article.title)}
           >
             <Image
@@ -202,7 +202,7 @@ export default function NewsArticlePage() {
           </div>
 
           {/* Article Content */}
-          <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 md:p-8 mb-12">
+          <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-5 md:p-8 mb-8 md:mb-12">
             <div className="prose prose-lg max-w-none">
               {article.content.map((section, index) => {
                 if (section.type === "text") {
@@ -213,7 +213,7 @@ export default function NewsArticlePage() {
                   ))
                 } else if (section.type === "images") {
                   return (
-                    <div key={index} className="grid grid-cols-1 md:grid-cols-2 gap-4 my-8">
+                    <div key={index} className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6 md:my-8">
                       {section.images.map((img, imgIndex) => (
                         <div
                           key={imgIndex}

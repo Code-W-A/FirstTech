@@ -56,21 +56,23 @@ export function ImageModal({ isOpen, onClose, src, alt }: ImageModalProps) {
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-6xl max-h-[90vh] rounded-lg overflow-hidden"
+        className="relative w-full max-w-6xl max-h-[90vh] rounded-lg overflow-hidden mx-2 sm:mx-4"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="absolute top-2 right-2 z-10 flex gap-2">
           <button
             onClick={handleDownload}
-            className="p-2 bg-black/50 rounded-full text-white hover:bg-black/70 transition-colors"
+            className="p-3 bg-black/50 rounded-full text-white hover:bg-black/70 transition-colors"
             aria-label="Download image"
+            style={{ minHeight: "44px", minWidth: "44px" }}
           >
             <Download size={24} />
           </button>
           <button
             onClick={onClose}
-            className="p-2 bg-black/50 rounded-full text-white hover:bg-black/70 transition-colors"
+            className="p-3 bg-black/50 rounded-full text-white hover:bg-black/70 transition-colors"
             aria-label="Close modal"
+            style={{ minHeight: "44px", minWidth: "44px" }}
           >
             <X size={24} />
           </button>

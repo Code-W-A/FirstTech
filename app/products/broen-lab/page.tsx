@@ -60,75 +60,82 @@ export default function BroenLabPage() {
             <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Approvals</h3>
             <p className="text-justify text-shadow-light">ISO9001/14001/45001; BSI; WRAS; CSA; SEFA; DVGW; KIWA; etc</p>
 
-            <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Emergency Showers & Eye Washes</h3>
-            <ul className="space-y-2">
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Hand-Held Eye Showers & Eye/Face Showers</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Recessed Emergency Showers</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Body Showers</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Combination Showers</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Emergency Showers in Stainless Steel</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Accessories for Emergency</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Connections for Emergency Showers</span>
-              </li>
-            </ul>
+            {/* Two-column layout for Emergency Showers */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+              <div>
+                <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Emergency Showers & Eye Washes</h3>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Hand-Held Eye Showers & Eye/Face Showers</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Recessed Emergency Showers</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Body Showers</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Combination Showers</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Emergency Showers in Stainless Steel</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Accessories for Emergency</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Connections for Emergency Showers</span>
+                  </li>
+                </ul>
+              </div>
 
-            <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">
-              Frost Protected Emergency Showers & Eye Washes
-            </h3>
-            <ul className="space-y-2">
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Frost Protected Combination Showers</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Frost Protected Body Showers</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Frost Protected Eye/Face Showers</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Heated Tank Showers</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Mobile & Portable Emergency Showers</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Accessories for Frost Protected Showers</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">FALCON - A Cloud-Based Monitoring System</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Test Equipment for Emergency Showers</span>
-              </li>
-            </ul>
+              <div>
+                <h3 className="text-xl font-semibold mb-4 text-shadow-strong">
+                  Frost Protected Emergency Showers & Eye Washes
+                </h3>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Frost Protected Combination Showers</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Frost Protected Body Showers</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Frost Protected Eye/Face Showers</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Heated Tank Showers</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Mobile & Portable Emergency Showers</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Accessories for Frost Protected Showers</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">FALCON - A Cloud-Based Monitoring System</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <span className="text-justify text-shadow-light">Test Equipment for Emergency Showers</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
 
             <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">
               BROEN-LAB Sensor Tap for Cold, Hot or Tepid Water
@@ -153,6 +160,27 @@ export default function BroenLabPage() {
               Most water fittings are as standard delivered with a removable hose nozzle with a loose union nut which
               offers quick and effortless assembly and disassembly when a hose has been fixed to the nozzle. As an
               option it is possible to get water fittings with integrated check valve, which prevent backflow.
+            </p>
+
+            <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">BROEN-LAB QUICK CONNECT</h3>
+            <p className="text-justify text-shadow-light">
+              Technical gases Purity 2.0, 4.0 & 5.0 Vacuum • Burning gases • Water
+            </p>
+            <p className="text-justify text-shadow-light mt-4">
+              BROEN-LAB Quick Connect is the new innovative and flexible lab solution, it has a compact design that
+              increases the size of the "working area" and reduces the downtime of the laboratory. With BROEN-LAB Quick
+              Connect you no longer have to finalise all processes in the laboratory layout from the outset. It lets you
+              change both gas and fluid types as well as accessories, quickly and easily - with no need for external
+              assistance. This flexibility means that you can convert for different types of tests or trials in the same
+              room. In other words, it gives you several labs in one. This means that you are ready when the world
+              changes.
+            </p>
+            <p className="text-justify text-shadow-light mt-4">
+              BROEN-LAB QUICK CONNECT features • Easy to install - 7 different ways of mounting o BROEN-LAB UniFlex
+              inlet connection • Non-return valve in the outlet - Closes when the plug is disengaged Materials: • Body:
+              Brass Products prepared for 4.0 and 5.0, all wetted materials are ultrasonic cleaned and packed in sealed
+              bags. • Adaptable for changes • Flexible lab solution - Wide range of accessories • 100% safe • Unique key
+              system - Colour coded according to the EN 13792 or SEFA norm.
             </p>
           </div>
 

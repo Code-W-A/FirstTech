@@ -5,8 +5,8 @@ export default function Footer() {
   return (
     <footer className="bg-gray-900 text-gray-300">
       <div className="container py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          <div className="md:col-span-1">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+          <div className="col-span-2 md:col-span-1">
             <div className="flex items-baseline mb-4">
               <h3 className="text-xl font-bold text-white">
                 F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span>
@@ -19,67 +19,67 @@ export default function Footer() {
             </p>
           </div>
           <div>
-            <h3 className="text-lg font-semibold text-white mb-4">Quick Links</h3>
-            <nav className="flex flex-col space-y-2">
-              <Link href="/" className="hover:text-white">
+            <h3 className="text-base md:text-lg font-semibold text-white mb-3 md:mb-4">Quick Links</h3>
+            <nav className="flex flex-col space-y-2.5">
+              <Link href="/" className="hover:text-white py-1">
                 Home
               </Link>
-              <Link href="/about" className="hover:text-white">
+              <Link href="/about" className="hover:text-white py-1">
                 About Us
               </Link>
-              <Link href="/collaborations" className="hover:text-white">
+              <Link href="/collaborations" className="hover:text-white py-1">
                 Collaborations
               </Link>
-              <Link href="/news" className="hover:text-white">
+              <Link href="/news" className="hover:text-white py-1">
                 News
               </Link>
-              <Link href="/contact" className="hover:text-white">
+              <Link href="/contact" className="hover:text-white py-1">
                 Contact
               </Link>
             </nav>
           </div>
           <div>
-            <h3 className="text-lg font-semibold text-white mb-4">Testing & Monitoring</h3>
-            <nav className="flex flex-col space-y-2">
-              <Link href="/products/omicron" className="hover:text-white">
+            <h3 className="text-base md:text-lg font-semibold text-white mb-3 md:mb-4">Testing & Monitoring</h3>
+            <nav className="flex flex-col space-y-2.5">
+              <Link href="/products/omicron" className="hover:text-white py-1">
                 OMICRON Electronics
               </Link>
-              <Link href="/products/eagle-eye" className="hover:text-white">
+              <Link href="/products/eagle-eye" className="hover:text-white py-1">
                 EAGLE EYE
               </Link>
-              <Link href="/products/elabo" className="hover:text-white">
+              <Link href="/products/elabo" className="hover:text-white py-1">
                 ELABO
               </Link>
-              <Link href="/products/inepro" className="hover:text-white">
+              <Link href="/products/inepro" className="hover:text-white py-1">
                 INEPRO Metering
               </Link>
-              <Link href="/products/ap-sensing" className="hover:text-white">
+              <Link href="/products/ap-sensing" className="hover:text-white py-1">
                 AP SENSING
               </Link>
-              <Link href="/products/b2-electronics" className="hover:text-white">
+              <Link href="/products/b2-electronics" className="hover:text-white py-1">
                 B2 Electronics
               </Link>
             </nav>
           </div>
           <div>
-            <h3 className="text-lg font-semibold text-white mb-4">Industrial Valves</h3>
-            <nav className="flex flex-col space-y-2">
-              <Link href="/products/adca" className="hover:text-white">
+            <h3 className="text-base md:text-lg font-semibold text-white mb-3 md:mb-4">Industrial Valves</h3>
+            <nav className="flex flex-col space-y-2.5">
+              <Link href="/products/adca" className="hover:text-white py-1">
                 ADCA
               </Link>
-              <Link href="/products/tosaca" className="hover:text-white">
+              <Link href="/products/tosaca" className="hover:text-white py-1">
                 TOSACA
               </Link>
-              <Link href="/products/flow-mon" className="hover:text-white">
+              <Link href="/products/flow-mon" className="hover:text-white py-1">
                 FLOW-MON
               </Link>
-              <Link href="/products/ldm" className="hover:text-white">
+              <Link href="/products/ldm" className="hover:text-white py-1">
                 LDM
               </Link>
-              <Link href="/products/atagor" className="hover:text-white">
+              <Link href="/products/atagor" className="hover:text-white py-1">
                 ATAGOR
               </Link>
-              <Link href="/products/broen-lab" className="hover:text-white">
+              <Link href="/products/broen-lab" className="hover:text-white py-1">
                 BROEN LAB
               </Link>
             </nav>

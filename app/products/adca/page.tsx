@@ -9,14 +9,14 @@ import { useState } from "react"
 
 export default function AdcaPage() {
   return (
-    <div className="container py-12 md:py-24">
+    <div className="container py-8 md:py-24">
       <div className="max-w-5xl mx-auto">
         <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
           <ArrowLeft className="h-4 w-4 mr-2" />
           Back to Home
         </Link>
 
-        <div className="industrial-card p-8 mb-8">
+        <div className="industrial-card p-5 md:p-8 mb-6 md:mb-8">
           <div className="mb-6">
             <div className="inline-block rounded-md px-3 py-1 text-sm mb-3 bg-blue-100 text-blue-800 border border-blue-200">
               Industrial Valves
@@ -52,12 +52,12 @@ export default function AdcaPage() {
         </div>
 
         {/* Product Categories Tabs */}
-        <div className="industrial-card p-8 mb-8">
+        <div className="industrial-card p-5 md:p-8 mb-6 md:mb-8">
           <AdcaTabs />
         </div>
 
         {/* Documentation Section */}
-        <div className="industrial-card p-8 mb-8">
+        <div className="industrial-card p-5 md:p-8 mb-6 md:mb-8">
           <h3 className="text-xl font-semibold mb-6">Documentation</h3>
           <div className="space-y-4">
             <div className="p-4 bg-white rounded-md border border-gray-200 shadow-sm">
@@ -101,7 +101,7 @@ export default function AdcaPage() {
         </div>
 
         {/* Contact Section */}
-        <div className="industrial-card p-8 mb-8">
+        <div className="industrial-card p-5 md:p-8 mb-6 md:mb-8">
           <h3 className="text-xl font-semibold mb-4">Contact Us for ADCA Solutions</h3>
           <p className="mb-6 text-justify">
             For more information about ADCA products and their applications, please contact our sales team. We can
@@ -115,7 +115,7 @@ export default function AdcaPage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        <div className="industrial-card p-5 md:p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -137,28 +137,31 @@ function AdcaTabs() {
 
   return (
     <div>
-      <div className="flex border-b border-gray-200 mb-6 overflow-x-auto">
+      <div className="flex border-b border-gray-200 mb-6 overflow-x-auto -mx-5 px-5 md:mx-0 md:px-0">
         <button
           onClick={() => setActiveTab("adca")}
-          className={`px-4 py-2 font-medium text-sm whitespace-nowrap ${
+          className={`px-4 py-3 font-medium text-sm whitespace-nowrap ${
             activeTab === "adca" ? "border-b-2 border-primary text-primary" : "text-gray-600 hover:text-gray-900"
           }`}
+          style={{ minHeight: "44px" }}
         >
           ADCA
         </button>
         <button
           onClick={() => setActiveTab("adcapure")}
-          className={`px-4 py-2 font-medium text-sm whitespace-nowrap ${
+          className={`px-4 py-3 font-medium text-sm whitespace-nowrap ${
             activeTab === "adcapure" ? "border-b-2 border-primary text-primary" : "text-gray-600 hover:text-gray-900"
           }`}
+          style={{ minHeight: "44px" }}
         >
           ADCAPure
         </button>
         <button
           onClick={() => setActiveTab("adcamat")}
-          className={`px-4 py-2 font-medium text-sm whitespace-nowrap ${
+          className={`px-4 py-3 font-medium text-sm whitespace-nowrap ${
             activeTab === "adcamat" ? "border-b-2 border-primary text-primary" : "text-gray-600 hover:text-gray-900"
           }`}
+          style={{ minHeight: "44px" }}
         >
           ADCAMat
         </button>
@@ -235,7 +238,50 @@ function AdcaTabs() {
                     <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
                     <span>3-way control valves DN15-150 / PN16-40 / 300˚C / flanged ends / CI-CS-SS</span>
                   </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                    <span>Blow down valves DN20-50 / PN16-40 / 400˚C / flanged ends / CS-SS</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                    <span>TDS valves DN15-40 / PN16-40 / 400˚C / flanged ends / CS-SS</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                    <span>Overflow valves DN15-80 / PN16-40 / 400˚C / flanged ends / CS-SS</span>
+                  </li>
                 </ul>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-medium mb-3">Self-acting temperature control valves</h4>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-3">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                    <span>Direct acting TR valves DN15-25 / PN16-40 / 400˚C / flanged/threaded ends / CS-SS</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-medium mb-3">Instrumentation</h4>
+                <p>
+                  Pressure transmitters, digital controllers, temperature probes, conductivity probes, 3/2 way solenoid
+                  valves, digital indicators, filter regulators, position indicators, etc.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-medium mb-3">Pipeline ancillaries</h4>
+                <p>
+                  Air & Gas vents, Strainers, Check valves, On-Off valves, Vacuum breakers, Sight glasses, Pressure &
+                  level gauges, Cocks & Siphones
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-medium mb-3">Actuators</h4>
+                <p>Pneumatic and electric linear actuators & accessories</p>
               </div>
             </div>
           </div>
@@ -244,7 +290,8 @@ function AdcaTabs() {
         {activeTab === "adcapure" && (
           <div>
             <h3 className="text-xl font-semibold mb-4">
-              ADCAPure – Complete range for Pharmaceutical, Food, Cosmetic, Fine chemical industries
+              ADCAPure – Complete range for Pharmaceutical, Food, Cosmetic, Fine chemical industries, clean steam, clean
+              air, nitrogen, oxygen, WFI, etc.
             </h3>
 
             <div className="space-y-6">
@@ -269,12 +316,35 @@ function AdcaTabs() {
                     <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
                     <span>Pressure sustaining valves DN8-50 / PN8 / 180˚C / ASME-ISO-DIN Clamp ends / SS</span>
                   </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                    <span>Blanketing valves DN15-25 / PN6-16 / 130˚C / ASME-ISO-DIN Clamp ends / SS</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-medium mb-3">Control Valves</h4>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-3">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                    <span>2-way control valves DN15-100 / PN16 / 170˚C / ASME Clamp or ETO ends / SS</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
+                    <span>3-way control valves DN15-100 / PN16 / 170˚C / ASME Clamp or ETO ends / SS</span>
+                  </li>
                 </ul>
               </div>
 
               <div>
                 <h4 className="text-lg font-medium mb-3">Safety valves</h4>
                 <p>DN20-40 / PN16 / 180˚C / ASME Clamp ends / SS</p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-medium mb-3">Pipeline ancillaries</h4>
+                <p>Air vents, Check valves, On-Off valves, Vacuum breakers, Sight glasses, Pressure gauges</p>
               </div>
             </div>
           </div>

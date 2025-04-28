@@ -3,17 +3,17 @@ import { ArrowLeft, Mail, Phone, MapPin, Clock } from "lucide-react"
 
 export default function ContactPage() {
   return (
-    <div className="container py-12 md:py-24">
+    <div className="container py-8 md:py-24">
       <div className="max-w-3xl mx-auto">
         <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
           <ArrowLeft className="h-4 w-4 mr-2" />
           Back to Home
         </Link>
 
-        <div className="industrial-card p-8 mb-8">
+        <div className="industrial-card p-5 md:p-8 mb-6 md:mb-8">
           <h1 className="text-3xl font-bold mb-6">Contact Us</h1>
 
-          <div className="grid gap-8 md:grid-cols-2">
+          <div className="grid gap-6 md:gap-8 md:grid-cols-2">
             <div className="space-y-6">
               <div>
                 <h3 className="text-xl font-semibold mb-4">Get in Touch</h3>
@@ -112,7 +112,7 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-md border border-gray-200">
+            <div className="bg-gray-50 p-4 md:p-6 rounded-md border border-gray-200">
               <h3 className="text-xl font-semibold mb-4">Send Us a Message</h3>
               <form className="space-y-4">
                 <div className="space-y-2">
@@ -148,7 +148,7 @@ export default function ContactPage() {
                   ></textarea>
                 </div>
 
-                <button type="submit" className="industrial-button w-full">
+                <button type="submit" className="industrial-button w-full" style={{ minHeight: "44px" }}>
                   Send Message
                 </button>
               </form>

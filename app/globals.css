@@ -87,9 +87,11 @@
 }
 
 /* Industrial components */
+/* Update the industrial-button class to be more touch-friendly */
 .industrial-button {
-  @apply relative inline-flex items-center justify-center px-6 py-3 overflow-hidden font-medium transition-all bg-primary text-white rounded-md hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:ring-offset-2;
+  @apply relative inline-flex items-center justify-center px-4 py-2 md:px-6 md:py-3 overflow-hidden font-medium transition-all bg-primary text-white rounded-md hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:ring-offset-2;
   box-shadow: 0 2px 0 rgba(0, 0, 0, 0.2);
+  min-height: 44px; /* Minimum touch target size */
 }
 
 .industrial-button:active {
@@ -100,6 +102,14 @@
 .industrial-card {
   @apply bg-white rounded-md border border-gray-200 overflow-hidden;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+@media (max-width: 640px) {
+  .industrial-card {
+    @apply rounded-sm;
+    border-left-width: 0;
+    border-right-width: 0;
+  }
 }
 
 .section-heading {
@@ -122,7 +132,8 @@
 
 /* PDF link styling */
 .pdf-link {
-  @apply flex items-center gap-2 py-2 px-4 rounded-md transition-colors hover:bg-gray-100;
+  @apply flex items-center gap-2 py-3 px-4 rounded-md transition-colors hover:bg-gray-100;
+  min-height: 44px;
 }
 
 .pdf-link-icon {
@@ -163,5 +174,67 @@
   .text-shadow-strong {
     text-shadow: 0 1px 1px rgba(255, 255, 255, 1), 0 1px 3px rgba(255, 255, 255, 0.9), 0 2px 5px
       rgba(255, 255, 255, 0.7);
+  }
+}
+
+/* Responsive touch target utilities */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.touch-target-height {
+  min-height: 44px;
+}
+
+.touch-target-width {
+  min-width: 44px;
+}
+
+/* Responsive spacing utilities */
+@media (max-width: 640px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .industrial-card {
+    border-radius: 0.375rem;
+  }
+
+  .section-heading {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .section-heading::after {
+    width: 40px;
+    height: 3px;
+  }
+}
+
+/* Improve form elements on mobile */
+@media (max-width: 640px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important; /* Prevents iOS zoom on focus */
+  }
+}
+
+/* Prevent content overflow */
+.text-wrap-balance {
+  text-wrap: balance;
+}
+
+.text-wrap-pretty {
+  text-wrap: pretty;
+}
+
+/* Improve scrolling on mobile */
+@media (max-width: 640px) {
+  .smooth-scroll {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
   }
 }

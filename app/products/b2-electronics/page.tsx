@@ -22,12 +22,15 @@ export default function B2ElectronicsPage() {
           </div>
 
           <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
+            <h2 className="text-2xl font-semibold mb-4">Welcome to B2 Electronics</h2>
             <p className="text-justify">
               B2 Electronics GmbH with its business division B2 High-Voltage is an internationally operating company,
               which develops, manufactures and distributes practically oriented high voltage equipment for simple cable
-              testing, cable diagnostics and on-site oil testing. Systems by B2 are benchmark worldwide for innovation,
-              low weight, compact dimensions and usability and prove themselves with energy suppliers all over the
-              world.
+              testing, cable diagnostics and on-site oil testing.
+            </p>
+            <p className="text-justify">
+              Systems by B2 are benchmark worldwide for innovation, low weight, compact dimensions and usability and
+              prove themselves with energy suppliers all over the world.
             </p>
 
             <h3 className="text-xl font-semibold mt-8 mb-4">The VLF diagnostics systems</h3>
@@ -52,38 +55,28 @@ export default function B2ElectronicsPage() {
               and their connections (joints and terminations), often caused by mechanical damage due to a faulty
               installation process.
             </p>
+
+            <h3 className="text-xl font-semibold mt-8 mb-4">B2 Suite® Software</h3>
+            <p className="text-justify">
+              provides a comprehensive "all-in-one" software solution for testing, diagnosis and management with a
+              comprehensive database.
+            </p>
+
+            <h3 className="text-xl font-semibold mt-8 mb-4">The BA series of on-site oil testers</h3>
+            <p className="text-justify">
+              from B2 have ultrafast switch-off time and offers a clear detection of breakdown. The use of modern
+              mineral or silicon oils, as well as new ester-fluids generates new challenges for oil testing. An
+              ultrafast switch-off time ({"<"} 5 µs) is essential, for reliable, trustworthy and repeatability of any
+              series of tests performed. Moreover, the direct measurement of the output voltage and the oscillographic
+              display of the arc event present a precise and reliable analysis of the breakdown. The test results enable
+              plant operators to evaluate the condition of the insulating oil, allowing them to assess on the need for
+              substitution of the oil.
+            </p>
           </div>
 
           {/* Certification Banner */}
           <div className="mt-8 mb-4">
             <p className="text-center mb-4 font-medium">B2 Electronics is an ISO 9001:2015, CE certificated company.</p>
-          </div>
-        </div>
-
-        {/* Additional Features Section */}
-        <div className="industrial-card p-8 mb-8">
-          <h3 className="text-xl font-semibold mb-6">Additional Features</h3>
-          <div className="space-y-6">
-            <div>
-              <h4 className="text-lg font-medium mb-2">B2 Suite® Software</h4>
-              <p className="text-justify">
-                provides a comprehensive "all-in-one" software solution for testing, diagnosis and management with a
-                comprehensive database.
-              </p>
-            </div>
-
-            <div>
-              <h4 className="text-lg font-medium mb-2">The BA series of on-site oil testers</h4>
-              <p className="text-justify">
-                from B2 have ultrafast switch-off time and offers a clear detection of breakdown. The use of modern
-                mineral or silicon oils, as well as new ester-fluids generates new challenges for oil testing. An
-                ultrafast switch-off time ({"<"} 5 µs) is essential, for reliable, trustworthy and repeatability of any
-                series of tests performed. Moreover, the direct measurement of the output voltage and the oscillographic
-                display of the arc event present a precise and reliable analysis of the breakdown. The test results
-                enable plant operators to evaluate the condition of the insulating oil, allowing them to assess on the
-                need for substitution of the oil.
-              </p>
-            </div>
           </div>
         </div>
 

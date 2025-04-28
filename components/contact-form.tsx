@@ -90,7 +90,7 @@ export default function ContactForm() {
             status.isSuccess
               ? "bg-gradient-to-r from-green-50 to-green-100 border-l-4 border-green-500"
               : "bg-gradient-to-r from-red-50 to-red-100 border-l-4 border-red-500"
-          } rounded-md shadow-lg overflow-hidden`}
+          } rounded-md shadow-lg overflow-hidden w-[calc(100%-2rem)] sm:w-auto`}
         >
           <div className="p-4 flex items-start">
             <div className="flex-shrink-0">
@@ -142,7 +142,7 @@ export default function ContactForm() {
       )}
 
       <form onSubmit={handleSubmit} className="space-y-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
           <div>
             <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">
               Name *
@@ -154,7 +154,8 @@ export default function ContactForm() {
               value={formData.name}
               onChange={handleChange}
               required
-              className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              style={{ minHeight: "44px" }}
             />
           </div>
           <div>
@@ -168,12 +169,13 @@ export default function ContactForm() {
               value={formData.email}
               onChange={handleChange}
               required
-              className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              style={{ minHeight: "44px" }}
             />
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
           <div>
             <label htmlFor="subject" className="block text-sm font-medium text-gray-700 mb-1">
               Subject
@@ -221,7 +223,8 @@ export default function ContactForm() {
           <button
             type="submit"
             disabled={status.isSubmitting}
-            className="px-6 py-3 bg-blue-600 text-white rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 disabled:opacity-50 transition-colors"
+            className="w-full sm:w-auto px-6 py-3 bg-blue-600 text-white rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 disabled:opacity-50 transition-colors"
+            style={{ minHeight: "44px" }}
           >
             {status.isSubmitting ? "Sending..." : "Send Message"}
           </button>

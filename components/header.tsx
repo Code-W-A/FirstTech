@@ -43,7 +43,7 @@ export default function Header() {
         isScrolled ? "bg-[#d8e0e9]/95 backdrop-blur-sm shadow-md" : "bg-[#d8e0e9]"
       }`}
     >
-      <div className="container flex h-16 items-center justify-between">
+      <div className="container flex h-14 md:h-16 items-center justify-between">
         {/* Left navigation buttons - hidden on mobile */}
         <div className="hidden md:flex items-center space-x-2">
           <Link
@@ -68,9 +68,10 @@ export default function Header() {
 
         {/* Mobile hamburger menu button */}
         <button
-          className="md:hidden flex items-center justify-center bg-[#c4ccd6] p-1.5 rounded border border-black text-black"
+          className="md:hidden flex items-center justify-center bg-[#c4ccd6] p-2 rounded border border-black text-black"
           onClick={() => setIsMobileMenuOpen(true)}
           aria-label="Open menu"
+          style={{ minHeight: "44px", minWidth: "44px" }}
         >
           <Menu className="h-5 w-5" />
         </button>
@@ -78,10 +79,10 @@ export default function Header() {
         {/* Logo in center */}
         <Link href="/" className="absolute left-1/2 transform -translate-x-1/2 flex items-center">
           <div className="flex items-baseline">
-            <span className="text-3xl font-bold text-black">
+            <span className="text-2xl md:text-3xl font-bold text-black">
               F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span>
             </span>
-            <span className="text-[14px] ml-1 text-black font-normal">since 2000</span>
+            <span className="text-[12px] md:text-[14px] ml-1 text-black font-normal">since 2000</span>
           </div>
         </Link>
 
@@ -117,7 +118,7 @@ export default function Header() {
 
           {/* Sidebar - Full height, fixed position, and high z-index */}
           <div
-            className="fixed top-0 left-0 bottom-0 w-[80%] max-w-sm bg-[#d8e0e9] z-[999] flex flex-col shadow-xl"
+            className="fixed top-0 left-0 bottom-0 w-[85%] max-w-sm bg-[#d8e0e9] z-[999] flex flex-col shadow-xl"
             style={{ height: "100vh", overflowY: "auto" }}
           >
             {/* Header - Sticky at the top */}
@@ -129,9 +130,10 @@ export default function Header() {
                 <span className="text-[14px] ml-1 text-black font-normal">since 2000</span>
               </div>
               <button
-                className="bg-[#c4ccd6] p-1.5 rounded border border-black text-black"
+                className="bg-[#c4ccd6] p-2 rounded border border-black text-black"
                 onClick={() => setIsMobileMenuOpen(false)}
                 aria-label="Close menu"
+                style={{ minHeight: "44px", minWidth: "44px" }}
               >
                 <X className="h-5 w-5" />
               </button>
@@ -142,36 +144,41 @@ export default function Header() {
               <nav className="flex flex-col space-y-3">
                 <Link
                   href="/"
-                  className="bg-[#c4ccd6] px-4 py-2.5 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
+                  className="bg-[#c4ccd6] px-4 py-3 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
                   onClick={() => setIsMobileMenuOpen(false)}
+                  style={{ minHeight: "44px", display: "flex", alignItems: "center", justifyContent: "center" }}
                 >
                   Home
                 </Link>
                 <Link
                   href="/about"
-                  className="bg-[#c4ccd6] px-4 py-2.5 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
+                  className="bg-[#c4ccd6] px-4 py-3 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
                   onClick={() => setIsMobileMenuOpen(false)}
+                  style={{ minHeight: "44px", display: "flex", alignItems: "center", justifyContent: "center" }}
                 >
                   About
                 </Link>
                 <Link
                   href="/news"
-                  className="bg-[#c4ccd6] px-4 py-2.5 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
+                  className="bg-[#c4ccd6] px-4 py-3 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
                   onClick={() => setIsMobileMenuOpen(false)}
+                  style={{ minHeight: "44px", display: "flex", alignItems: "center", justifyContent: "center" }}
                 >
                   News
                 </Link>
                 <Link
                   href="/collaborations"
-                  className="bg-[#c4ccd6] px-4 py-2.5 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
+                  className="bg-[#c4ccd6] px-4 py-3 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
                   onClick={() => setIsMobileMenuOpen(false)}
+                  style={{ minHeight: "44px", display: "flex", alignItems: "center", justifyContent: "center" }}
                 >
                   Collaborations
                 </Link>
                 <Link
                   href="/contact"
-                  className="bg-[#c4ccd6] px-4 py-2.5 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
+                  className="bg-[#c4ccd6] px-4 py-3 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
                   onClick={() => setIsMobileMenuOpen(false)}
+                  style={{ minHeight: "44px", display: "flex", alignItems: "center", justifyContent: "center" }}
                 >
                   Contact
                 </Link>

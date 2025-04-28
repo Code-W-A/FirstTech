@@ -30,17 +30,19 @@ export default function Home() {
         <div className="container px-4 md:px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
             {/* Testing & Monitoring Column */}
-            <div className="flex flex-col bg-gradient-to-b from-red-50 to-white p-6 rounded-xl">
-              <div className="mb-6 text-center min-h-[180px] flex flex-col">
-                <h2 className="section-heading text-red-700">HV/MV/LV Testing & Monitoring Systems</h2>
-                <p className="text-gray-700 md:text-lg mt-3 text-justify flex-grow">
+            <div className="flex flex-col bg-gradient-to-b from-red-50 to-white p-4 md:p-6 rounded-xl">
+              <div className="mb-4 md:mb-6 text-center min-h-0 md:min-h-[180px] flex flex-col">
+                <h2 className="section-heading text-red-700 text-xl md:text-2xl">
+                  HV/MV/LV Testing & Monitoring Systems
+                </h2>
+                <p className="text-gray-700 text-sm md:text-lg mt-3 text-justify flex-grow">
                   Comprehensive solutions for high, medium, and low voltage testing and monitoring systems for
                   industrial applications. Our equipment ensures reliability, safety, and compliance with industry
                   standards.
                 </p>
               </div>
 
-              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-8 h-[300px]">
+              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-4 md:mb-8 h-[200px] md:h-[300px]">
                 <Image
                   src="/images/monitoring-systems.jpg"
                   width={600}
@@ -53,30 +55,30 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8 h-[280px] overflow-y-auto">
+              <div className="grid grid-cols-1 gap-3 mb-4 md:mb-8">
                 {testingProducts.map((product) => (
                   <ProductButton key={product.href} name={product.name} href={product.href} />
                 ))}
               </div>
 
-              <div className="mt-auto flex justify-start h-[50px]">
+              <div className="mt-auto flex justify-start">
                 <ContactButton email="tehnic@firsttech.ro" phone="+40726722011" label="Contact Technical Support" />
               </div>
             </div>
 
             {/* Industrial Valves Column */}
-            <div className="flex flex-col bg-gradient-to-b from-blue-50 to-white p-6 rounded-xl">
-              <div className="mb-6 text-center min-h-[180px] flex flex-col">
-                <h2 className="section-heading blue text-blue-700">
+            <div className="flex flex-col bg-gradient-to-b from-blue-50 to-white p-4 md:p-6 rounded-xl">
+              <div className="mb-4 md:mb-6 text-center min-h-0 md:min-h-[180px] flex flex-col">
+                <h2 className="section-heading blue text-blue-700 text-xl md:text-2xl">
                   Control, Regulating, Safety & On/Off Industrial Valves
                 </h2>
-                <p className="text-gray-700 md:text-lg mt-3 text-justify flex-grow">
+                <p className="text-gray-700 text-sm md:text-lg mt-3 text-justify flex-grow">
                   High-quality industrial valves and accessories for various applications, ensuring reliability and
                   performance in demanding industrial environments.
                 </p>
               </div>
 
-              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-8 h-[300px]">
+              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-4 md:mb-8 h-[200px] md:h-[300px]">
                 <Image
                   src="/images/valves.jpg"
                   width={600}
@@ -89,13 +91,13 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8 h-[280px] overflow-y-auto">
+              <div className="grid grid-cols-1 gap-3 mb-4 md:mb-8">
                 {valveProducts.map((product) => (
                   <ProductButton key={product.href} name={product.name} href={product.href} />
                 ))}
               </div>
 
-              <div className="mt-auto flex justify-start h-[50px]">
+              <div className="mt-auto flex justify-start">
                 <ContactButton email="office@firsttech.ro" phone="+40723229022" label="Contact Sales Office" />
               </div>
             </div>

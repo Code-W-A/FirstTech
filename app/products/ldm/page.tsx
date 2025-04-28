@@ -46,57 +46,131 @@ export default function LdmPage() {
           </div>
 
           <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
-            <h2 className="text-2xl font-semibold mb-4">Welcome to LDM</h2>
+            <h2 className="text-2xl font-semibold mb-4">Welcome to LDM Valves</h2>
             <p className="text-justify">
-              LDM is a leading European manufacturer of industrial valves for the power, chemical, and process
-              industries. With over 100 years of experience, LDM specializes in control valves, pressure reducing
-              valves, safety valves, and other industrial applications.
+              LDM is strongly export-oriented company with more than 220 employees and LDM industrial valves can be
+              found worldwide particularly in power generation, industrial processes, heating, ventilation, air
+              conditioning, gas industry and other applications. LDM product range includes control valves, shut-off
+              valves and safety valves in pressure ranges from PN 6 to PN 630 and dimensions from DN 10 to DN 600. The
+              wide product portfolio is a reason why LDM valves can be found in almost all fields of human activities
+              where it is necessary to control a flow, pressure or temperature.
             </p>
 
-            <h3 className="text-xl font-semibold mt-8 mb-4">Key Products</h3>
+            <p className="text-justify">
+              LDM has also well-established and certified integrated quality management system according to standards
+              ISO 9001, ISO 14001 and OHSAS 18001 which it is ensuring permanent quality and a high level of all company
+              processes.
+            </p>
+
+            <h3 className="text-xl font-semibold mt-8 mb-4">PRODUCTS</h3>
+
+            <h4 className="text-lg font-semibold mt-6 mb-3">Control & Shut-Off valves</h4>
             <ul className="space-y-2">
               <li className="flex items-start gap-2">
                 <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                 <span className="text-justify">
-                  Control Valves - DN15-600/PN16-400/550°C/threaded-flanged-welded ends
+                  RV200 (2xx) 2/3 ways, body material CI-CS-SS, DN15-600, flanges PN16-40, Tmax 500˚C, Ex
                 </span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                 <span className="text-justify">
-                  Pressure Reducing Valves - DN25-400/PN16-400/550°C/threaded-flanged-welded ends
-                </span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify">
-                  Desuperheaters - DN25-300/PN16-400/550°C/threaded-flanged-welded ends
-                </span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify">Butterfly Valves - DN80-1600/PN10-40/400°C/flanged-welded ends</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify">
-                  Safety Valves - DN15-200/PN16-400/550°C/threaded-flanged-welded ends
+                  RV300 (3xx) 2 ways, body material CS-SS, DN15-400, flanges-weldings PN16-63, Tmax 550 ˚C, Ex
                 </span>
               </li>
             </ul>
 
-            <h3 className="text-xl font-semibold mt-8 mb-4">Applications</h3>
-            <p className="text-justify">
-              LDM valves are designed for a wide range of applications including power generation, district heating,
-              chemical industry, oil & gas, food processing, and other industrial processes. Their products are known
-              for high quality, reliability, and performance in demanding conditions.
-            </p>
+            <h4 className="text-lg font-semibold mt-6 mb-3">Control valves</h4>
+            <ul className="space-y-2">
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">
+                  RV100 (1xx) 2/3 ways, body material Brass-CI, DN15-150, threaded-flanges PN16-25, Tmax 150˚C
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">RV700 / RV800 / RV900 / G special application valves</span>
+              </li>
+            </ul>
 
-            <h3 className="text-xl font-semibold mt-8 mb-4">Certifications</h3>
-            <p className="text-justify">
-              LDM's products are manufactured according to ISO 9001:2015 quality management systems and comply with
-              international standards and directives including PED 2014/68/EU, ATEX 2014/34/EU, API, and ASME.
-            </p>
+            <h4 className="text-lg font-semibold mt-6 mb-3">Shut-off valves</h4>
+            <ul className="space-y-2">
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">
+                  UV100 (1xx) 2 ways, body material CI, DN15-300, flanges PN16, Tmax 300˚C
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">
+                  UV200 (2xx) 2 ways, body material CI-CS-SS, DN15-400, flanges PN16-40, Tmax 400˚C, Ex
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">UV500/900 special application valves</span>
+              </li>
+            </ul>
+
+            <h4 className="text-lg font-semibold mt-6 mb-3">Pressure & temperature regulators</h4>
+            <ul className="space-y-2">
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">
+                  RD100 (1xxx) 2 ways, body material Brass-CI, DN15-50, threaded-flanges PN16-25, Tmax 180˚C,
+                  differential-output-input
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">
+                  RD200 (2xxx) 2 ways, body material CI, DN65-150, threaded-flanges PN16-25, Tmax 180˚C,
+                  differential-output-input-bypass
+                </span>
+              </li>
+            </ul>
+
+            <h4 className="text-lg font-semibold mt-6 mb-3">Safety valves</h4>
+            <ul className="space-y-2">
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">
+                  PV61 (61xx) body material CI-CS, DN15-400, flanges PN16-100, Tmax 450˚C, full lift open bonnet
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">
+                  PV63 (63xx) body material CI-CS-SS, DN15-400, flanges PN16-100, Tmax 400˚C, full lift closed bonnet
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">
+                  PV25 (25xx) body material CI-CS-SS, DN15-200, flanges PN16-40, Tmax 450˚C, proportional closed bonnet
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">SIZ1508/9 special safety valves & accessories</span>
+              </li>
+            </ul>
+
+            <h4 className="text-lg font-semibold mt-6 mb-3">Check valves - Check closing valves</h4>
+            <ul className="space-y-2">
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">ZV200 body material CS-SS, DN15-200, flanges PN16-40, Tmax 400˚C</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-justify">
+                  UV/ZV926 body material CS, DN15-65, flanges-weldings PN16-630, Tmax 600˚C
+                </span>
+              </li>
+            </ul>
           </div>
 
           {/* Certification Banner */}
