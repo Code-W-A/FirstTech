@@ -2,10 +2,11 @@ import Link from "next/link"
 import { ArrowLeft, CheckCircle, Download, FileText } from "lucide-react"
 import ContactButton from "@/components/contact-button"
 import ProductImageGallery from "@/components/product-image-gallery"
+import DocumentDownloadCard from "@/components/DocumentDownloadCard"
 
 export default function AtagorPage() {
   return (
-    <div className="container py-12 md:py-24">
+    <div className="container py-12 md:py-12">
       <div className="max-w-5xl mx-auto">
         <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
           <ArrowLeft className="h-4 w-4 mr-2" />
@@ -21,29 +22,6 @@ export default function AtagorPage() {
             <p className="text-xl text-muted-foreground mt-2 text-shadow-light">
               Active and passive corrosion protection
             </p>
-          </div>
-
-          {/* PDF Download Button - Top */}
-          <div className="mt-6 pt-4 border-t border-gray-200 mb-8">
-            <h4 className="text-sm font-medium mb-3 text-shadow-light">Featured Documentation</h4>
-            <div className="p-4 bg-white/80 backdrop-blur-sm rounded-md border border-gray-200 shadow-sm">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center">
-                  <FileText className="h-10 w-10 text-red-500 mr-3" />
-                  <div>
-                    <p className="font-medium">ATAGOR Product Overview</p>
-                    <p className="text-sm text-gray-500">3.6 MB • PDF Document</p>
-                  </div>
-                </div>
-                <a
-                  href="#"
-                  className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-                >
-                  <Download className="h-4 w-4 mr-2" />
-                  Download
-                </a>
-              </div>
-            </div>
           </div>
 
           <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
@@ -175,26 +153,30 @@ export default function AtagorPage() {
           </div>
 
           {/* Additional Documentation */}
-          <div className="mt-6 pt-4 border-t border-gray-200 mb-8">
+          <div className="mt-6 pt-4 mb-8">
             <h4 className="text-sm font-medium mb-3 text-shadow-light">Additional Documentation</h4>
-            <div className="p-4 bg-white/80 backdrop-blur-sm rounded-md border border-gray-200 shadow-sm">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center">
-                  <FileText className="h-10 w-10 text-red-500 mr-3" />
-                  <div>
-                    <p className="font-medium">ATAGOR Technical Catalog</p>
-                    <p className="text-sm text-gray-500">5.2 MB • PDF Document</p>
-                  </div>
-                </div>
-                <a
-                  href="#"
-                  className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-                >
-                  <Download className="h-4 w-4 mr-2" />
-                  Download
-                </a>
-              </div>
-            </div>
+            <DocumentDownloadCard
+      
+      title={"Atagor"}
+      fileName={"Atagor.pdf"}
+      folder="Atagor"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
+            <DocumentDownloadCard
+      
+      title={"Atagor - Anti-corrosion Solutions"}
+      fileName={"Atagor - Anti-corrosion Solutions.pdf"}
+      folder="Atagor"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
+            <DocumentDownloadCard
+      
+      title={"Atagor - FiberFlo - Composite Pipes & Fittings EN"}
+      fileName={"Atagor - FiberFlo - Composite Pipes & Fittings EN.pdf"}
+      folder="Atagor"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
+
           </div>
 
           <div className="mt-8">

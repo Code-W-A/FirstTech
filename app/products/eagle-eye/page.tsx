@@ -4,8 +4,12 @@ import ContactButton from "@/components/contact-button"
 import { ProductImageGallery } from "@/components/product-image-gallery"
 
 export default function EagleEyePage() {
+  const docs = [
+    { title: "Eagle Eye Power Solutions" },
+    { title: "Eagle Eye" },
+  ];
   return (
-    <div className="container py-12 md:py-24">
+    <div className="container py-12 md:py-12">
       <div className="max-w-5xl mx-auto">
         <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
           <ArrowLeft className="h-4 w-4 mr-2" />
@@ -83,88 +87,40 @@ export default function EagleEyePage() {
           </div>
         </div>
 
-        {/* Product Features Section */}
-        <div className="industrial-card p-8 mb-8">
-          <h3 className="text-xl font-semibold mb-6">Key Products</h3>
-          <div className="space-y-6">
-            <div>
-              <h4 className="text-lg font-medium mb-2">Battery Monitoring System</h4>
-              <p className="text-justify">
-                The Battery Monitoring System is designed to measure the ageing status of up to 448 jars (or 448 cells)
-                by measuring and recording: string voltage and current, as well as jar/cell voltage, internal
-                resistance, connection resistance, and temperature. It ensures backup power systems are optimally
-                maintained in large-scale environments.
-              </p>
-            </div>
-
-            <div>
-              <h4 className="text-lg font-medium mb-2">Portable Battery Testers</h4>
-              <p className="text-justify">
-                The IBEX-Series portable battery testers are the fastest, smallest and most accurate battery testers in
-                the industry today. Ensure reliability of backup power systems and prevent unexpected failures with the
-                IBEX-Series. Eagle Eye Power Solutions offers multiple IBEX kit options to meet any company's needs and
-                budget. Test Internal Ohmic Resistance (R) or Conductance (Siemens), Jar Voltage (V), Ripple Current,
-                Temperature, and Strap Resistance to ensure you are testing per IEEE and NERC Recommendations.
-              </p>
-            </div>
-
-            <div>
-              <h4 className="text-lg font-medium mb-2">Digital Hydrometer / Specific Gravity Tester</h4>
-              <p className="text-justify">
-                The digital hydrometer / specific gravity tester is specifically designed to quickly & safely measure
-                the temperature-compensated specific gravity of your batteries. Such devices are critical in determining
-                the charge level of lead-acid batteries, without touching any liquid or cumbersome cleaning.
-                Single-handed automatic operation makes this method 10x faster than conventional glass hydrometer and
-                thermometer methods. Measure specific gravity and temperature simultaneously with a press of a button.
-              </p>
-            </div>
-
-            <div>
-              <h4 className="text-lg font-medium mb-2">DC/AC Load Banks</h4>
-              <p className="text-justify">
-                DC Load Banks are designed for discharge testing, battery capacity testing, acceptance testing, battery
-                maintenance and other testing for DC power with a load. The LB-Series load banks are portable, economic,
-                easy-to-use and come complete with DataView Software for data management and analysis. The AC Load Bank
-                Series are the smallest AC load banks in the industry that offer unmatched capacities with rugged
-                durability. Each load bank is fully self-contained and designed for portable AC load testing that can
-                easily withstand harsh testing environments. Our patent-pending resistor design and assembly make it
-                possible to achieve smaller portable load banks than anyone in the industry.
-              </p>
-            </div>
-
-            <div>
-              <h4 className="text-lg font-medium mb-2">Ground Fault Locator</h4>
-              <p className="text-justify">
-                The ground fault locator is an essential instrument to pinpoint faulty grounding where electrical cables
-                have breakage and lost to the ground. The unit deals with current leakage of DC systems with high
-                resistance. The GFL-1000 is built based on years of field experience in different DC systems to
-                fast-detect, track and locate virtual grounding faults.
-              </p>
-            </div>
-          </div>
-        </div>
+ 
 
         {/* Documentation Section */}
         <div className="industrial-card p-8 mb-8">
           <h3 className="text-xl font-semibold mb-6">Documentation</h3>
-          <div className="p-4 bg-white rounded-md border border-gray-200 shadow-sm">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center">
-                <FileText className="h-10 w-10 text-red-500 mr-3" />
-                <div>
-                  <p className="font-medium">Eagle Eye Product Catalog</p>
-                  <p className="text-sm text-gray-500">3.2 MB • PDF Document</p>
+          {docs.map((doc) => {
+              const fileName = `${doc.title}.pdf`;
+              const filePath = `/documents/Eagle/${encodeURIComponent(fileName)}`;
+
+              return (
+                <div
+                  key={doc.title}
+                  className="mt-2 p-4 bg-white/80 backdrop-blur-sm rounded-md border border-gray-200 shadow-sm"
+                >
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center">
+                      <FileText className="h-10 w-10 text-red-500 mr-3" />
+                      <div>
+                        <p className="font-medium">{doc.title}</p>
+                        <p className="text-sm text-gray-500">• PDF Document</p>
+                      </div>
+                    </div>
+                    <a
+                      href={filePath}
+                      download={fileName}
+                      className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
+                    >
+                      <Download className="h-4 w-4 mr-2" />
+                      Descarcă
+                    </a>
+                  </div>
                 </div>
-              </div>
-              <a
-                href="#"
-                className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-              >
-                <Download className="h-4 w-4 mr-2" />
-                Download
-              </a>
-            </div>
-          </div>
+              )
+            })}
         </div>
 
         {/* Contact Section */}

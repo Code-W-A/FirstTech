@@ -49,7 +49,7 @@ export default function NewsPage() {
   const regularArticles = newsItems.filter((item) => !item.featured)
 
   return (
-    <div className="py-8 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
+    <div className="py-8 md:py-12 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
       <div className="container">
         <div className="max-w-5xl mx-auto">
           <h1 className="text-3xl md:text-4xl font-bold mb-12 text-center">Latest News</h1>

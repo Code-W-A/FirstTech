@@ -119,7 +119,7 @@ export default function NewsArticlePage() {
         },
         {
           type: "image",
-          src: "/images/news/omicron-equipment-2.png",
+          src: "/images/news/poza4.jpg",
           alt: "Omicron Testing Equipment Close-up",
         },
       ],
@@ -146,7 +146,7 @@ export default function NewsArticlePage() {
   }
 
   return (
-    <div className="py-8 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
+    <div className="py-8 md:py-12 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
       <div className="container">
         <div className="max-w-4xl mx-auto">
           {/* Breadcrumb */}
@@ -184,21 +184,17 @@ export default function NewsArticlePage() {
 
           {/* Featured Image */}
           <div
-            className="relative h-48 md:h-96 rounded-xl overflow-hidden mb-6 md:mb-8 cursor-pointer"
+            className="relative h-48 md:h-96 rounded-xl overflow-hidden mb-6 md:mb-8"
             onClick={() => openModal(article.image, article.title)}
           >
             <Image
-              src={article.image || "/placeholder.svg"}
-              alt={article.title}
+        src={article.image}
+        alt={article.title}
               fill
               className="object-contain"
               sizes="(max-width: 768px) 100vw, 800px"
             />
-            <div className="absolute inset-0 bg-transparent hover:bg-black/10 transition-colors flex items-center justify-center opacity-0 hover:opacity-100">
-              <span className="bg-black/70 text-white px-4 py-2 rounded-full text-sm flex items-center gap-1">
-                <Search size={16} /> View larger
-              </span>
-            </div>
+         
           </div>
 
           {/* Article Content */}
@@ -217,7 +213,7 @@ export default function NewsArticlePage() {
                       {section.images.map((img, imgIndex) => (
                         <div
                           key={imgIndex}
-                          className="relative h-64 md:h-80 rounded-lg overflow-hidden cursor-pointer group"
+                          className="relative h-64 md:h-80 rounded-lg overflow-hidden group"
                           onClick={() => openModal(img.src, img.alt)}
                         >
                           <Image
@@ -227,11 +223,7 @@ export default function NewsArticlePage() {
                             className="object-contain"
                             sizes="(max-width: 768px) 100vw, 400px"
                           />
-                          <div className="absolute inset-0 bg-transparent group-hover:bg-black/10 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
-                            <span className="bg-black/70 text-white px-4 py-2 rounded-full text-sm flex items-center gap-1">
-                              <Search size={16} /> View larger
-                            </span>
-                          </div>
+                        
                         </div>
                       ))}
                     </div>
@@ -240,7 +232,7 @@ export default function NewsArticlePage() {
                   return (
                     <div
                       key={index}
-                      className="relative h-64 md:h-96 rounded-lg overflow-hidden my-8 cursor-pointer group"
+                      className="relative h-64 md:h-96 rounded-lg overflow-hidden my-8 group"
                       onClick={() => openModal(section.src, section.alt)}
                     >
                       <Image
@@ -250,11 +242,7 @@ export default function NewsArticlePage() {
                         className="object-contain"
                         sizes="(max-width: 768px) 100vw, 800px"
                       />
-                      <div className="absolute inset-0 bg-transparent group-hover:bg-black/10 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
-                        <span className="bg-black/70 text-white px-4 py-2 rounded-full text-sm flex items-center gap-1">
-                          <Search size={16} /> View larger
-                        </span>
-                      </div>
+                  
                     </div>
                   )
                 }
@@ -265,15 +253,7 @@ export default function NewsArticlePage() {
         </div>
       </div>
 
-      {/* Image Modal */}
-      {modalImage && (
-        <ImageModal
-          isOpen={!!modalImage}
-          onClose={closeModal}
-          src={modalImage.src || "/placeholder.svg"}
-          alt={modalImage.alt}
-        />
-      )}
+   
     </div>
   )
 }

@@ -119,13 +119,13 @@ export default function CollaborationsPage() {
                     </svg>
                   </Link>
 
-                  <a
+                  {/* <a
                     href="#"
                     className="text-sm text-gray-500 hover:text-gray-700 flex items-center"
                     aria-label={`Visit ${collaboration.name} website`}
                   >
                     <ExternalLink className="h-4 w-4" />
-                  </a>
+                  </a> */}
                 </div>
               </div>
             </div>

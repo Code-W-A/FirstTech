@@ -3,10 +3,11 @@ import Image from "next/image"
 import { ArrowLeft, CheckCircle, Download, FileText } from "lucide-react"
 import ContactButton from "@/components/contact-button"
 import { ProductImageGallery } from "@/components/product-image-gallery"
+import DocumentDownloadCard from "@/components/DocumentDownloadCard"
 
 export default function LdmPage() {
   return (
-    <div className="container py-12 md:py-24">
+    <div className="container py-12 md:py-12">
       <div className="max-w-5xl mx-auto">
         <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
           <ArrowLeft className="h-4 w-4 mr-2" />
@@ -22,29 +23,7 @@ export default function LdmPage() {
             <p className="text-xl text-muted-foreground mt-2">Control & Regulating Valves</p>
           </div>
 
-          {/* PDF Download Button - Top */}
-          <div className="mt-6 pt-4 border-t border-gray-200 mb-8">
-            <h4 className="text-sm font-medium mb-3">Featured Documentation</h4>
-            <div className="p-4 bg-white/80 backdrop-blur-sm rounded-md border border-gray-200 shadow-sm">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center">
-                  <FileText className="h-10 w-10 text-red-500 mr-3" />
-                  <div>
-                    <p className="font-medium">LDM Product Overview</p>
-                    <p className="text-sm text-gray-500">2.4 MB • PDF Document</p>
-                  </div>
-                </div>
-                <a
-                  href="#"
-                  className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-                >
-                  <Download className="h-4 w-4 mr-2" />
-                  Download
-                </a>
-              </div>
-            </div>
-          </div>
-
+       
           <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
             <h2 className="text-2xl font-semibold mb-4">Welcome to LDM Valves</h2>
             <p className="text-justify">
@@ -173,44 +152,33 @@ export default function LdmPage() {
             </ul>
           </div>
 
-          {/* Certification Banner */}
-          <div className="mt-8 mb-4">
-            <div className="relative h-16 md:h-20 bg-transparent">
-              <Image
-                src="/diverse-certification-marks.png"
-                alt="LDM Certifications and Quality Standards"
-                fill
-                className="object-contain"
-                style={{ objectPosition: "center" }}
-              />
-            </div>
-            <p className="text-xs text-center text-gray-500 mt-2">
-              LDM products are certified to the highest international standards and quality requirements
-            </p>
-          </div>
+
         </div>
 
         {/* Additional Documentation */}
         <div className="industrial-card p-8 mb-8">
           <h3 className="text-xl font-semibold mb-6">Additional Documentation</h3>
-          <div className="p-4 bg-white rounded-md border border-gray-200 shadow-sm">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center">
-                <FileText className="h-10 w-10 text-red-500 mr-3" />
-                <div>
-                  <p className="font-medium">LDM Complete Catalog</p>
-                  <p className="text-sm text-gray-500">5.8 MB • PDF Document</p>
-                </div>
-              </div>
-              <a
-                href="#"
-                className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-              >
-                <Download className="h-4 w-4 mr-2" />
-                Download
-              </a>
-            </div>
-          </div>
+          <DocumentDownloadCard
+      
+      title={"LDM"}
+      fileName={"LDM.pdf"}
+      folder="LDM"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
+          <DocumentDownloadCard
+      
+      title={"Overview Heating"}
+      fileName={"Overview Heating.pdf"}
+      folder="LDM"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
+          <DocumentDownloadCard
+      
+      title={"Overview Power Generation"}
+      fileName={"Overview Power Generation.pdf"}
+      folder="LDM"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
         </div>
 
         {/* Contact Section */}
@@ -233,7 +201,7 @@ export default function LdmPage() {
           <ProductImageGallery
             images={[
               {
-                src: "/images/ldm-valves.png",
+                src: "/images/ldm/LDM.png",
                 alt: "LDM Control & Regulating Valves",
               },
             ]}

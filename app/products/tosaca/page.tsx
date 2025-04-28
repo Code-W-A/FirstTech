@@ -3,10 +3,11 @@ import Image from "next/image"
 import { ArrowLeft, CheckCircle, Download, FileText } from "lucide-react"
 import ContactButton from "@/components/contact-button"
 import { ProductImageGallery } from "@/components/product-image-gallery"
+import DocumentDownloadCard from "@/components/DocumentDownloadCard"
 
 export default function TosacaPage() {
   return (
-    <div className="container py-12 md:py-24">
+    <div className="container py-12 md:py-12">
       <div className="max-w-5xl mx-auto">
         <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
           <ArrowLeft className="h-4 w-4 mr-2" />
@@ -137,45 +138,20 @@ export default function TosacaPage() {
         {/* Documentation Section */}
         <div className="industrial-card p-8 mb-8">
           <h3 className="text-xl font-semibold mb-6">Documentation</h3>
-          <div className="space-y-4">
-            <div className="p-4 bg-white rounded-md border border-gray-200 shadow-sm">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center">
-                  <FileText className="h-10 w-10 text-red-500 mr-3" />
-                  <div>
-                    <p className="font-medium">TOSACA Product Overview</p>
-                    <p className="text-sm text-gray-500">3.2 MB • PDF Document</p>
-                  </div>
-                </div>
-                <a
-                  href="#"
-                  className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-                >
-                  <Download className="h-4 w-4 mr-2" />
-                  Download
-                </a>
-              </div>
-            </div>
-
-            <div className="p-4 bg-white rounded-md border border-gray-200 shadow-sm">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center">
-                  <FileText className="h-10 w-10 text-red-500 mr-3" />
-                  <div>
-                    <p className="font-medium">TOSACA Technical Catalog</p>
-                    <p className="text-sm text-gray-500">5.1 MB • PDF Document</p>
-                  </div>
-                </div>
-                <a
-                  href="#"
-                  className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-                >
-                  <Download className="h-4 w-4 mr-2" />
-                  Download
-                </a>
-              </div>
-            </div>
-          </div>
+          <DocumentDownloadCard
+      
+      title={"Tosaca"}
+      fileName={"Tosaca.pdf"}
+      folder="Tosaca"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
+          <DocumentDownloadCard
+      
+      title={"Tosaca - Industrial Safety Valves"}
+      fileName={"Tosaca - Industrial Safety Valves.pdf"}
+      folder="Tosaca"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
         </div>
 
         {/* Contact Section */}

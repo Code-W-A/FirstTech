@@ -2,10 +2,11 @@ import Link from "next/link"
 import { ArrowLeft, Download, FileText, CheckCircle } from "lucide-react"
 import ContactButton from "@/components/contact-button"
 import ProductImageGallery from "@/components/product-image-gallery"
+import DocumentDownloadCard from "@/components/DocumentDownloadCard"
 
 export default function IneproPage() {
   return (
-    <div className="container py-12 md:py-24">
+    <div className="container py-12 md:py-12">
       <div className="max-w-5xl mx-auto">
         <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
           <ArrowLeft className="h-4 w-4 mr-2" />
@@ -21,30 +22,9 @@ export default function IneproPage() {
             <p className="text-xl text-muted-foreground mt-2 text-shadow-light">Electricity Metering Solutions</p>
           </div>
 
-          {/* PDF Download Button - Top */}
-          <div className="mt-6 pt-4 border-t border-gray-200 mb-8">
-            <h4 className="text-sm font-medium mb-3">Featured Documentation</h4>
-            <div className="p-4 bg-white/80 backdrop-blur-sm rounded-md border border-gray-200 shadow-sm">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center">
-                  <FileText className="h-10 w-10 text-red-500 mr-3" />
-                  <div>
-                    <p className="font-medium">INEPRO Product Catalog</p>
-                    <p className="text-sm text-gray-500">3.8 MB • PDF Document</p>
-                  </div>
-                </div>
-                <a
-                  href="#"
-                  className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-                >
-                  <Download className="h-4 w-4 mr-2" />
-                  Download
-                </a>
-              </div>
-            </div>
-          </div>
+   
 
-          <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
+          <div className="prose max-w-none border-b border-gray-200 pb-8">
             <h2 className="text-2xl font-semibold mb-4 text-shadow-strong">Welcome to Inepro Metering</h2>
             <p className="text-justify text-shadow-light">
               Discover our premium quality metering solutions and our OEM options. With more than 32 years of
@@ -122,6 +102,25 @@ export default function IneproPage() {
                 <span className="text-justify text-shadow-light">ISO 9001:2015 Company Certification</span>
               </li>
             </ul>
+          </div>
+
+       {/* PDF Download Button - Top */}
+       <div className="mt-6 pt-4 mb-8">
+            <h4 className="text-sm font-medium mb-3">Featured Documentation</h4>
+            <DocumentDownloadCard
+      
+      title={"Inepro.pdf"}
+      fileName={"Inepro.pdf"}
+      folder="Inepro"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
+            <DocumentDownloadCard
+      
+      title={"Inepro - Brochure Ambition PRO N series square.pdf"}
+      fileName={"Inepro - Brochure Ambition PRO N series square.pdf"}
+      folder="Inepro"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
           </div>
 
           <div className="mt-8">

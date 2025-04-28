@@ -6,10 +6,11 @@ import { ArrowLeft, CheckCircle, Download, FileText } from "lucide-react"
 import ContactButton from "@/components/contact-button"
 import { ProductImageGallery } from "@/components/product-image-gallery"
 import { useState } from "react"
+import DocumentDownloadCard from "@/components/DocumentDownloadCard"
 
 export default function AdcaPage() {
   return (
-    <div className="container py-8 md:py-24">
+    <div className="container py-8 md:py-12">
       <div className="max-w-5xl mx-auto">
         <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
           <ArrowLeft className="h-4 w-4 mr-2" />
@@ -25,7 +26,7 @@ export default function AdcaPage() {
             <p className="text-xl text-muted-foreground mt-2">Steam Expert</p>
           </div>
 
-          <div className="prose max-w-none mb-8 border-b border-gray-200 pb-8">
+          <div className="prose max-w-none mb-8 pb-8">
             <h2 className="text-2xl font-semibold mb-4">VALSTEAM – ADCA – ADCAPure – ADCAMat</h2>
             <p className="text-justify">
               ADCA offers a complete range of high-quality valves and solutions for steam and industrial fluid systems.
@@ -34,21 +35,7 @@ export default function AdcaPage() {
             </p>
           </div>
 
-          {/* Certification Banner */}
-          <div className="mt-8 mb-4">
-            <div className="relative h-16 md:h-20 bg-transparent">
-              <Image
-                src="/diverse-certification-marks.png"
-                alt="ADCA Certifications and Quality Standards"
-                fill
-                className="object-contain"
-                style={{ objectPosition: "center" }}
-              />
-            </div>
-            <p className="text-xs text-center text-gray-500 mt-2">
-              ADCA products are certified to the highest international standards and quality requirements
-            </p>
-          </div>
+      
         </div>
 
         {/* Product Categories Tabs */}
@@ -60,43 +47,20 @@ export default function AdcaPage() {
         <div className="industrial-card p-5 md:p-8 mb-6 md:mb-8">
           <h3 className="text-xl font-semibold mb-6">Documentation</h3>
           <div className="space-y-4">
-            <div className="p-4 bg-white rounded-md border border-gray-200 shadow-sm">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center">
-                  <FileText className="h-10 w-10 text-red-500 mr-3" />
-                  <div>
-                    <p className="font-medium">ADCA Product Overview</p>
-                    <p className="text-sm text-gray-500">4.3 MB • PDF Document</p>
-                  </div>
-                </div>
-                <a
-                  href="#"
-                  className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-                >
-                  <Download className="h-4 w-4 mr-2" />
-                  Download
-                </a>
-              </div>
-            </div>
-
-            <div className="p-4 bg-white rounded-md border border-gray-200 shadow-sm">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center">
-                  <FileText className="h-10 w-10 text-red-500 mr-3" />
-                  <div>
-                    <p className="font-medium">ADCA Technical Catalog</p>
-                    <p className="text-sm text-gray-500">6.8 MB • PDF Document</p>
-                  </div>
-                </div>
-                <a
-                  href="#"
-                  className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-                >
-                  <Download className="h-4 w-4 mr-2" />
-                  Download
-                </a>
-              </div>
-            </div>
+          <DocumentDownloadCard
+      
+      title={"Valsteam"}
+      fileName={"Valsteam.pdf"}
+      folder="ADCA"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
+          <DocumentDownloadCard
+      
+      title={"ADCA - Steam-Food-Chemistry Industrial Valves"}
+      fileName={"ADCA - Steam-Food-Chemistry Industrial Valves.pdf"}
+      folder="ADCA"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
           </div>
         </div>
 
@@ -120,7 +84,7 @@ export default function AdcaPage() {
           <ProductImageGallery
             images={[
               {
-                src: "/images/adca/adca-valves.png",
+                src: "/images/adca/Valsteam.png",
                 alt: "ADCA Valves",
               },
             ]}

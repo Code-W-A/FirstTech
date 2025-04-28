@@ -12,7 +12,7 @@ export default function CollaboratorPage({ params }: { params: { slug: string } 
       slug: "ibc-valves",
       category: "Industrial valves EN/API",
       description: "EN/ANSI-CE-ISO-API-ATEX-3.1-EN12569 / threaded-flanges-wafer-welding ends",
-      logo: "/placeholder.svg?height=120&width=300&text=IBC+VALVES",
+      logo: "/sigle/IBC.png",
       type: "valves",
       products: [
         "Gate Valves - DN8-1200/PN16-400/Tmax 550˚C",
@@ -34,7 +34,7 @@ export default function CollaboratorPage({ params }: { params: { slug: string } 
       category: "High-end Lubrication Tools and Grease Cartridge Solutions",
       description:
         "Portable lubrication pump for port cranes, Advanced solutions for lubricating mechanical bearings, primarily within the wind turbine industry, Portable Lubrication High Flow Pumps for direct and central lubrication systems, Prefilled Grease Cartridge of 1500, 3000 and 5000 ml.",
-      logo: "/placeholder.svg?height=120&width=300&text=HOVE",
+      logo: "/sigle/hove.png",
       type: "tools",
       products: [
         "Portable lubrication pump for port cranes",
@@ -53,7 +53,7 @@ export default function CollaboratorPage({ params }: { params: { slug: string } 
       slug: "broen-sei",
       category: "Specialized On/Off Ball Valves for District Heating & Gas",
       description: "CE-EHP-EN488-3.1-ISO / threaded-flanges-welding ends",
-      logo: "/placeholder.svg?height=120&width=300&text=BROEN+SEI",
+      logo: "/sigle/broenvalves.jpg",
       type: "valves",
       products: [
         "District heating applications - DN15-1000/PN16-100/Tmax 250˚C",
@@ -71,7 +71,7 @@ export default function CollaboratorPage({ params }: { params: { slug: string } 
       category: "Construction company on Romanian energy market",
       description:
         "Design and construction of electric power lines, Design and construction of power stations and substations, Design and manufacture of steel lattice towers, cables and accessories, Testing of steel lattice towers with height of up to 90 meters, Others special construction works in energy field.",
-      logo: "/placeholder.svg?height=120&width=300&text=ELECTROMONTAJ",
+      logo: "/sigle/Logo-Electromontaj.svg",
       type: "construction",
       products: [
         "Design and construction of electric power lines",
@@ -92,7 +92,7 @@ export default function CollaboratorPage({ params }: { params: { slug: string } 
       category: "Power cable and accessories manufacturer",
       description:
         "Romanian subsidiary of NKT Cables GmbH Germany - producer of cable solutions, HV power cables systems, MV power cables systems, LV cable systems.",
-      logo: "/placeholder.svg?height=120&width=300&text=NKT+CABLES",
+      logo: "/sigle/nkt.png",
       type: "cables",
       products: ["HV power cables systems", "MV power cables systems", "LV cable systems"],
       contact: "administration@nkt.com",

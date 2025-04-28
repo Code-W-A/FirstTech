@@ -26,7 +26,7 @@ export default function Home() {
   return (
     <div className="flex flex-col w-full">
       {/* Main Products Section - Two Columns */}
-      <section className="w-full py-4 md:py-24">
+      <section className="w-full py-4 md:py-12">
         <div className="container px-4 md:px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
             {/* Testing & Monitoring Column */}
