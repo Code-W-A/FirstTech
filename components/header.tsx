@@ -182,28 +182,6 @@ export default function Header() {
                 >
                   Contact
                 </Link>
-
-                <div className="pt-4 border-t border-gray-300 mt-2">
-                  <h3 className="text-sm font-medium text-gray-600 mb-2">Sections</h3>
-                  <button
-                    className="w-full bg-[#c4ccd6] px-4 py-2.5 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center mb-2"
-                    onClick={() => {
-                      setIsMobileMenuOpen(false)
-                      scrollToSection("testing-section")
-                    }}
-                  >
-                    Testing & Monitoring
-                  </button>
-                  <button
-                    className="w-full bg-[#c4ccd6] px-4 py-2.5 rounded border border-black text-black hover:bg-[#b6c0cc] transition-colors text-center"
-                    onClick={() => {
-                      setIsMobileMenuOpen(false)
-                      scrollToSection("valves-section")
-                    }}
-                  >
-                    Industrial Valves
-                  </button>
-                </div>
               </nav>
             </div>
           </div>

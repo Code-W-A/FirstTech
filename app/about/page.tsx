@@ -53,7 +53,7 @@ export default function AboutPage() {
 
                 {/* Image at the top */}
                 <div className="relative mb-8 rounded-xl overflow-hidden shadow-lg">
-                  <div className="aspect-[21/9] w-full relative">
+                  <div className="aspect-[21/9] w-full md:w-full relative scale-110 md:scale-100 transform origin-center">
                     <Image
                       src="/images/about-energy-infrastructure.jpg"
                       alt="Energy Infrastructure with Solar Panels, Wind Turbines and Power Lines"

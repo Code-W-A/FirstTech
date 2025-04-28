@@ -6,38 +6,42 @@ import { ChevronRight } from "lucide-react"
 
 export default function NewsPage() {
   // This would typically come from a database or CMS
+  const today = "2025-04-28" // Today's date
   const newsItems = [
     {
       id: 3,
       title: "Roadshow OMICRON 2025 - Romania",
       slug: "roadshow-omicron-2025-romania",
-      date: "2024-08-10",
+      date: today,
       excerpt:
         "In 2025, Firsttech SRL together with our main partner – Omicron Electronics GmbH will organize Roadshow 2025, between 16th – 20th of June 2025.",
       category: "Upcoming Events",
       image: "/images/news/omicron-roadshow-truck-2025.jpeg",
       featured: true,
+      readTime: 7, // 7 minutes read time
     },
     {
       id: 2,
       title: "Inepro Metering news",
       slug: "inepro-metering-news",
-      date: "2024-07-15",
+      date: today,
       excerpt: "Our partner Inepro Metering is preparing to launch a new metering solution - PRO380-Eichrecht.",
       category: "Product News",
       image: "/images/news/inepro-main.jpeg",
       featured: false,
+      readTime: 3, // 3 minutes read time
     },
     {
       id: 1,
       title: "Omicron Electronics GmbH - Partner at FOREN 2024",
       slug: "omicron-electronics-gmbh-partner-at-foren-2024",
-      date: "2024-06-19",
+      date: today,
       excerpt:
         "Firsttech SRL participated together with our main partner – Omicron Electronics GmbH at the most important regional conference – FOREN 2024.",
       category: "Partnership",
       image: "/images/news/foren-2024-logo.png",
       featured: false,
+      readTime: 5, // 5 minutes read time
     },
   ]
 
@@ -69,13 +73,17 @@ export default function NewsPage() {
                         <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-medium">
                           {featuredArticle.category}
                         </span>
-                        <span className="text-gray-500 text-sm">
-                          {new Date(featuredArticle.date).toLocaleDateString("en-US", {
-                            year: "numeric",
-                            month: "long",
-                            day: "numeric",
-                          })}
-                        </span>
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="text-gray-500 text-sm">
+                            {new Date(featuredArticle.date).toLocaleDateString("en-US", {
+                              year: "numeric",
+                              month: "long",
+                              day: "numeric",
+                            })}
+                          </span>
+                          <span className="text-gray-500 text-sm">•</span>
+                          <span className="text-gray-500 text-sm">{featuredArticle.readTime} min read</span>
+                        </div>
                       </div>
 
                       <h2 className="text-2xl font-bold mb-4">{featuredArticle.title}</h2>
@@ -113,13 +121,17 @@ export default function NewsPage() {
                       <span className="bg-primary/10 text-primary px-2 py-0.5 rounded-full text-xs font-medium">
                         {item.category}
                       </span>
-                      <span>
-                        {new Date(item.date).toLocaleDateString("en-US", {
-                          year: "numeric",
-                          month: "long",
-                          day: "numeric",
-                        })}
-                      </span>
+                      <div className="flex flex-wrap items-center gap-1">
+                        <span>
+                          {new Date(item.date).toLocaleDateString("en-US", {
+                            year: "numeric",
+                            month: "long",
+                            day: "numeric",
+                          })}
+                        </span>
+                        <span>•</span>
+                        <span>{item.readTime} min read</span>
+                      </div>
                     </div>
 
                     <h3 className="text-lg font-bold mb-2 line-clamp-2 group-hover:text-primary transition-colors">
