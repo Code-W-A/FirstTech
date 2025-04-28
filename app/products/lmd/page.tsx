@@ -5,7 +5,7 @@ import ContactButton from "@/components/contact-button"
 
 export default function LmdPage() {
   return (
-    <div className="container py-12 md:py-24">
+    <div className="container py-12 md:py-12">
       <div className="max-w-5xl mx-auto">
         <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
           <ArrowLeft className="h-4 w-4 mr-2" />

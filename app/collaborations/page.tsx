@@ -55,7 +55,7 @@ export default function CollaborationsPage() {
   ]
 
   return (
-    <div className="py-8 md:py-24 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
+    <div className="py-8 md:py-12 bg-gradient-to-b from-[#d8e0e9]/50 to-white">
       <div className="container">
         {/* Header section */}
         <div className="mb-12">

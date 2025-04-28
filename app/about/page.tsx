@@ -33,7 +33,7 @@ export default function AboutPage() {
         }}
       ></div>
 
-      <div className="container py-8 md:py-24 relative">
+      <div className="container py-8 md:py-12 relative">
         <div className="max-w-6xl mx-auto">
           <Link href="/" className="inline-flex items-center text-primary hover:text-primary/80 mb-8">
             <ArrowLeft className="h-4 w-4 mr-2" />
