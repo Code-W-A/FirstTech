@@ -1,55 +1,65 @@
-"use client"
+"use client";
 
-import { useState } from "react"
-import Image from "next/image"
-import { ImageModal } from "./image-modal"
-import { ChevronLeft, ChevronRight, ZoomIn } from "lucide-react"
+import { useState } from "react";
+import Image from "next/image";
+import { ImageModal } from "./image-modal";
+import { ChevronLeft, ChevronRight, ZoomIn } from "lucide-react";
 
 interface ProductImage {
-  src: string
-  alt: string
+  src: string;
+  alt: string;
 }
 
 interface ProductImageGalleryProps {
-  images: ProductImage[]
-  mainImageIndex?: number
+  images: ProductImage[];
+  /** The image index that should be shown first (default = 0) */
+  mainImageIndex?: number;
 }
 
-export function ProductImageGallery({ images, mainImageIndex = 0 }: ProductImageGalleryProps) {
-  const [currentIndex, setCurrentIndex] = useState(mainImageIndex)
-  const [modalOpen, setModalOpen] = useState(false)
+/**
+ * ProductImageGallery – always shows the **entire** image, never cropped.
+ *
+ * Changes from previous version:
+ * • Switched to `object-contain` on **all** breakpoints (main + thumbs) so the
+ *   whole photo is visible, even if that leaves letter‑boxing.
+ * • Removed the `md:object-cover` override.
+ * • Thumbnails now also use `object-contain` and keep a subtle gray backdrop
+ *   for better parity between landscape & portrait photos.
+ */
+export function ProductImageGallery({
+  images,
+  mainImageIndex = 0,
+}: ProductImageGalleryProps) {
+  const [currentIndex, setCurrentIndex] = useState(mainImageIndex);
+  const [modalOpen, setModalOpen] = useState(false);
 
-  if (!images || images.length === 0) {
-    return null
-  }
+  if (!images || images.length === 0) return null;
 
-  const handlePrevious = () => {
-    setCurrentIndex((prev) => (prev === 0 ? images.length - 1 : prev - 1))
-  }
+  // ---------------- Helpers ----------------
+  const previous = () =>
+    setCurrentIndex((prev) => (prev === 0 ? images.length - 1 : prev - 1));
 
-  const handleNext = () => {
-    setCurrentIndex((prev) => (prev === images.length - 1 ? 0 : prev + 1))
-  }
+  const next = () =>
+    setCurrentIndex((prev) => (prev === images.length - 1 ? 0 : prev + 1));
 
-  const openModal = () => {
-    setModalOpen(true)
-  }
-
-  const closeModal = () => {
-    setModalOpen(false)
-  }
-
+  // ---------------- JSX ----------------
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 w-full">
       {/* Main image */}
-      <div className="relative rounded-lg overflow-hidden border border-gray-200 bg-white">
-        <div className="aspect-[16/9] relative cursor-pointer group" onClick={openModal}>
+      <div className="relative rounded-lg overflow-hidden border border-gray-200 bg-white w-full">
+        <div
+          className="relative cursor-pointer group w-full aspect-[4/3] sm:aspect-[3/2] md:aspect-[16/9] max-h-[80vh] bg-gray-50"
+          onClick={() => setModalOpen(true)}
+        >
           <Image
             src={images[currentIndex].src || "/placeholder.svg"}
             alt={images[currentIndex].alt}
             fill
+            priority
+            sizes="(max-width: 639px) 100vw, (max-width: 767px) 85vw, (max-width: 1023px) 65vw, 50vw"
             className="object-contain"
           />
+          {/* Hover overlay */}
           <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/10">
             <div className="bg-white/90 p-2 rounded-full">
               <ZoomIn className="h-6 w-6 text-gray-700" />
@@ -57,48 +67,52 @@ export function ProductImageGallery({ images, mainImageIndex = 0 }: ProductImage
           </div>
         </div>
 
-        {/* Navigation arrows - only show if more than one image */}
+        {/* Navigation arrows */}
         {images.length > 1 && (
           <>
             <button
               onClick={(e) => {
-                e.stopPropagation()
-                handlePrevious()
+                e.stopPropagation();
+                previous();
               }}
-              className="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 p-2 rounded-full shadow-md hover:bg-white transition-colors"
+              className="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 p-2 rounded-full shadow-md hover:bg-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               aria-label="Previous image"
-              style={{ minHeight: "40px", minWidth: "40px" }}
             >
-              <ChevronLeft className="h-5 w-5" />
+              <ChevronLeft className="h-6 w-6" />
             </button>
             <button
               onClick={(e) => {
-                e.stopPropagation()
-                handleNext()
+                e.stopPropagation();
+                next();
               }}
-              className="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 p-2 rounded-full shadow-md hover:bg-white transition-colors"
+              className="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 p-2 rounded-full shadow-md hover:bg-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               aria-label="Next image"
-              style={{ minHeight: "40px", minWidth: "40px" }}
             >
-              <ChevronRight className="h-5 w-5" />
+              <ChevronRight className="h-6 w-6" />
             </button>
           </>
         )}
       </div>
 
-      {/* Thumbnail navigation - only show if more than one image */}
+      {/* Thumbnails */}
       {images.length > 1 && (
-        <div className="flex gap-2 overflow-x-auto pb-2 -mx-2 px-2">
-          {images.map((image, index) => (
+        <div className="flex gap-3 overflow-x-auto pb-2 -mx-2 px-2">
+          {images.map((image, idx) => (
             <button
-              key={index}
-              onClick={() => setCurrentIndex(index)}
-              className={`relative h-14 w-14 md:h-16 md:w-16 flex-shrink-0 rounded-md overflow-hidden border-2 transition-all ${
-                index === currentIndex ? "border-primary" : "border-gray-200"
-              }`}
-              aria-label={`View ${image.alt}`}
+              key={idx}
+              onClick={() => setCurrentIndex(idx)}
+              className={`relative flex-shrink-0 h-16 w-16 md:h-20 md:w-20 rounded-md overflow-hidden border-2 transition-all ${
+                idx === currentIndex ? "border-primary" : "border-gray-200"
+              } bg-gray-50`}
+              aria-label={`View image ${idx + 1}`}
             >
-              <Image src={image.src || "/placeholder.svg"} alt={image.alt} fill className="object-cover" />
+              <Image
+                src={image.src || "/placeholder.svg"}
+                alt={image.alt}
+                fill
+                sizes="64px"
+                className="object-contain"
+              />
             </button>
           ))}
         </div>
@@ -107,12 +121,12 @@ export function ProductImageGallery({ images, mainImageIndex = 0 }: ProductImage
       {/* Modal */}
       <ImageModal
         isOpen={modalOpen}
-        onClose={closeModal}
+        onClose={() => setModalOpen(false)}
         src={images[currentIndex].src || "/placeholder.svg"}
         alt={images[currentIndex].alt}
       />
     </div>
-  )
+  );
 }
 
-export default ProductImageGallery
+export default ProductImageGallery;
