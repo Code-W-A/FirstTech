@@ -69,7 +69,7 @@ export default function AboutPage() {
                 <div className="relative z-10">
                   <h3 className="text-2xl font-bold mb-6 text-gray-900">Excellence Since 2000</h3>
                   <div className="prose max-w-none">
-                  <p className="text-lg mb-6 text-gray-700 leading-relaxed text-justify">
+                  <p className="mb-6 text-gray-600 text-justify">
   In 2000, a team of engineers specialized in industrial valves, flowmeters and industrial
   automation founded the company System Engineering & Instrumentation (SEI International), 
   the foundation of what would later become{" "}
