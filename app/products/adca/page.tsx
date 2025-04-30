@@ -27,7 +27,7 @@ export default function AdcaPage() {
           </div>
 
           <div className="prose max-w-none mb-8 pb-8">
-            <h2 className="text-2xl font-semibold mb-4">VALSTEAM – ADCAPure – ADCAMat</h2>
+            <h2 className="text-2xl font-semibold mb-4">ADCA – ADCAPure – ADCAMat</h2>
             <p className="text-justify">
               VALSTEAM offers a complete range of high-quality valves and solutions for steam and industrial fluid systems.
               With decades of experience, VALSTEAM has established itself as a leading manufacturer in the industry,
