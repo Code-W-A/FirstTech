@@ -44,7 +44,7 @@ export default function Home() {
 
               <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-4 md:mb-8 h-[200px] md:h-[300px]">
                 <Image
-                  src="/images/monitoring-systems.jpg"
+                  src="/images/Picture 1 - Home -Energy.jpg"
                   width={600}
                   height={400}
                   alt="HV/MV/LV Testing & Monitoring Systems"
@@ -80,7 +80,7 @@ export default function Home() {
 
               <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-4 md:mb-8 h-[200px] md:h-[300px]">
                 <Image
-                  src="/images/valves.jpg"
+                  src="/images/Picture 3 - Home - Valves.jpg"
                   width={600}
                   height={400}
                   alt="Industrial Valves"

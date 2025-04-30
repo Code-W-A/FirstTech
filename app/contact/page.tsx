@@ -91,7 +91,7 @@ export default function ContactPage() {
                     <p className="mt-1">
                       F<span className="text-red-600">1</span>RST<span className="font-normal italic">tech</span>
                       <br />
-                      041383 Bucuresti, Bacia 6, Sector 4
+                      Prevederii 22, Sector 3, 032303 Bucuresti
                       <br />
                       Romania
                     </p>

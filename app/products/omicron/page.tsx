@@ -23,7 +23,7 @@ export default function OmicronPage() {
             <div className="inline-block rounded-md px-3 py-1 text-sm mb-3 bg-blue-100 text-blue-800 border border-blue-200">
               Testing & Monitoring
             </div>
-            <h1 className="text-3xl font-bold text-shadow-strong">OMICRON</h1>
+            <h1 className="text-3xl font-bold text-shadow-strong">OMICRON Elecronics</h1>
             <p className="text-xl text-muted-foreground mt-2 text-shadow-light">HV/MV/LV Testing Equipments</p>
           </div>
 

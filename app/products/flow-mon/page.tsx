@@ -123,13 +123,7 @@ export default function FlowMonPage() {
           {/* Additional Documentation */}
           <div className="mt-6 pt-4 border-t border-gray-200 mb-8">
             <h4 className="text-sm font-medium mb-3">Additional Documentation</h4>
-            <DocumentDownloadCard
-      
-      title={"Flow-Mon"}
-      fileName={"Flow-Mon.pdf"}
-      folder="Flow-Mon"      // subdirectorul din /documents
-      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
-    />
+    
             <DocumentDownloadCard
       
       title={"Flow-Mon Brochure"}
