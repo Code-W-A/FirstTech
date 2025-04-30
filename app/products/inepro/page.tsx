@@ -107,13 +107,7 @@ export default function IneproPage() {
        {/* PDF Download Button - Top */}
        <div className="mt-6 pt-4 mb-8">
             <h4 className="text-sm font-medium mb-3">Featured Documentation</h4>
-            <DocumentDownloadCard
       
-      title={"Inepro.pdf"}
-      fileName={"Inepro.pdf"}
-      folder="Inepro"      // subdirectorul din /documents
-      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
-    />
             <DocumentDownloadCard
       
       title={"Inepro - Brochure Ambition PRO N series square.pdf"}
@@ -124,7 +118,7 @@ export default function IneproPage() {
           </div>
 
           <div className="mt-8">
-            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact Us for INEPRO Solutions</h3>
+            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact us for INEPRO Solutions</h3>
             <p className="mb-6 text-justify text-shadow-light">
               For more information about INEPRO products and their applications, please contact our technical team. We
               can provide you with comprehensive product documentation, technical specifications, and customized
@@ -138,7 +132,7 @@ export default function IneproPage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        {/* <div className="industrial-card p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -168,7 +162,7 @@ export default function IneproPage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )

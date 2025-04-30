@@ -7,7 +7,7 @@ import DocumentDownloadCard from "@/components/DocumentDownloadCard";
 export default function OmicronPage() {
   const docs = [
     { title: "Omicron" },
-    { title: "OMICRON - Solutions Overview" },
+    { title: "OMICRON Elecronics" },
   ];
   
   return (
@@ -139,13 +139,7 @@ export default function OmicronPage() {
           {/* Additional Documentation */}
           <div className="mt-6 pt-4 mb-8">
             <h4 className="text-sm font-medium mb-3 text-shadow-light">Additional Documentation</h4>
-            <DocumentDownloadCard
-      
-      title={"OMICRON"}
-      fileName={"OMICRON.pdf"}
-      folder="Omicron"      // subdirectorul din /documents
-      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
-    />
+ 
             <DocumentDownloadCard
       
       title={"OMICRON - Solutions Overview"}
@@ -158,7 +152,7 @@ export default function OmicronPage() {
           </div>
 
           <div className="mt-8">
-            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact Us for OMICRON Solutions</h3>
+            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact us for OMICRON Solutions</h3>
             <p className="mb-6 text-justify text-shadow-light">
               For more information about OMICRON products and their applications, please contact our technical team. We
               can provide you with comprehensive product documentation, technical specifications, and customized
@@ -172,7 +166,7 @@ export default function OmicronPage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        {/* <div className="industrial-card p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -182,7 +176,7 @@ export default function OmicronPage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )

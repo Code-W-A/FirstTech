@@ -188,7 +188,7 @@ export default function LmdPage() {
             </div>
 
             <div className="mt-8">
-              <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact Us for OMICRON Solutions</h3>
+              <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact us for OMICRON Solutions</h3>
               <p className="mb-6 text-justify text-shadow-light">
                 For more information about OMICRON products and their applications, please contact our technical team.
                 We can provide you with comprehensive product documentation, technical specifications, and customized

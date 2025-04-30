@@ -168,12 +168,12 @@ export default function BroenLabPage() {
             <h4 className="text-sm font-medium mb-3 text-shadow-light">Additional Documentation</h4>
             <DocumentDownloadCard
       
-      title={"Broen Lab"}
-      fileName={"Broen Lab.pdf"}
+      title={"BROEN LAB Emergency Shower Systems"}
+      fileName={"BROEN LAB Emergency Shower Systems.pdf"}
       folder="BROEN LAB"      // subdirectorul din /documents
       // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
     />
-       <DocumentDownloadCard
+       {/* <DocumentDownloadCard
         title="Documentatie"
         folder="BROEN LAB/Documentatie/"
         zipAll
@@ -184,12 +184,12 @@ export default function BroenLabPage() {
         folder="BROEN LAB/Documentatie/UniFlex Fittings"
         zipAll
         downloadLabel="Descarcă"
-      />
+      /> */}
       
           </div>
 
           <div className="mt-8">
-            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact Us for BROEN-LAB Solutions</h3>
+            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact us for BROEN-LAB Solutions</h3>
             <p className="mb-6 text-justify text-shadow-light">
               For more information about BROEN-LAB products and their applications, please contact our technical team.
               We can provide you with comprehensive product documentation, technical specifications, and customized
@@ -203,7 +203,7 @@ export default function BroenLabPage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        {/* <div className="industrial-card p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -213,7 +213,7 @@ export default function BroenLabPage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )

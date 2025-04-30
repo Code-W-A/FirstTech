@@ -25,7 +25,7 @@ const DocumentDownloadCard: React.FC<DocumentDownloadCardProps> = ({
   folder,
   extension = "pdf",
   typeLabel = "PDF Document",
-  downloadLabel = "Descarcă",
+  downloadLabel = "Download",
   fileName,
   zipAll = false,
 }) => {

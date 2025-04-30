@@ -140,7 +140,7 @@ export default function FlowMonPage() {
           </div>
 
           <div className="mt-8">
-            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact Us for Flow-Mon Solutions</h3>
+            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact us for Flow-Mon Solutions</h3>
             <p className="mb-6 text-justify text-shadow-light">
               For more information about Flow-Mon products and their applications, please contact our technical team. We
               can provide you with comprehensive product documentation, technical specifications, and customized
@@ -154,7 +154,7 @@ export default function FlowMonPage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        {/* <div className="industrial-card p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -164,7 +164,7 @@ export default function FlowMonPage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )

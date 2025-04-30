@@ -6,7 +6,7 @@ import { ProductImageGallery } from "@/components/product-image-gallery"
 export default function EagleEyePage() {
   const docs = [
     { title: "Eagle Eye Power Solutions" },
-    { title: "Eagle Eye" },
+
   ];
   return (
     <div className="container py-12 md:py-12">
@@ -125,7 +125,7 @@ export default function EagleEyePage() {
 
         {/* Contact Section */}
         <div className="industrial-card p-8 mb-8">
-          <h3 className="text-xl font-semibold mb-4">Contact Us for EAGLE EYE Solutions</h3>
+          <h3 className="text-xl font-semibold mb-4">Contact us for EAGLE EYE Solutions</h3>
           <p className="mb-6 text-justify">
             For more information about EAGLE EYE products and their applications, please contact our technical team. We
             can provide you with comprehensive product documentation, technical specifications, and customized solutions
@@ -138,7 +138,7 @@ export default function EagleEyePage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        {/* <div className="industrial-card p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -168,7 +168,7 @@ export default function EagleEyePage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )

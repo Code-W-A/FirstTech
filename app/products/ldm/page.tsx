@@ -158,13 +158,7 @@ export default function LdmPage() {
         {/* Additional Documentation */}
         <div className="industrial-card p-8 mb-8">
           <h3 className="text-xl font-semibold mb-6">Additional Documentation</h3>
-          <DocumentDownloadCard
-      
-      title={"LDM"}
-      fileName={"LDM.pdf"}
-      folder="LDM"      // subdirectorul din /documents
-      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
-    />
+ 
           <DocumentDownloadCard
       
       title={"Overview Heating"}
@@ -183,7 +177,7 @@ export default function LdmPage() {
 
         {/* Contact Section */}
         <div className="industrial-card p-8 mb-8">
-          <h3 className="text-xl font-semibold mb-4">Contact Us for LDM Solutions</h3>
+          <h3 className="text-xl font-semibold mb-4">Contact us for LDM Solutions</h3>
           <p className="mb-6 text-justify">
             For more information about LDM products and their applications, please contact our technical team. We can
             provide you with comprehensive product documentation, technical specifications, and customized solutions
@@ -196,7 +190,7 @@ export default function LdmPage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        {/* <div className="industrial-card p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -206,7 +200,7 @@ export default function LdmPage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )

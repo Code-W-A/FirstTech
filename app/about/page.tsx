@@ -69,12 +69,17 @@ export default function AboutPage() {
                 <div className="relative z-10">
                   <h3 className="text-2xl font-bold mb-6 text-gray-900">Excellence Since 2000</h3>
                   <div className="prose max-w-none">
-                    <p className="text-lg mb-6 text-gray-700 leading-relaxed text-justify">
-                      In 2000, a team of engineers specialized in industrial valves, flowmeters and industrial
-                      automation, founded the company System Engineering & Instrumentation (SEI International), with the
-                      aim of offering complete solutions in the fields of expertise for petrochemical, energy,
-                      water/wastewater, chemical, pharmaceutical, food industries, etc.
-                    </p>
+                  <p className="text-lg mb-6 text-gray-700 leading-relaxed text-justify">
+  In 2000, a team of engineers specialized in industrial valves, flowmeters and industrial
+  automation founded the company System Engineering & Instrumentation (SEI International), 
+  the foundation of what would later become{" "}
+  <span className="font-bold">
+    F<span className="text-red-600">1</span>RST<span className="font-bold italic">tech</span>
+  </span>
+  , with the aim of offering complete solutions in the fields of expertise for petrochemical, energy,
+  water/wastewater, chemical, pharmaceutical, food industries, etc.
+</p>
+
                     <p className="mb-6 text-gray-600 text-justify">
                       Step by step, we were joined by top international brands whose products we successfully promoted
                       on the Romanian and Moldovan markets, such as GPI(USA), Broen(Dk), Omicron(A), Valsteam(P),
@@ -205,7 +210,7 @@ export default function AboutPage() {
         <h3 className="text-2xl font-bold mb-6">Industrial Valves Overview</h3>
         <div className="space-y-3">
           <PDFLink
-            href="/documents/Overview - Industrial valves EN.pdf"
+            href="/documents/Overview - Industrial Valves EN.pdf"
             label="Overview – Industrial Valves (EN)"
           />
           <PDFLink

@@ -85,13 +85,7 @@ export default function B2ElectronicsPage() {
         <div className="industrial-card p-8 mb-8">
           <h3 className="text-xl font-semibold mb-6">Documentation</h3>
         
-          <DocumentDownloadCard
-      
-      title={"B2"}
-      fileName={"B2.pdf"}
-      folder="B2"      // subdirectorul din /documents
-      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
-    />
+   
       <DocumentDownloadCard
       
       title={"B2 - General Catalogue"}
@@ -104,7 +98,7 @@ export default function B2ElectronicsPage() {
 
         {/* Contact Section */}
         <div className="industrial-card p-8 mb-8">
-          <h3 className="text-xl font-semibold mb-4">Contact Us for B2 Electronics Solutions</h3>
+          <h3 className="text-xl font-semibold mb-4">Contact us for B2 Electronics Solutions</h3>
           <p className="mb-6 text-justify">
             For more information about B2 Electronics products and their applications, please contact our technical
             team. We can provide you with comprehensive product documentation, technical specifications, and customized
@@ -117,7 +111,7 @@ export default function B2ElectronicsPage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        {/* <div className="industrial-card p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -127,7 +121,7 @@ export default function B2ElectronicsPage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )

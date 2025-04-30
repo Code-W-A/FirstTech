@@ -3,6 +3,7 @@ import Image from "next/image"
 import { ArrowLeft, CheckCircle, Download, FileText } from "lucide-react"
 import ContactButton from "@/components/contact-button"
 import { ProductImageGallery } from "@/components/product-image-gallery"
+import DocumentDownloadCard from "@/components/DocumentDownloadCard"
 
 export default function APSensingPage() {
   return (
@@ -150,30 +151,18 @@ export default function APSensingPage() {
         {/* Documentation Section */}
         <div className="industrial-card p-8 mb-8">
           <h3 className="text-xl font-semibold mb-6">Documentation</h3>
-          <div className="p-4 bg-white rounded-md border border-gray-200 shadow-sm">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center">
-                <FileText className="h-10 w-10 text-red-500 mr-3" />
-                <div>
-                  <p className="font-medium">AP Sensing Complete Overview</p>
-                  <p className="text-sm text-gray-500">1.2 MB • PDF Document</p>
-                </div>
-              </div>
-              <a
-                href="/documents/ap-sensing-overview.pdf"
-                download="AP-Sensing-Overview.pdf"
-                className="flex items-center px-3 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
-              >
-                <Download className="h-4 w-4 mr-2" />
-                Download
-              </a>
-            </div>
-          </div>
+          <DocumentDownloadCard
+      
+      title={"AP Sensing Complete Overview"}
+      fileName={"APS - Power Cable Monitoring.pdf"}
+      folder="APS"      // subdirectorul din /documents
+      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
+    />
         </div>
 
         {/* Contact Section */}
         <div className="industrial-card p-8 mb-8">
-          <h3 className="text-xl font-semibold mb-4">Contact Us for AP SENSING Solutions</h3>
+          <h3 className="text-xl font-semibold mb-4">Contact us for AP SENSING Solutions</h3>
           <p className="mb-6 text-justify">
             For more information about AP SENSING products and their applications, please contact our technical team. We
             can provide you with comprehensive product documentation, technical specifications, and customized solutions
@@ -186,7 +175,7 @@ export default function APSensingPage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        {/* <div className="industrial-card p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -196,7 +185,7 @@ export default function APSensingPage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )

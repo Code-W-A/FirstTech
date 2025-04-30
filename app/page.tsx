@@ -6,21 +6,21 @@ import ContactButton from "@/components/contact-button"
 
 export default function Home() {
   const testingProducts = [
-    { name: "OMICRON – HV/MV/LV Testing Equipments", href: "/products/omicron" },
-    { name: "EAGLE EYE – Battery Testing & Monitoring", href: "/products/eagle-eye" },
+    { name: "OMICRON Electronics", href: "/products/omicron" },
+    { name: "B2 Electronics – VLF Testing & Diagnostics", href: "/products/b2-electronics" },
+    { name: "AP SENSING – Cable Monitoring Systems", href: "/products/ap-sensing" },
     { name: "ELABO – Specialized Working Stations", href: "/products/elabo" },
     { name: "INEPRO – Electricity Metering Solutions", href: "/products/inepro" },
-    { name: "AP SENSING – Cable Monitoring Systems", href: "/products/ap-sensing" },
-    { name: "B2 Electronics – VLF Testing & Diagnostics", href: "/products/b2-electronics" },
+    { name: "EAGLE EYE – Battery Testing & Monitoring", href: "/products/eagle-eye" },
   ]
 
   const valveProducts = [
-    { name: "ADCA – Steam Expert", href: "/products/adca" },
+    { name: "Valsteam ADCA", href: "/products/adca" },
     { name: "TOSACA – Safety Valves", href: "/products/tosaca" },
-    { name: "FLOW-MON – Flow Indicators", href: "/products/flow-mon" },
     { name: "LDM – Control & Regulating Valves", href: "/products/ldm" },
+    { name: "BROEN LAB Emergency Showers & Laboratory Fittings", href: "/products/broen-lab" },
     { name: "ATAGOR – Anticorrosion Expert", href: "/products/atagor" },
-    { name: "BROEN LAB – Emergency Showers", href: "/products/broen-lab" },
+    { name: "FLOW-MON – Flow Indicators", href: "/products/flow-mon" },
   ]
 
   return (

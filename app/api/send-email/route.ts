@@ -8,7 +8,7 @@ const transporter = nodemailer.createTransport({
   port: 587,
   secure: false, // true for 465, false for other ports
   auth: {
-    user: "your-email@gmail.com", // replace with your actual email
+    user: "tehnic@firsttech.ro", // replace with your actual email
     pass: "your-password-or-app-password", // replace with your actual password or app password
   },
 })

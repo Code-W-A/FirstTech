@@ -76,7 +76,7 @@ export default function TosacaPage() {
           </div>
 
           {/* Certification Banner */}
-          <div className="mt-8 mb-4">
+          {/* <div className="mt-8 mb-4">
             <div className="relative h-16 md:h-20 bg-transparent">
               <Image
                 src="/diverse-certification-marks.png"
@@ -89,7 +89,7 @@ export default function TosacaPage() {
             <p className="text-xs text-center text-gray-500 mt-2">
               TOSACA products are certified to the highest international standards and quality requirements
             </p>
-          </div>
+          </div> */}
         </div>
 
         {/* Key Features Section */}
@@ -138,13 +138,7 @@ export default function TosacaPage() {
         {/* Documentation Section */}
         <div className="industrial-card p-8 mb-8">
           <h3 className="text-xl font-semibold mb-6">Documentation</h3>
-          <DocumentDownloadCard
-      
-      title={"Tosaca"}
-      fileName={"Tosaca.pdf"}
-      folder="Tosaca"      // subdirectorul din /documents
-      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
-    />
+     
           <DocumentDownloadCard
       
       title={"Tosaca - Industrial Safety Valves"}
@@ -156,7 +150,7 @@ export default function TosacaPage() {
 
         {/* Contact Section */}
         <div className="industrial-card p-8 mb-8">
-          <h3 className="text-xl font-semibold mb-4">Contact Us for TOSACA Solutions</h3>
+          <h3 className="text-xl font-semibold mb-4">Contact us for TOSACA Solutions</h3>
           <p className="mb-6 text-justify">
             For more information about TOSACA products and their applications, please contact our sales team. We can
             provide you with comprehensive product documentation, technical specifications, and customized solutions
@@ -169,7 +163,7 @@ export default function TosacaPage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        {/* <div className="industrial-card p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -179,7 +173,7 @@ export default function TosacaPage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )

@@ -6,7 +6,7 @@ import ProductImageGallery from "@/components/product-image-gallery"
 export default function ElaboPage() {
   const docs = [
     { title: "ELABO - Area of Expertise" },
-    { title: "Elabo" },
+
   ];
   return (
     <div className="container py-12 md:py-12">
@@ -135,7 +135,7 @@ export default function ElaboPage() {
           </div>
 
           <div className="mt-8">
-            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact Us for ELABO Solutions</h3>
+            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact us for ELABO Solutions</h3>
             <p className="mb-6 text-justify text-shadow-light">
               For more information about ELABO products and their applications, please contact our technical team. We
               can provide you with comprehensive product documentation, technical specifications, and customized
@@ -185,7 +185,7 @@ export default function ElaboPage() {
           </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-8">
+        {/* <div className="industrial-card p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -199,7 +199,7 @@ export default function ElaboPage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )

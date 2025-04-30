@@ -22,15 +22,15 @@ export default function AdcaPage() {
             <div className="inline-block rounded-md px-3 py-1 text-sm mb-3 bg-blue-100 text-blue-800 border border-blue-200">
               Industrial Valves
             </div>
-            <h1 className="text-3xl font-bold">ADCA</h1>
+            <h1 className="text-3xl font-bold">VALSTEAM</h1>
             <p className="text-xl text-muted-foreground mt-2">Steam Expert</p>
           </div>
 
           <div className="prose max-w-none mb-8 pb-8">
-            <h2 className="text-2xl font-semibold mb-4">VALSTEAM – ADCA – ADCAPure – ADCAMat</h2>
+            <h2 className="text-2xl font-semibold mb-4">VALSTEAM – ADCAPure – ADCAMat</h2>
             <p className="text-justify">
-              ADCA offers a complete range of high-quality valves and solutions for steam and industrial fluid systems.
-              With decades of experience, ADCA has established itself as a leading manufacturer in the industry,
+              VALSTEAM offers a complete range of high-quality valves and solutions for steam and industrial fluid systems.
+              With decades of experience, VALSTEAM has established itself as a leading manufacturer in the industry,
               providing reliable products for various applications.
             </p>
           </div>
@@ -47,13 +47,7 @@ export default function AdcaPage() {
         <div className="industrial-card p-5 md:p-8 mb-6 md:mb-8">
           <h3 className="text-xl font-semibold mb-6">Documentation</h3>
           <div className="space-y-4">
-          <DocumentDownloadCard
-      
-      title={"Valsteam"}
-      fileName={"Valsteam.pdf"}
-      folder="ADCA"      // subdirectorul din /documents
-      // extensia, label-urile etc. pot fi suprascrise aici dacă ai nevoie
-    />
+  
           <DocumentDownloadCard
       
       title={"ADCA - Steam-Food-Chemistry Industrial Valves"}
@@ -66,7 +60,7 @@ export default function AdcaPage() {
 
         {/* Contact Section */}
         <div className="industrial-card p-5 md:p-8 mb-6 md:mb-8">
-          <h3 className="text-xl font-semibold mb-4">Contact Us for ADCA Solutions</h3>
+          <h3 className="text-xl font-semibold mb-4">Contact us for ADCA Solutions</h3>
           <p className="mb-6 text-justify">
             For more information about ADCA products and their applications, please contact our sales team. We can
             provide you with comprehensive product documentation, technical specifications, and customized solutions
@@ -79,7 +73,7 @@ export default function AdcaPage() {
         </div>
 
         {/* Product Images - Now below all content */}
-        <div className="industrial-card p-5 md:p-8">
+        {/* <div className="industrial-card p-5 md:p-8">
           <h3 className="text-xl font-semibold mb-6">Product Images</h3>
           <ProductImageGallery
             images={[
@@ -89,7 +83,7 @@ export default function AdcaPage() {
               },
             ]}
           />
-        </div>
+        </div> */}
       </div>
     </div>
   )
