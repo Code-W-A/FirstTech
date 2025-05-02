@@ -24,8 +24,8 @@ export async function POST(req: NextRequest) {
     }
 
     await transporter.sendMail({
-      from: `"${name}" <contact@firsttech.ro>`,
-      to: "contact@firsttech.ro",
+      from: `"${name}" <tehnic@firsttech.ro>`,
+      to: "tehnic@firsttech.ro",
       subject: subject || `Mesaj nou de la ${name}`,
       html: `
         <p><strong>Nume:</strong> ${name}</p>
