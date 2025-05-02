@@ -1,24 +1,32 @@
 // app/api/send-email/route.ts
-import { type NextRequest, NextResponse } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 
-/*────────── Transporter (hard-codat) ──────────*/
+/* ——— Rulăm pe runtime Node, altfel nu merge în producție (ex. Vercel) ——— */
+export const runtime = "nodejs";
+
+/* ——— Transporter Next > Nodemailer (setări din cPanel) ——— */
 const transporter = nodemailer.createTransport({
   host:   "mail.firsttech.ro",
-  port:   465,          // 465 = SMTPS; folosește 587 dacă vrei STARTTLS
-  secure: true,         // true pt. 465, false pt. 587
+  port:   465,          // SMTP SSL/TLS direct
+  secure: true,         // true pentru 465
   auth: {
     user: "contact@firsttech.ro",
-    pass: "ContactFirstTech!",
+    pass: "ContactFirstTech!",   // ⛔ parola e hard-codata aici
   },
-  logger: true,         // vezi log-ul conversației SMTP în consolă
+  /* Dacă certificatul TLS e self-signed (caz tipic cPanel), dezactivează verificarea: */
+  tls: {
+    rejectUnauthorized: false,
+  },
+  /* Log & debug utile în local, lasă-le on cât timp testezi: */
+  logger: true,
   debug:  true,
 });
 
-/*────────── POST /api/send-email ──────────*/
+/* ——— POST /api/send-email ——— */
 export async function POST(request: NextRequest) {
   try {
-    /* 1. Preluăm body-ul și facem validări simple */
+    /* 1. Citim body-ul */
     const { name, email, subject, message, phone } = await request.json();
 
     if (!name || !email || !message) {
@@ -36,15 +44,14 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    /* 2. Construim mailul */
+    /* 2. Construim emailul */
     const mailOptions = {
-      from: "contact@firsttech.ro",
+      from: "contact@firsttech.ro", // trebuie să fie același user
       to:   "contact@firsttech.ro",
       subject: subject || `New message from ${name}`,
       text: `Name: ${name}
 Email: ${email}
-${phone ? `Phone: ${phone}\n` : ""}
-Message:
+${phone ? `Phone: ${phone}\n` : ""}Message:
 ${message}`,
       html: `
         <div style="font-family: Arial; max-width:600px; margin:0 auto">
