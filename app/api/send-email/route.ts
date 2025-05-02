@@ -7,20 +7,16 @@ export const runtime = "nodejs";
 
 /* ——— Transporter Next > Nodemailer (setări din cPanel) ——— */
 const transporter = nodemailer.createTransport({
-  host:   "mail.firsttech.ro",
-  port:   465,          // SMTP SSL/TLS direct
-  secure: true,         // true pentru 465
+  host: "mail.firsttech.ro",
+  port: 587,           // port STARTTLS
+  secure: false,       // false pentru STARTTLS
   auth: {
     user: "contact@firsttech.ro",
-    pass: "ContactFirstTech!",   // ⛔ parola e hard-codata aici
+    pass: "ContactFirstTech!",
   },
-  /* Dacă certificatul TLS e self-signed (caz tipic cPanel), dezactivează verificarea: */
   tls: {
     rejectUnauthorized: false,
   },
-  /* Log & debug utile în local, lasă-le on cât timp testezi: */
-  logger: true,
-  debug:  true,
 });
 
 /* ——— POST /api/send-email ——— */
