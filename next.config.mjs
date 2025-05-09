@@ -14,7 +14,7 @@ const nextConfig = {
       {
         source: '/:path*',
         destination: '/',
-        permanent: false, // pune true dacă vrei redirect 301
+        permanent: true, // pune true dacă vrei redirect 301
       },
     ]
   },
