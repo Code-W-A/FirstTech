@@ -9,6 +9,15 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        destination: '/',
+        permanent: false, // pune true dacă vrei redirect 301
+      },
+    ]
+  },
 }
 
 export default nextConfig
