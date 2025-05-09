@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "handle": "filesystem" },
+    {
+      "src": "/.*",
+      "status": 301,
+      "headers": {
+        "Location": "https://www.firsttech.ro/"
+      }
+    }
+  ]
+}
