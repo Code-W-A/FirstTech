@@ -9,16 +9,27 @@ export default function NewsPage() {
   const today = "2025-04-28" // Today's date
   const newsItems = [
     {
-      id: 3,
-      title: "Roadshow OMICRON 2025 - Romania",
-      slug: "roadshow-omicron-2025-romania",
+      id: 4,
+      title: "Roadshow 2025 – Omicron",
+      slug: "roadshow-2025-omicron",
       date: today,
       excerpt:
-        "In 2025, Firsttech SRL together with our main partner – Omicron Electronics GmbH will organize Roadshow 2025, between 16th – 20th of June 2025.",
+        "In perioada 14 – 20 iunie 2025, autobuzul de prezentare al partenerului nostru – Omicron Electronics GmbH, s-a aflat pe teritoriul Romaniei pentru un turneu de prezentare a noii truse de testare relee de protectie – CMC 500.",
       category: "Upcoming Events",
-      image: "/images/news/omicron-roadshow-truck-2025.jpeg",
+      image: "/revizuirepaginawebfirsttech-30-iulie/1 roadshow.JPG",
       featured: true,
-      readTime: 7, // 7 minutes read time
+      readTime: 6, // 6 minutes read time
+    },
+    {
+      id: 3,
+      title: "Premiera in Romania - HVA200/110kW",
+      slug: "premiera-in-romania-hva200-110kw",
+      date: today,
+      excerpt: "Punere in functiune a primului sistem din Romania pentru incercari cu tensiune marita pentru cabluri de 110 kV – HVA 200, produs de B2 Electronics GmbH.",
+      category: "Product News",
+      image: "/revizuirepaginawebfirsttech-30-iulie/1 Oradea.jpeg",
+      featured: false,
+      readTime: 5, // 5 minutes read time
     },
     {
       id: 2,

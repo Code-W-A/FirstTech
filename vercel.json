@@ -2,7 +2,7 @@
   "routes": [
     { "handle": "filesystem" },
     {
-      "src": "/.*",
+      "src": "/((?!$|about|contact|news|products|collaborations|api|_next|favicon.ico).*)",
       "status": 301,
       "headers": {
         "Location": "https://www.firsttech.ro/"

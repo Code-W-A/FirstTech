@@ -114,7 +114,7 @@ export default function AboutPage() {
                       of our brands partners.
                     </p>
                     <p className="mb-6 text-gray-600 text-justify">
-                      The company is in the process of ISO certification.
+                    The company is ISO9001 & ISO14001 certified.
                     </p>
                     <p className="mb-6 text-gray-600 text-justify">
                       The 25 years of experience on the Romanian market are due to the trust given by the brands we
@@ -188,7 +188,7 @@ export default function AboutPage() {
   </div>
 
   <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12">
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12">
       
       {/* Energy Overview */}
       <div>
@@ -216,6 +216,21 @@ export default function AboutPage() {
           <PDFLink
             href="/documents/Overview - Industrial Valves RO.pdf"
             label="Overview – Industrial Valves (RO)"
+          />
+        </div>
+      </div>
+
+      {/* Company Certifications */}
+      <div>
+        <h3 className="text-2xl font-bold mb-6">Company Certifications</h3>
+        <div className="space-y-3">
+          <PDFLink
+            href="/revizuirepaginawebfirsttech-30-iulie/FIRSTTECH 9001 EN.pdf"
+            label="ISO 9001 Certificate (EN)"
+          />
+          <PDFLink
+            href="/revizuirepaginawebfirsttech-30-iulie/FIRSTTECH 14001 EN.pdf"
+            label="ISO 14001 Certificate (EN)"
           />
         </div>
       </div>

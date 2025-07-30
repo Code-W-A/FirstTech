@@ -14,38 +14,91 @@ export default function NewsArticlePage() {
   // This would typically come from a database or CMS
   const newsItems = [
     {
-      id: 3,
-      title: "Roadshow OMICRON 2025 - Romania",
-      slug: "roadshow-omicron-2025-romania",
-      date: "2024-08-10",
-      readTime: "3 min read",
+      id: 4,
+      title: "Roadshow 2025 – Omicron",
+      slug: "roadshow-2025-omicron",
+      date: "2025-04-28",
+      readTime: "6 min read",
       content: [
         {
           type: "text",
           value:
-            "In 2025, Firsttech SRL together with our main partner – Omicron Electronics GmbH will organize Roadshow 2025, between 16th – 20th of June 2025. The Roadshow truck will be in Sibiu (Transelectrica/SMART location), Galati (DEER Galati location) and Bucharest (Polytechnic Institute), where all the interested specialists in testing solutions for energy, are welcome.\n\nThe Roadshow presentations are organized every two years, and the truck is visiting the Romanian customers for one week.\n\nThese presentations take place in the Roadshow truck, where the customers get in contact with the newest technologies in the electrical testing field and also can find information about the testing procedures that have to be followed to obtain the full usage of the Omicron's test device.\n\nDuring the visits at the customer locations, Omicron can make demonstration with the test devices from the Roadshow trucks, and the clients can get knowledge and support from the experienced Omicron specialists.",
+            "In perioada 14 – 20 iunie 2025, autobuzul de prezentare al partenerului nostru – Omicron Electronics GmbH, s-a aflat pe teritoriul Romaniei pentru un turneu de prezentare a noii truse de testare relee de protectie – CMC 500.\n\nAm avut prezentari ale acestui echipament, si al celorlalte truse de testare echipamente din domeniul energetic, aflate in portofoliul Omicron Electronics GmbH, in trei locatii: Sibiu, Galati si Bucuresti.",
         },
         {
           type: "image",
-          src: "/images/news/omicron-roadshow-presentation.jpeg",
-          alt: "Specialists attending a presentation inside the OMICRON Roadshow truck",
+          src: "/revizuirepaginawebfirsttech-30-iulie/1 roadshow.JPG",
+          alt: "Roadshow Omicron 2025 - Sesiune de prezentare",
         },
         {
           type: "text",
           value:
-            "The main purpose of the Roadshow 2025 is to present to the customers the newest state-of-the-art CMC test device for testing the protection relays – CMC 500.",
+            "In Sibiu, au fost organizate trei sesiuni de prezentare, in data de 16.06.2025, la sediul Transelectrica SA – Sucursala Sibiu, iar la aceste prezentari au participat specialisti de la Transelectrica SA, Dispeceratul Energetic National, SMART SA si Distributie Energie Electrica Romania SA.",
         },
         {
           type: "image",
-          src: "/images/news/omicron-cmc500.png",
-          alt: "OMICRON CMC 500 - The newest state-of-the-art test device for protection relays",
+          src: "/revizuirepaginawebfirsttech-30-iulie/2 Roadshow.jpeg",
+          alt: "Roadshow Omicron 2025 - Prezentare Sibiu",
+        },
+        {
+          type: "text",
+          value:
+            "In Galati, au fost organizate doua sesiuni de prezentare in data de 18.06.2025, la sediul statiei electrice Garii 8, apartinand Distributie Energie Electrica Romania SA – Sucursala Galati. La aceste prezentari au participat doar specialisti ai DEER SA – Galati.\n\nIn Bucuresti, cu suportul Rectoratului Facultatii de Energetica din cadrul Universitatii Politehnice, au fost organizate doua sesiuni de prezentare in data de 19.06.2025, in locatia Facultatii de Energetica. La aceste prezentari au participat specialisti ai Transelectrica, Dispeceratul Energetic National, Enevo Group, profesori si studenti ai Facultatii de Energetica.",
+        },
+        {
+          type: "image",
+          src: "/revizuirepaginawebfirsttech-30-iulie/3 Roadshow.jpeg",
+          alt: "Roadshow Omicron 2025 - Prezentare Bucuresti",
         },
       ],
       excerpt:
-        "In 2025, Firsttech SRL together with our main partner – Omicron Electronics GmbH will organize Roadshow 2025, between 16th – 20th of June 2025.",
+        "In perioada 14 – 20 iunie 2025, autobuzul de prezentare al partenerului nostru – Omicron Electronics GmbH, s-a aflat pe teritoriul Romaniei pentru un turneu de prezentare a noii truse de testare relee de protectie – CMC 500.",
       category: "Upcoming Events",
-      image: "/images/news/omicron-roadshow-truck-2025.jpeg",
+      image: "/revizuirepaginawebfirsttech-30-iulie/1 roadshow.JPG",
       featured: true,
+    },
+    {
+      id: 3,
+      title: "Premiera in Romania - HVA200/110kW",
+      slug: "premiera-in-romania-hva200-110kw",
+      date: "2025-04-28",
+      readTime: "5 min read",
+      content: [
+        {
+          type: "text",
+          value:
+            "Punere in functiune a primului sistem din Romania pentru incercari cu tensiune marita pentru cabluri de 110 kV – HVA 200, produs de B2 Electronics GmbH.\n\nIn perioada 24 – 27 Iunie 2025 a avut loc la sediul Distributie Energie Electrica SA – Sucursala Oradea, punerea in functiune a unui sistem de incercare cu tensiune marita in domeniul frecventelor foarte joase (VLF) – HVA 200, produs de partenerul nostru – B2 Electronics GmbH Austria. Acest sistem este singurul sistem vandut in Romania, capabil sa testeze cabluri de inalta tensiune de pana la 110 kV.",
+        },
+        {
+          type: "image",
+          src: "/revizuirepaginawebfirsttech-30-iulie/1 Oradea.jpeg",
+          alt: "HVA 200 - Sistem de testare pentru cabluri de 110 kV",
+        },
+        {
+          type: "text",
+          value:
+            "Punerea in functiune a acestui sistem s-a facut prin testarea unui cablu de 110 kV cu izolatie XLPE, avand o lungime de aproape 2 km. De asemenea, tot cu aceasta ocazie specialistii B2 Electronics au organizat la sediul DEER SA Oradea, un curs de specializare in utilizarea acestui sistem de incercari, la care au participat specialisti ai DEER SA Oradea si ai Electromontaj SA Craiova – compania care a castigat licitatia pentru montajul mai multor circuite de cablu de 110 kV, in municipiul Oradea.",
+        },
+        {
+          type: "image",
+          src: "/revizuirepaginawebfirsttech-30-iulie/2 Oradea.jpeg",
+          alt: "Curs de specializare HVA 200 la DEER SA Oradea",
+        },
+        {
+          type: "text",
+          value:
+            "Sistemul a testat cu succes cele trei faze ale circuitului testat, iar rezultatele testului au confirmat buna functionare a noului circuit de cablu.",
+        },
+        {
+          type: "image",
+          src: "/revizuirepaginawebfirsttech-30-iulie/3 Oradea.jpeg",
+          alt: "Testarea cu succes a circuitului de cablu de 110 kV",
+        },
+      ],
+      excerpt: "Punere in functiune a primului sistem din Romania pentru incercari cu tensiune marita pentru cabluri de 110 kV – HVA 200, produs de B2 Electronics GmbH.",
+      category: "Product News",
+      image: "/revizuirepaginawebfirsttech-30-iulie/1 Oradea.jpeg",
+      featured: false,
     },
     {
       id: 2,
