@@ -93,12 +93,12 @@ export default function Footer() {
           <p className="mt-2">
             Developed by{" "}
             <a
-              href="https://www.webappdynamicx.ro/"
+              href="https://www.webdynamicx.ro/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-300 hover:text-white transition-colors duration-200"
             >
-              Web App Dynamicx
+              Web Dynamicx
             </a>
           </p>
         </div>

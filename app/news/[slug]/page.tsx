@@ -17,7 +17,7 @@ export default function NewsArticlePage() {
       id: 4,
       title: "Roadshow 2025 – Omicron",
       slug: "roadshow-2025-omicron",
-      date: "2025-04-28",
+      date: "2025-07-30",
       readTime: "6 min read",
       content: [
         {
@@ -61,7 +61,7 @@ export default function NewsArticlePage() {
       id: 3,
       title: "Premiera in Romania - HVA200/110kW",
       slug: "premiera-in-romania-hva200-110kw",
-      date: "2025-04-28",
+      date: "2025-07-30",
       readTime: "5 min read",
       content: [
         {

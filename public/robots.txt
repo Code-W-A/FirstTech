@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Disallow API routes
+Disallow: /api/
+
+# Disallow admin areas (if any)
+Disallow: /_next/
+Disallow: /revizuirepaginawebfirsttech-30-iulie/
+
+# Allow all images and documents
+Allow: /images/
+Allow: /documents/
+
+# Sitemap location
+Sitemap: https://www.firsttech.ro/sitemap.xml

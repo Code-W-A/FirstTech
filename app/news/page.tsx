@@ -12,7 +12,7 @@ export default function NewsPage() {
       id: 4,
       title: "Roadshow 2025 – Omicron",
       slug: "roadshow-2025-omicron",
-      date: today,
+      date: "2025-07-30",
       excerpt:
         "In perioada 14 – 20 iunie 2025, autobuzul de prezentare al partenerului nostru – Omicron Electronics GmbH, s-a aflat pe teritoriul Romaniei pentru un turneu de prezentare a noii truse de testare relee de protectie – CMC 500.",
       category: "Upcoming Events",
@@ -24,7 +24,7 @@ export default function NewsPage() {
       id: 3,
       title: "Premiera in Romania - HVA200/110kW",
       slug: "premiera-in-romania-hva200-110kw",
-      date: today,
+      date: "2025-07-30",
       excerpt: "Punere in functiune a primului sistem din Romania pentru incercari cu tensiune marita pentru cabluri de 110 kV – HVA 200, produs de B2 Electronics GmbH.",
       category: "Product News",
       image: "/revizuirepaginawebfirsttech-30-iulie/1 Oradea.jpeg",
