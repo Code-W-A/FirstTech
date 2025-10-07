@@ -67,6 +67,9 @@ export default function Footer() {
               <Link href="/products/adca" className="hover:text-white py-1">
                 ADCA
               </Link>
+              <Link href="/products/gesa" className="hover:text-white py-1">
+                GESA
+              </Link>
               <Link href="/products/tosaca" className="hover:text-white py-1">
                 TOSACA
               </Link>

@@ -16,6 +16,7 @@ export default function Home() {
 
   const valveProducts = [
     { name: "Valsteam ADCA", href: "/products/adca" },
+    { name: "GESA - Pressure & Temperature instruments", href: "/products/gesa" },
     { name: "TOSACA – Safety Valves", href: "/products/tosaca" },
     { name: "LDM – Control & Regulating Valves", href: "/products/ldm" },
     { name: "BROEN LAB Emergency Showers & Laboratory Fittings", href: "/products/broen-lab" },
