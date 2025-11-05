@@ -1,6 +1,9 @@
 {
   "routes": [
     { "handle": "filesystem" },
+    { "src": "^/cpanel(?:/.*)?$", "status": 308, "headers": { "Location": "https://cpanel.firsttech.ro/" } },
+    { "src": "^/webmail(?:/.*)?$", "status": 308, "headers": { "Location": "https://webmail.firsttech.ro/" } },
+    { "src": "^/whm(?:/.*)?$", "status": 308, "headers": { "Location": "https://whm.firsttech.ro/" } },
     {
       "src": "/((?!$|about|contact|news|products|collaborations|api|_next|favicon.ico).*)",
       "status": 301,
