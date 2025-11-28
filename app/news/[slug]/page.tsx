@@ -3,7 +3,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { useParams, notFound } from "next/navigation"
 import { useState } from "react"
-import { ArrowLeft, Calendar, Clock, Search } from "lucide-react"
+import { ArrowLeft, Calendar, Clock, FileText, Download } from "lucide-react"
 import { ImageModal } from "@/components/image-modal"
 
 export default function NewsArticlePage() {
@@ -13,6 +13,170 @@ export default function NewsArticlePage() {
 
   // This would typically come from a database or CMS
   const newsItems = [
+    {
+      id: 6,
+      title: "ENVIROFLEX - Used Oil Treatment and Re-refining Technologies",
+      slug: "enviroflex-oil-treatment-technologies",
+      date: "2025-11-28",
+      readTime: "5 min read",
+      content: [
+        {
+          type: "text",
+          value:
+            "Enviroflex Altöltechnik GmbH is a leading provider of turnkey solutions for the re-refining of used motor and industrial lubricants.",
+        },
+        {
+          type: "image",
+          src: "/documents/ENVIROFLEX/main-picture-enviroflex.png",
+          alt: "ENVIROFLEX Oil Treatment Systems",
+        },
+        {
+          type: "text",
+          value:
+            "Our advanced systems include:\n\n• Water and light fuel separation by Distillation Towers\n• Multi-stage Wiped Film or Short Path Evaporation under high vacuum (up to 0.1 mbar a)\n• Final decolorization and purification using reactivable Activated Bauxite Polishing Units by reactivable Activated Bauxite (TURBOSORB)\n• We are one of the few companies manufacturing oil polishing units for both black base oils (POLISHLUBE) and transformer oils (REGENX), using reactivable bauxite that can be regenerated hundreds of times. We also supply mixed and formulated Adsorbents for various applications.\n\nEnviroflex Group is certified according to ISO 9001:2015 and HSE-MS standards. All our equipment is manufactured in compliance with CE regulations and relevant European safety and quality standards.",
+        },
+        {
+          type: "heading",
+          value: "Transformer Oil Purification & Regeneration Plant ReGenX/RePureX – Stationary or Mobile",
+        },
+        {
+          type: "text",
+          value:
+            "Other applications – Base oil upgrade, Hydraulic oil regeneration, Diesel treatment, Paraffin decolorization\n\nPurification:\n• Capacity – 500…12000 l/h\n• Off-line / In-line versions\n• Water, combustible gas & air, particulate matter and dirt removal\n• Tan Delta & Dielectric Strength improvement\n\nRegeneration:\n• Regeneration of aged transformer oil to new condition according to IEC60422 & IEC60269\n• Reducing Power Factor and gassing tendency\n• Removal & Reduction of Silicon, Acidity, Sulfur odor & Color content\n• Interfacial Tension & Oxidation stability\n\nPurification & regeneration plants can be delivered alone or combined.",
+        },
+        {
+          type: "image",
+          src: "/images/testing-equipment.png",
+          alt: "ReGenX/RePureX System",
+        },
+        {
+          type: "heading",
+          value: "Used Lubricant RE-refinery ReLubeX",
+        },
+        {
+          type: "text",
+          value:
+            "Production of Base Lube Oil & Distilled Fuel from used motor oil & used lubricants\n\n• Base Oil with API Group II\n• Extracting light fuel and heavy distilled fuel (Diesel)\n• Heavy hydrocarbon Residue used at Asphalts Factories\n• Evaporation/Distillation process under low & high vacuum by Vacuum distillation Towers & Short-path Evaporators\n• Different Base Oil viscosities by vacuum setting and several distillations Maximum base lube oil recovery up to 82%\n• High Vacuum Pressure, up to 0.3 mbar a\n• Low evaporation temperature, Max. 310° C (preventing any cracking)\n• Polishing/ Decolorization by Activated Sorbent\n• Sorbent Reactivation hundreds of times\n• Different plant feed amount Capacities, 1 ton/day up to 100 ton/day\n• Product without any bad smell, Stable product, no color degradation, no emission, usage of chemical scrubber, and activated carbon filter for preventing any air pollution\n• Short investment payback period (1-3 years)",
+        },
+        {
+          type: "heading",
+          value: "Other Products",
+        },
+        {
+          type: "text",
+          value:
+            "Combined Belt Filter Press & Belt Thickener for municipal and industrial Sludge Dewatering\nComposting plants and accessories",
+        },
+        {
+          type: "pdfs",
+          pdfs: [
+            {
+              title: "ReGenX Product Information",
+              url: "/documents/ENVIROFLEX/ReGenX.pdf",
+            },
+            {
+              title: "RePureX Product Information",
+              url: "/documents/ENVIROFLEX/RePureX.pdf",
+            },
+            {
+              title: "Used-Lubricant Re-refinery Solutions",
+              url: "/documents/ENVIROFLEX/Used-Lubricant Re-refinery.pdf",
+            },
+          ],
+        },
+        {
+          type: "text",
+          value:
+            "For more information about ENVIROFLEX products and their applications, please contact our technical team. We can provide you with comprehensive product documentation, technical specifications, and customized solutions based on your specific requirements.\n\nContact: tehnic@firsttech.ro | +40726722011",
+        },
+      ],
+      excerpt:
+        "Enviroflex Altöltechnik GmbH is a leading provider of turnkey solutions for the re-refining of used motor and industrial lubricants.",
+      category: "Energy Solutions",
+      image: "/documents/ENVIROFLEX/main-picture-enviroflex.png",
+      featured: false,
+    },
+    {
+      id: 5,
+      title: "ABO Valve - European Butterfly Valve Solutions",
+      slug: "abo-valve-butterfly-valves",
+      date: "2025-11-28",
+      readTime: "4 min read",
+      content: [
+        {
+          type: "text",
+          value:
+            "ABO Valve is the largest manufacturer of butterfly valves in the Czech Republic. We are shaping the future and operation of many industries involving the regulation of water, air, oil, fuel or chemicals.",
+        },
+        {
+          type: "image",
+          src: "/documents/ABO/main-picture-abo.png",
+          alt: "ABO Valve Industrial Solutions",
+        },
+        {
+          type: "text",
+          value:
+            "The high quality of our products and individual expert solutions for each customer, including thorough and prompt advice and communication, is our priority. Our company's most important goal is to build the trust of our customers for whom we will be the clear and only choice.\n\nABO Valves is a certified company ISO9001/14001/45001, our products come with CE, API, ATEX, etc certification.",
+        },
+        {
+          type: "heading",
+          value: "Multi-industry butterfly valve solutions",
+        },
+        {
+          type: "text",
+          value:
+            "Our products are effectively used in many areas comprehending:\nWaste- Potable-Heating water, Petroleum products, Fuel, Oil, Oil derivatives, Pulp, Paper stock, Gas, Steam, Condensate, Air, Bitumen, Beverage and Food, Sea water, etc.",
+        },
+        {
+          type: "heading",
+          value: "Product Range",
+        },
+        {
+          type: "text",
+          value:
+            "Centric butterfly valves (Series 500/600/900) soft seat(class A) - bidirectional\n• Connection Waffer/LUG/Flanges – DN32-2200 - PN6/10/16/class 150 - Tmax 200°C\n• Body GG25/GGG40/A216WCB/CF8M/LCC/C95500/C95800 - Disc CF8/CF8M/Brass/GGG40/etc\n• Seat (class A) – NBR/EPDM/PTFE/Silicon/Hypalon/Viton/etc",
+        },
+        {
+          type: "image",
+          src: "/images/valves.jpg",
+          alt: "ABO Valve Product Range",
+        },
+        {
+          type: "text",
+          value:
+            "Bi-centric butterfly valves (Series 2E) soft seat(class A), metal-metal seat(class C) - bidirectional\n• Connection Waffer/LUG/Flanges – DN50-600 - PN6/10/16/25/40/class 150/300 - Tmax 325°C\n• Body A216WCB/CF8M/LCC -Disc CF8/CF3M/CA-40 - Seat (class A/C) – R-PTFE/Inconnel\n\nBi-centric butterfly valves (Series 2E3) metal seat(class A) - bidirectional\n• Connection Waffer/LUG/Flanges – DN150-2000 - PN6/10/16/25/40 - Tmax 80°C\n• Body GGG40/GGG50 - Disc GGG40/GGG50 - Seat (class A) – 1.4301",
+        },
+        {
+          type: "text",
+          value:
+            "Triple eccentric butterfly valves (Series 3E) metal seat – unidirectional class A/B\n• Connection Waffer/LUG/Flanges – DN50-600 - PN6/10/16/25/40/class 150/300 - Tmax 500°C\n• Body A216WCB/CF8M/AISI316/LCC/etc - Disc stainless steel - Seat (class A) / stainless steel+graphite\n\nKnife Gate Valves (Series 200/300) soft seat (class A), metal seat(class C) - unidirectional\n• Connection Waffer/LUG – DN50-1200 - PN6/10/16 - Tmax 200°C\n• Body GG25/CF8M - Knife AISI304/316 - Seat (class A) / EPDM/NBR/Viton",
+        },
+        {
+          type: "text",
+          value:
+            "Swing Check Valves (Series 700/800) soft seat (class A), metal seat(class C) - unidirectional\n• Connection Waffer – DN50-1200 - PN6/10/16/25 - Tmax 125°C\n• Body GGG40/C95800 - Plate CF8/C95800 - Seat (class A) / EPDM/NBR/Lintegral\n\nOther Valves - SS Ball Valves (DN15-100) / Ball Check valves (DN25-400) / Diaphragm Valves (DN15-300) / Y strainer DN15-300)",
+        },
+        {
+          type: "pdfs",
+          pdfs: [
+            {
+              title: "ABO Valves Complete Catalogue",
+              url: "/documents/ABO/ABO Valves catalogue.pdf",
+            },
+          ],
+        },
+        {
+          type: "text",
+          value:
+            "For more information about ABO Valve products and their applications, please contact our technical team. We can provide you with comprehensive product documentation, technical specifications, and customized solutions based on your specific requirements.\n\nContact: office@firsttech.ro | +40723229022",
+        },
+      ],
+      excerpt:
+        "ABO Valve is the largest manufacturer of butterfly valves in the Czech Republic, providing high-quality industrial valve solutions with European engineering tradition.",
+      category: "Industrial Valves",
+      image: "/documents/ABO/main-picture-abo.png",
+      featured: false,
+    },
     {
       id: 4,
       title: "Roadshow 2025 – Omicron",
@@ -53,7 +217,7 @@ export default function NewsArticlePage() {
       ],
       excerpt:
         "In perioada 14 – 20 iunie 2025, autobuzul de prezentare al partenerului nostru – Omicron Electronics GmbH, s-a aflat pe teritoriul Romaniei pentru un turneu de prezentare a noii truse de testare relee de protectie – CMC 500.",
-      category: "Upcoming Events",
+      category: "Industrial Valves INFO",
       image: "/revizuirepaginawebfirsttech-30-iulie/1 roadshow.JPG",
       featured: true,
     },
@@ -254,16 +418,50 @@ export default function NewsArticlePage() {
           <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-5 md:p-8 mb-8 md:mb-12">
             <div className="prose prose-lg max-w-none">
               {article.content.map((section, index) => {
-                if (section.type === "text") {
+                if (section.type === "text" && section.value) {
                   return section.value.split("\n\n").map((paragraph, pIndex) => (
                     <p key={`${index}-${pIndex}`} className="mb-6 text-justify">
                       {paragraph}
                     </p>
                   ))
-                } else if (section.type === "images") {
+                } else if (section.type === "heading" && section.value) {
+                  return (
+                    <h2 key={index} className="text-2xl font-bold mt-8 mb-4 text-primary">
+                      {section.value}
+                    </h2>
+                  )
+                } else if (section.type === "pdfs" && "pdfs" in section && section.pdfs) {
+                  return (
+                    <div key={index} className="my-8 space-y-3">
+                      <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
+                        <FileText className="h-5 w-5 text-primary" />
+                        Additional Documentation
+                      </h3>
+                      <div className="grid grid-cols-1 gap-3">
+                        {section.pdfs.map((pdf: { title: string; url: string }, pdfIndex: number) => (
+                          <a
+                            key={pdfIndex}
+                            href={pdf.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 rounded-lg border border-gray-200 transition-colors group"
+                          >
+                            <div className="flex items-center gap-3">
+                              <div className="p-2 bg-red-100 rounded">
+                                <FileText className="h-5 w-5 text-red-600" />
+                              </div>
+                              <span className="font-medium text-gray-900">{pdf.title}</span>
+                            </div>
+                            <Download className="h-5 w-5 text-gray-400 group-hover:text-primary transition-colors" />
+                          </a>
+                        ))}
+                      </div>
+                    </div>
+                  )
+                } else if (section.type === "images" && "images" in section && section.images) {
                   return (
                     <div key={index} className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6 md:my-8">
-                      {section.images.map((img, imgIndex) => (
+                      {section.images.map((img: { src: string; alt: string }, imgIndex: number) => (
                         <div
                           key={imgIndex}
                           className="relative h-64 md:h-80 rounded-lg overflow-hidden group"
@@ -281,16 +479,16 @@ export default function NewsArticlePage() {
                       ))}
                     </div>
                   )
-                } else if (section.type === "image") {
+                } else if (section.type === "image" && section.src && section.alt) {
                   return (
                     <div
                       key={index}
                       className="relative h-64 md:h-96 rounded-lg overflow-hidden my-8 group"
-                      onClick={() => openModal(section.src, section.alt)}
+                      onClick={() => openModal(section.src || "", section.alt || "")}
                     >
                       <Image
                         src={section.src || "/placeholder.svg"}
-                        alt={section.alt}
+                        alt={section.alt || ""}
                         fill
                         className="object-contain"
                         sizes="(max-width: 768px) 100vw, 800px"

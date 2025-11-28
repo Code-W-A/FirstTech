@@ -9,13 +9,37 @@ export default function NewsPage() {
   const today = "2025-04-28" // Today's date
   const newsItems = [
     {
+      id: 6,
+      title: "ENVIROFLEX - Used Oil Treatment and Re-refining Technologies",
+      slug: "enviroflex-oil-treatment-technologies",
+      date: "2025-11-28",
+      excerpt:
+        "Enviroflex Altöltechnik GmbH is a leading provider of turnkey solutions for the re-refining of used motor and industrial lubricants.",
+      category: "Energy Solutions",
+      image: "/documents/ENVIROFLEX/main-picture-enviroflex.png",
+      featured: false,
+      readTime: 5,
+    },
+    {
+      id: 5,
+      title: "ABO Valve - European Butterfly Valve Solutions",
+      slug: "abo-valve-butterfly-valves",
+      date: "2025-11-28",
+      excerpt:
+        "ABO Valve is the largest manufacturer of butterfly valves in the Czech Republic, providing high-quality industrial valve solutions with European engineering tradition.",
+      category: "Industrial Valves",
+      image: "/documents/ABO/main-picture-abo.png",
+      featured: false,
+      readTime: 4,
+    },
+    {
       id: 4,
       title: "Roadshow 2025 – Omicron",
       slug: "roadshow-2025-omicron",
       date: "2025-07-30",
       excerpt:
         "In perioada 14 – 20 iunie 2025, autobuzul de prezentare al partenerului nostru – Omicron Electronics GmbH, s-a aflat pe teritoriul Romaniei pentru un turneu de prezentare a noii truse de testare relee de protectie – CMC 500.",
-      category: "Upcoming Events",
+      category: "Industrial Valves INFO",
       image: "/revizuirepaginawebfirsttech-30-iulie/1 roadshow.JPG",
       featured: true,
       readTime: 6, // 6 minutes read time

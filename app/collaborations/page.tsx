@@ -26,7 +26,7 @@ export default function CollaborationsPage() {
       slug: "hove",
     },
     {
-      name: "BROEN SEI",
+      name: "SEI Valves",
       country: "srl",
       category: "Specialized On/Off Ball Valves for District Heating & Gas",
       description: "CE-EHP-EN488-3.1-ISO / threaded-flanges-welding ends",

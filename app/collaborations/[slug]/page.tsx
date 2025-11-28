@@ -48,7 +48,7 @@ export default function CollaboratorPage({ params }: { params: { slug: string } 
         "Hove specializes in high-end lubrication tools and grease cartridge solutions. Their products include portable lubrication pumps for port cranes, advanced solutions for lubricating mechanical bearings (primarily within the wind turbine industry), portable lubrication high flow pumps for direct and central lubrication systems, and prefilled grease cartridges of 1500, 3000, and 5000 ml.",
     },
     {
-      name: "BROEN SEI",
+      name: "SEI Valves",
       country: "srl",
       slug: "broen-sei",
       category: "Specialized On/Off Ball Valves for District Heating & Gas",
@@ -59,10 +59,10 @@ export default function CollaboratorPage({ params }: { params: { slug: string } 
         "District heating applications - DN15-1000/PN16-100/Tmax 250˚C",
         "Balancing Valves & Differential Pressure Transducers for district heating",
       ],
-      contact: "sei@broen.ro",
-      website: "https://www.broen.ro",
+      contact: "san@sei-valves.ro",
+      website: "https://www.sei-valves.ro",
       fullDescription:
-        "BROEN SEI srl specializes in on/off ball valves for district heating and gas applications. Their products comply with CE-EHP-EN488-3.1-ISO standards and are available with threaded-flanges-welding ends. They offer solutions for district heating applications with sizes ranging from DN15-1000, pressure ratings of PN16-100, and maximum temperatures of 250˚C. Their product line also includes balancing valves and differential pressure transducers specifically designed for district heating systems.",
+        "SEI Valves srl specializes in on/off ball valves for district heating and gas applications. Their products comply with CE-EHP-EN488-3.1-ISO standards and are available with threaded-flanges-welding ends. They offer solutions for district heating applications with sizes ranging from DN15-1000, pressure ratings of PN16-100, and maximum temperatures of 250˚C. Their product line also includes balancing valves and differential pressure transducers specifically designed for district heating systems.",
     },
     {
       name: "Electromontaj",

@@ -217,6 +217,10 @@ export default function AboutPage() {
             href="/documents/Overview - Industrial Valves RO.pdf"
             label="Overview – Industrial Valves (RO)"
           />
+              <PDFLink
+            href="/documents/Industrial Valves INFO.pdf"
+            label="Industrial Valves INFO"
+          />
         </div>
       </div>
 

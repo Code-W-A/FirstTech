@@ -44,8 +44,11 @@ export default function Footer() {
               <Link href="/products/omicron" className="hover:text-white py-1">
                 OMICRON Electronics
               </Link>
-              <Link href="/products/eagle-eye" className="hover:text-white py-1">
-                EAGLE EYE
+              <Link href="/products/b2-electronics" className="hover:text-white py-1">
+                B2 Electronics
+              </Link>
+              <Link href="/products/ap-sensing" className="hover:text-white py-1">
+                AP SENSING
               </Link>
               <Link href="/products/elabo" className="hover:text-white py-1">
                 ELABO
@@ -53,19 +56,19 @@ export default function Footer() {
               <Link href="/products/inepro" className="hover:text-white py-1">
                 INEPRO Metering
               </Link>
-              <Link href="/products/ap-sensing" className="hover:text-white py-1">
-                AP SENSING
+              <Link href="/products/eagle-eye" className="hover:text-white py-1">
+                EAGLE EYE
               </Link>
-              <Link href="/products/b2-electronics" className="hover:text-white py-1">
-                B2 Electronics
+              <Link href="/products/enviroflex" className="hover:text-white py-1">
+                ENVIROFLEX
               </Link>
             </nav>
           </div>
           <div>
             <h3 className="text-base md:text-lg font-semibold text-white mb-3 md:mb-4">Industrial Valves</h3>
             <nav className="flex flex-col space-y-2.5">
-              <Link href="/products/adca" className="hover:text-white py-1">
-                ADCA
+              <Link href="/products/abo-valve" className="hover:text-white py-1">
+                ABO Valve
               </Link>
               <Link href="/products/gesa" className="hover:text-white py-1">
                 GESA
@@ -73,17 +76,17 @@ export default function Footer() {
               <Link href="/products/tosaca" className="hover:text-white py-1">
                 TOSACA
               </Link>
-              <Link href="/products/flow-mon" className="hover:text-white py-1">
-                FLOW-MON
-              </Link>
               <Link href="/products/ldm" className="hover:text-white py-1">
                 LDM
+              </Link>
+              <Link href="/products/broen-lab" className="hover:text-white py-1">
+                BROEN LAB
               </Link>
               <Link href="/products/atagor" className="hover:text-white py-1">
                 ATAGOR
               </Link>
-              <Link href="/products/broen-lab" className="hover:text-white py-1">
-                BROEN LAB
+              <Link href="/products/flow-mon" className="hover:text-white py-1">
+                FLOW-MON
               </Link>
             </nav>
           </div>
