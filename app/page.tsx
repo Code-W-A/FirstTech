@@ -11,9 +11,9 @@ export default function Home() {
         <div className="container px-4 md:px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
             {/* Testing & Monitoring Column */}
-            <Link href="/energy-testing" className="flex flex-col bg-gradient-to-b from-red-50 to-white p-4 md:p-6 rounded-xl hover:shadow-xl transition-shadow cursor-pointer">
+            <Link href="/energy-testing" className="flex flex-col bg-gradient-to-b from-red-50 to-white p-4 md:p-6 rounded-xl shadow-md hover:shadow-2xl transition-all duration-300 cursor-pointer hover:scale-[1.02] hover:border-red-300 border-2 border-transparent">
               <div className="mb-4 md:mb-6 text-center min-h-0 md:min-h-[180px] flex flex-col">
-                <h2 className="section-heading text-red-700 text-xl md:text-2xl">
+                <h2 className="section-heading text-red-700 text-xl md:text-2xl transition-colors duration-300 hover:text-red-800">
                   HV/MV/LV Testing & Monitoring Systems
                 </h2>
                 <p className="text-gray-700 text-sm md:text-lg mt-3 text-justify flex-grow">
@@ -23,13 +23,13 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 h-[200px] md:h-[300px]">
+              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 h-[200px] md:h-[300px] transition-transform duration-300 group-hover:scale-105">
                 <Image
                   src="/images/Picture 1 - Home -Energy.jpg"
                   width={600}
                   height={400}
                   alt="HV/MV/LV Testing & Monitoring Systems"
-                  className="object-cover w-full h-full"
+                  className="object-cover w-full h-full transition-transform duration-300 hover:scale-110"
                 />
                 <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
                   <p className="text-white font-medium">Power Infrastructure & Monitoring</p>
@@ -38,9 +38,9 @@ export default function Home() {
             </Link>
 
             {/* Industrial Valves Column */}
-            <Link href="/industrial-valves" className="flex flex-col bg-gradient-to-b from-blue-50 to-white p-4 md:p-6 rounded-xl hover:shadow-xl transition-shadow cursor-pointer">
+            <Link href="/industrial-valves" className="flex flex-col bg-gradient-to-b from-blue-50 to-white p-4 md:p-6 rounded-xl shadow-md hover:shadow-2xl transition-all duration-300 cursor-pointer hover:scale-[1.02] hover:border-blue-300 border-2 border-transparent">
               <div className="mb-4 md:mb-6 text-center min-h-0 md:min-h-[180px] flex flex-col">
-                <h2 className="section-heading blue text-blue-700 text-xl md:text-2xl">
+                <h2 className="section-heading blue text-blue-700 text-xl md:text-2xl transition-colors duration-300 hover:text-blue-800">
                   Control, Regulating, Safety & On/Off Industrial Valves
                 </h2>
                 <p className="text-gray-700 text-sm md:text-lg mt-3 text-justify flex-grow">
@@ -49,13 +49,13 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 h-[200px] md:h-[300px]">
+              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 h-[200px] md:h-[300px] transition-transform duration-300 group-hover:scale-105">
                 <Image
                   src="/images/Picture 3 - Home - Valves.jpg"
                   width={600}
                   height={400}
                   alt="Industrial Valves"
-                  className="object-cover w-full h-full"
+                  className="object-cover w-full h-full transition-transform duration-300 hover:scale-110"
                 />
                 <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
                   <p className="text-white font-medium">Industrial Valve Systems</p>

@@ -6,7 +6,6 @@ import { ChevronRight } from "lucide-react"
 
 export default function NewsPage() {
   // This would typically come from a database or CMS
-  const today = "2025-04-28" // Today's date
   const newsItems = [
     {
       id: 6,
@@ -14,10 +13,10 @@ export default function NewsPage() {
       slug: "enviroflex-oil-treatment-technologies",
       date: "2025-11-28",
       excerpt:
-        "Enviroflex Altöltechnik GmbH is a leading provider of turnkey solutions for the re-refining of used motor and industrial lubricants.",
+        "Incepand cu Noiembrie 2025, pachetul nostru de produse pentru mentenanta echipamentelor din statiile de transformare si nu numai, se imbogateste cu produsele Enviroflex GmbH.",
       category: "Energy Solutions",
-      image: "/documents/ENVIROFLEX/main-picture-enviroflex.png",
-      featured: false,
+      image: "/images/enviroflex/poza-1-enviroflex.png",
+      featured: true,
       readTime: 5,
     },
     {
@@ -26,9 +25,9 @@ export default function NewsPage() {
       slug: "abo-valve-butterfly-valves",
       date: "2025-11-28",
       excerpt:
-        "ABO Valve is the largest manufacturer of butterfly valves in the Czech Republic, providing high-quality industrial valve solutions with European engineering tradition.",
+        "Gama noastra de produse din domeniul robinetilor industriali devine mai bogata prin inceperea colaborarii cu cel mai mare producator ceh de vane fluture, ABO Valve sro.",
       category: "Industrial Valves",
-      image: "/documents/ABO/main-picture-abo.png",
+      image: "/images/abo/poza-1-abo.png",
       featured: false,
       readTime: 4,
     },
@@ -41,7 +40,7 @@ export default function NewsPage() {
         "In perioada 14 – 20 iunie 2025, autobuzul de prezentare al partenerului nostru – Omicron Electronics GmbH, s-a aflat pe teritoriul Romaniei pentru un turneu de prezentare a noii truse de testare relee de protectie – CMC 500.",
       category: "Industrial Valves INFO",
       image: "/revizuirepaginawebfirsttech-30-iulie/1 roadshow.JPG",
-      featured: true,
+      featured: false,
       readTime: 6, // 6 minutes read time
     },
     {
@@ -59,7 +58,7 @@ export default function NewsPage() {
       id: 2,
       title: "Inepro Metering news",
       slug: "inepro-metering-news",
-      date: today,
+      date: "2024-07-15",
       excerpt: "Our partner Inepro Metering is preparing to launch a new metering solution - PRO380-Eichrecht.",
       category: "Product News",
       image: "/images/news/inepro-main.jpeg",
@@ -70,7 +69,7 @@ export default function NewsPage() {
       id: 1,
       title: "Omicron Electronics GmbH - Partner at FOREN 2024",
       slug: "omicron-electronics-gmbh-partner-at-foren-2024",
-      date: today,
+      date: "2024-06-19",
       excerpt:
         "Firsttech SRL participated together with our main partner – Omicron Electronics GmbH at the most important regional conference – FOREN 2024.",
       category: "Partnership",
@@ -80,8 +79,13 @@ export default function NewsPage() {
     },
   ]
 
-  const featuredArticle = newsItems.find((item) => item.featured)
-  const regularArticles = newsItems.filter((item) => !item.featured)
+  // Sort news items by date in descending order (newest first)
+  const sortedNewsItems = [...newsItems].sort((a, b) => {
+    return new Date(b.date).getTime() - new Date(a.date).getTime()
+  })
+
+  const featuredArticle = sortedNewsItems.find((item) => item.featured)
+  const regularArticles = sortedNewsItems.filter((item) => !item.featured)
 
   return (
     <div className="py-8 md:py-12 bg-gradient-to-b from-[#d8e0e9]/50 to-white">

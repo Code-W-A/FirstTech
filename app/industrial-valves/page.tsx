@@ -20,7 +20,7 @@ export default function IndustrialValvesPage() {
       <section className="w-full py-4 md:py-12">
         <div className="container px-4 md:px-6">
           <div className="max-w-4xl mx-auto">
-            <div className="flex flex-col bg-gradient-to-b from-blue-50 to-white p-4 md:p-6 rounded-xl">
+            <div className="flex flex-col bg-gradient-to-b from-blue-50 to-white p-4 md:p-6 rounded-xl shadow-lg border-2 border-transparent hover:border-blue-200 transition-all duration-300">
               <div className="mb-4 md:mb-6 text-center min-h-0 md:min-h-[180px] flex flex-col">
                 <h2 className="section-heading blue text-blue-700 text-xl md:text-2xl">
                   Control, Regulating, Safety & On/Off Industrial Valves
@@ -31,13 +31,13 @@ export default function IndustrialValvesPage() {
                 </p>
               </div>
 
-              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-4 md:mb-8 h-[200px] md:h-[300px]">
+              <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-4 md:mb-8 h-[200px] md:h-[300px] transition-transform duration-300 hover:scale-[1.01]">
                 <Image
                   src="/images/Picture 3 - Home - Valves.jpg"
                   width={600}
                   height={400}
                   alt="Industrial Valves"
-                  className="object-cover w-full h-full"
+                  className="object-cover w-full h-full transition-transform duration-500 hover:scale-105"
                 />
                 <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
                   <p className="text-white font-medium">Industrial Valve Systems</p>

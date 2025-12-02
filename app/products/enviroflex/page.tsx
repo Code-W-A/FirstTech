@@ -35,72 +35,98 @@ export default function EnviroflexPage() {
           </div>
 
           <div className="prose max-w-none border-b border-gray-200 pb-8">
-            <h2 className="text-2xl font-semibold mb-4 text-shadow-strong">Welcome to ENVIROFLEX</h2>
             <p className="text-justify text-shadow-light">
               Enviroflex Altöltechnik GmbH is a leading provider of turnkey solutions for the re-refining of used motor
-              and industrial lubricants. Our advanced systems include water and light fuel separation by Distillation
-              Towers, multi-stage Wiped Film or Short Path Evaporation under high vacuum (up to 0.1 mbar a), and final
-              decolorization and purification using reactivable Activated Bauxite Polishing Units.
+              and industrial lubricants. Our advanced systems include:
             </p>
 
-            <p className="text-justify text-shadow-light">
-              We are one of the few companies manufacturing oil polishing units for both black base oils (POLISHLUBE) and
-              transformer oils (REGENX), using reactivable bauxite that can be regenerated hundreds of times. We also
-              supply mixed and formulated Adsorbents for various applications.
-            </p>
+            <ul className="space-y-2 mb-4">
+              <li className="flex items-start gap-2">
+                <span className="text-shadow-light mt-0.5">•</span>
+                <span className="text-justify text-shadow-light">
+                  Water and light fuel separation by Distillation Towers
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-shadow-light mt-0.5">•</span>
+                <span className="text-justify text-shadow-light">
+                  Multi-stage Wiped Film or Short Path Evaporation under high vacuum (up to 0.1 mbar a)
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-shadow-light mt-0.5">•</span>
+                <span className="text-justify text-shadow-light">
+                  Final decolorization and purification using reactivable Activated Bauxite Polishing Units by
+                  reactivable Activated Bauxite (TURBOSORB)
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-shadow-light mt-0.5">•</span>
+                <span className="text-justify text-shadow-light">
+                  We are one of the few companies manufacturing oil polishing units for both black base oils
+                  (POLISHLUBE) and transformer oils (REGENX), using reactivable bauxite that can be regenerated hundreds
+                  of times. We also supply mixed and formulated Adsorbents for various applications.
+                </span>
+              </li>
+            </ul>
 
             <p className="text-justify text-shadow-light">
               Enviroflex Group is certified according to ISO 9001:2015 and HSE-MS standards. All our equipment is
               manufactured in compliance with CE regulations and relevant European safety and quality standards.
             </p>
 
-            <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">
-              Transformer Oil Purification & Regeneration Plant ReGenX/RePureX
-            </h3>
-            <p className="text-justify text-shadow-light mb-4">Stationary or Mobile solutions</p>
+            <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Products</h3>
 
-            <h4 className="text-lg font-semibold mt-6 mb-3 text-shadow-strong">Purification:</h4>
+            <h4 className="text-lg font-semibold mt-6 mb-3 text-shadow-strong">
+              Transformer Oil Purification & Regeneration Plant ReGenX/RePureX – Stationary or Mobile
+            </h4>
+            <p className="text-justify text-shadow-light mb-4 italic">
+              (Other applications – Base oil upgrade, Hydraulic oil regeneration, Diesel treatment, Paraffin
+              decolorization)
+            </p>
+
+            <p className="text-justify text-shadow-light font-semibold mt-4">Purification:</p>
             <ul className="space-y-2">
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">Capacity – 500…12000 l/h</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">Off-line / In-line versions</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">
                   Water, combustible gas & air, particulate matter and dirt removal
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">Tan Delta & Dielectric Strength improvement</span>
               </li>
             </ul>
 
-            <h4 className="text-lg font-semibold mt-6 mb-3 text-shadow-strong">Regeneration:</h4>
+            <p className="text-justify text-shadow-light font-semibold mt-4">Regeneration</p>
             <ul className="space-y-2">
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">
                   Regeneration of aged transformer oil to new condition according to IEC60422 & IEC60269
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">Reducing Power Factor and gassing tendency</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">
                   Removal & Reduction of Silicon, Acidity, Sulfur odor & Color content
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">Interfacial Tension & Oxidation stability</span>
               </li>
             </ul>
@@ -109,90 +135,89 @@ export default function EnviroflexPage() {
               Purification & regeneration plants can be delivered alone or combined.
             </p>
 
-            <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Used Lubricant RE-refinery ReLubeX</h3>
-            <p className="text-justify text-shadow-light mb-4">
-              Production of Base Lube Oil & Distilled Fuel from used motor oil & used lubricants
-            </p>
+            <h4 className="text-lg font-semibold mt-6 mb-3 text-shadow-strong">
+              Used Lubricant RE-refinery ReLubeX
+            </h4>
 
             <ul className="space-y-2">
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
+                <span className="text-justify text-shadow-light">
+                  Production of Base Lube Oil & Distilled Fuel from used motor oil & used lubricants
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">Base Oil with API Group II</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">
                   Extracting light fuel and heavy distilled fuel (Diesel)
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">
                   Heavy hydrocarbon Residue used at Asphalts Factories
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">
                   Evaporation/Distillation process under low & high vacuum by Vacuum distillation Towers & Short-path
                   Evaporators
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">
-                  Maximum base lube oil recovery up to 82%
+                  Different Base Oil viscosities by vacuum setting and several distillations Maximum base lube oil
+                  recovery up to 82%
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">High Vacuum Pressure, up to 0.3 mbar a</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">
                   Low evaporation temperature, Max. 310° C (preventing any cracking)
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Polishing/Decolorization by Activated Sorbent</span>
+                <span className="text-shadow-light mt-0.5">•</span>
+                <span className="text-justify text-shadow-light">Polishing/ Decolorization by Activated Sorbent</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">Sorbent Reactivation hundreds of times</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">
                   Different plant feed amount Capacities, 1 ton/day up to 100 ton/day
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">
-                  Product without any bad smell, Stable product, no color degradation, no emission
+                  Product without any bad smell, Stable product, no color degradation, no emission, usage of chemical
+                  scrubber, and activated carbon filter for preventing any air pollution
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <span className="text-shadow-light mt-0.5">•</span>
                 <span className="text-justify text-shadow-light">Short investment payback period (1-3 years)</span>
               </li>
             </ul>
 
-            <h3 className="text-xl font-semibold mt-8 mb-4 text-shadow-strong">Other Products</h3>
-            <ul className="space-y-2">
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">
-                  Combined Belt Filter Press & Belt Thickener for municipal and industrial Sludge Dewatering
-                </span>
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                <span className="text-justify text-shadow-light">Composting plants and accessories</span>
-              </li>
-            </ul>
+            <h4 className="text-lg font-semibold mt-6 mb-3 text-shadow-strong">Other products</h4>
+            <p className="text-justify text-shadow-light mb-2">
+              Combined Belt Filter Press & Belt Thickener for municipal and industrial Sludge Dewatering
+            </p>
+            <p className="text-justify text-shadow-light">Composting plants and accessories</p>
           </div>
 
           {/* Additional Documentation */}
@@ -217,10 +242,10 @@ export default function EnviroflexPage() {
           </div>
 
           <div className="mt-8">
-            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact us for ENVIROFLEX Solutions</h3>
+            <h3 className="text-xl font-semibold mb-4 text-shadow-strong">Contact us for ENVIROFLEX solutions</h3>
             <p className="mb-6 text-justify text-shadow-light">
-              For more information about ENVIROFLEX products and their applications, please contact our technical team.
-              We can provide you with comprehensive product documentation, technical specifications, and customized
+              For more information about ENVIROFLEX Valves products and their applications, please contact our technical
+              team. We can provide you with comprehensive product documentation, technical specifications, and customized
               solutions based on your specific requirements.
             </p>
 

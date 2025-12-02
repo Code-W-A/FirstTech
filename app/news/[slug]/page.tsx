@@ -12,6 +12,7 @@ export default function NewsArticlePage() {
   const [modalImage, setModalImage] = useState<{ src: string; alt: string } | null>(null)
 
   // This would typically come from a database or CMS
+  // News items sorted by date in descending order (newest first)
   const newsItems = [
     {
       id: 6,
@@ -23,49 +24,20 @@ export default function NewsArticlePage() {
         {
           type: "text",
           value:
-            "Enviroflex Altöltechnik GmbH is a leading provider of turnkey solutions for the re-refining of used motor and industrial lubricants.",
+            "Incepand cu Noiembrie 2025, pachetul nostru de produse pentru mentenanta echipamentelor din statiile de transformare si nu numai, se imbogateste cu produsele Enviroflex GmbH. Activitatea principala consta in furnizarea de statii fixe sau mobile pentru regenerarea uleiurilor, reespectiv statii pentru rerafinarea uleiurilor. Mai multe detalii regasiti accesand pagina dedicata producatorului german Enviroflex din site-ul nostru sau accesand site-ul acestuia https://enviroflex.at/. Din sectiunea \"About\" a site-ului puteti descarca fisierul \"Overview Energy\" in care regasiti prezentari pentru toti partenerii nostri.",
         },
         {
-          type: "image",
-          src: "/documents/ENVIROFLEX/main-picture-enviroflex.png",
-          alt: "ENVIROFLEX Oil Treatment Systems",
-        },
-        {
-          type: "text",
-          value:
-            "Our advanced systems include:\n\n• Water and light fuel separation by Distillation Towers\n• Multi-stage Wiped Film or Short Path Evaporation under high vacuum (up to 0.1 mbar a)\n• Final decolorization and purification using reactivable Activated Bauxite Polishing Units by reactivable Activated Bauxite (TURBOSORB)\n• We are one of the few companies manufacturing oil polishing units for both black base oils (POLISHLUBE) and transformer oils (REGENX), using reactivable bauxite that can be regenerated hundreds of times. We also supply mixed and formulated Adsorbents for various applications.\n\nEnviroflex Group is certified according to ISO 9001:2015 and HSE-MS standards. All our equipment is manufactured in compliance with CE regulations and relevant European safety and quality standards.",
-        },
-        {
-          type: "heading",
-          value: "Transformer Oil Purification & Regeneration Plant ReGenX/RePureX – Stationary or Mobile",
-        },
-        {
-          type: "text",
-          value:
-            "Other applications – Base oil upgrade, Hydraulic oil regeneration, Diesel treatment, Paraffin decolorization\n\nPurification:\n• Capacity – 500…12000 l/h\n• Off-line / In-line versions\n• Water, combustible gas & air, particulate matter and dirt removal\n• Tan Delta & Dielectric Strength improvement\n\nRegeneration:\n• Regeneration of aged transformer oil to new condition according to IEC60422 & IEC60269\n• Reducing Power Factor and gassing tendency\n• Removal & Reduction of Silicon, Acidity, Sulfur odor & Color content\n• Interfacial Tension & Oxidation stability\n\nPurification & regeneration plants can be delivered alone or combined.",
-        },
-        {
-          type: "image",
-          src: "/images/testing-equipment.png",
-          alt: "ReGenX/RePureX System",
-        },
-        {
-          type: "heading",
-          value: "Used Lubricant RE-refinery ReLubeX",
-        },
-        {
-          type: "text",
-          value:
-            "Production of Base Lube Oil & Distilled Fuel from used motor oil & used lubricants\n\n• Base Oil with API Group II\n• Extracting light fuel and heavy distilled fuel (Diesel)\n• Heavy hydrocarbon Residue used at Asphalts Factories\n• Evaporation/Distillation process under low & high vacuum by Vacuum distillation Towers & Short-path Evaporators\n• Different Base Oil viscosities by vacuum setting and several distillations Maximum base lube oil recovery up to 82%\n• High Vacuum Pressure, up to 0.3 mbar a\n• Low evaporation temperature, Max. 310° C (preventing any cracking)\n• Polishing/ Decolorization by Activated Sorbent\n• Sorbent Reactivation hundreds of times\n• Different plant feed amount Capacities, 1 ton/day up to 100 ton/day\n• Product without any bad smell, Stable product, no color degradation, no emission, usage of chemical scrubber, and activated carbon filter for preventing any air pollution\n• Short investment payback period (1-3 years)",
-        },
-        {
-          type: "heading",
-          value: "Other Products",
-        },
-        {
-          type: "text",
-          value:
-            "Combined Belt Filter Press & Belt Thickener for municipal and industrial Sludge Dewatering\nComposting plants and accessories",
+          type: "images",
+          images: [
+            {
+              src: "/images/enviroflex/poza-1-enviroflex.png",
+              alt: "ENVIROFLEX Oil Treatment Systems",
+            },
+            {
+              src: "/images/enviroflex/poza-2-enviroflex.png",
+              alt: "ENVIROFLEX Regeneration Equipment",
+            },
+          ],
         },
         {
           type: "pdfs",
@@ -87,14 +59,14 @@ export default function NewsArticlePage() {
         {
           type: "text",
           value:
-            "For more information about ENVIROFLEX products and their applications, please contact our technical team. We can provide you with comprehensive product documentation, technical specifications, and customized solutions based on your specific requirements.\n\nContact: tehnic@firsttech.ro | +40726722011",
+            "Pentru mai multe informatii despre produsele ENVIROFLEX si aplicatiile lor, va rugam sa contactati echipa noastra tehnica. Va putem furniza documentatie completa a produselor, specificatii tehnice si solutii personalizate in functie de cerintele dumneavoastra specifice.\n\nContact: tehnic@firsttech.ro | +40726722011",
         },
       ],
       excerpt:
-        "Enviroflex Altöltechnik GmbH is a leading provider of turnkey solutions for the re-refining of used motor and industrial lubricants.",
+        "Incepand cu Noiembrie 2025, pachetul nostru de produse pentru mentenanta echipamentelor din statiile de transformare si nu numai, se imbogateste cu produsele Enviroflex GmbH.",
       category: "Energy Solutions",
-      image: "/documents/ENVIROFLEX/main-picture-enviroflex.png",
-      featured: false,
+      image: "/images/enviroflex/poza-1-enviroflex.png",
+      featured: true,
     },
     {
       id: 5,
@@ -106,55 +78,12 @@ export default function NewsArticlePage() {
         {
           type: "text",
           value:
-            "ABO Valve is the largest manufacturer of butterfly valves in the Czech Republic. We are shaping the future and operation of many industries involving the regulation of water, air, oil, fuel or chemicals.",
+            "Gama noastra de produse din domeniul robinetilor industriali devine mai bogata prin inceperea colaborarii cu cel mai mare producator ceh de vane fluture, ABO Valve sro. Astfel, robineti fluture centrici, bicentrici sau triplu excentric in gama de diametre DN32-2200mm, pentru PN6-40bar/Class150-300, diverse materiale si forme constructive (Wafer-Lug-Flanse). Mai multe detalii regasiti accesand pagina dedicata producatorului ceh din site-ul nostru. Din sectiunea \"About\" a site-ului puteti descarca fisierul \"Overview Industrial Valves\" in care regasiti prezentari pentru toti partenerii nostri.",
         },
         {
           type: "image",
-          src: "/documents/ABO/main-picture-abo.png",
+          src: "/images/abo/poza-1-abo.png",
           alt: "ABO Valve Industrial Solutions",
-        },
-        {
-          type: "text",
-          value:
-            "The high quality of our products and individual expert solutions for each customer, including thorough and prompt advice and communication, is our priority. Our company's most important goal is to build the trust of our customers for whom we will be the clear and only choice.\n\nABO Valves is a certified company ISO9001/14001/45001, our products come with CE, API, ATEX, etc certification.",
-        },
-        {
-          type: "heading",
-          value: "Multi-industry butterfly valve solutions",
-        },
-        {
-          type: "text",
-          value:
-            "Our products are effectively used in many areas comprehending:\nWaste- Potable-Heating water, Petroleum products, Fuel, Oil, Oil derivatives, Pulp, Paper stock, Gas, Steam, Condensate, Air, Bitumen, Beverage and Food, Sea water, etc.",
-        },
-        {
-          type: "heading",
-          value: "Product Range",
-        },
-        {
-          type: "text",
-          value:
-            "Centric butterfly valves (Series 500/600/900) soft seat(class A) - bidirectional\n• Connection Waffer/LUG/Flanges – DN32-2200 - PN6/10/16/class 150 - Tmax 200°C\n• Body GG25/GGG40/A216WCB/CF8M/LCC/C95500/C95800 - Disc CF8/CF8M/Brass/GGG40/etc\n• Seat (class A) – NBR/EPDM/PTFE/Silicon/Hypalon/Viton/etc",
-        },
-        {
-          type: "image",
-          src: "/images/valves.jpg",
-          alt: "ABO Valve Product Range",
-        },
-        {
-          type: "text",
-          value:
-            "Bi-centric butterfly valves (Series 2E) soft seat(class A), metal-metal seat(class C) - bidirectional\n• Connection Waffer/LUG/Flanges – DN50-600 - PN6/10/16/25/40/class 150/300 - Tmax 325°C\n• Body A216WCB/CF8M/LCC -Disc CF8/CF3M/CA-40 - Seat (class A/C) – R-PTFE/Inconnel\n\nBi-centric butterfly valves (Series 2E3) metal seat(class A) - bidirectional\n• Connection Waffer/LUG/Flanges – DN150-2000 - PN6/10/16/25/40 - Tmax 80°C\n• Body GGG40/GGG50 - Disc GGG40/GGG50 - Seat (class A) – 1.4301",
-        },
-        {
-          type: "text",
-          value:
-            "Triple eccentric butterfly valves (Series 3E) metal seat – unidirectional class A/B\n• Connection Waffer/LUG/Flanges – DN50-600 - PN6/10/16/25/40/class 150/300 - Tmax 500°C\n• Body A216WCB/CF8M/AISI316/LCC/etc - Disc stainless steel - Seat (class A) / stainless steel+graphite\n\nKnife Gate Valves (Series 200/300) soft seat (class A), metal seat(class C) - unidirectional\n• Connection Waffer/LUG – DN50-1200 - PN6/10/16 - Tmax 200°C\n• Body GG25/CF8M - Knife AISI304/316 - Seat (class A) / EPDM/NBR/Viton",
-        },
-        {
-          type: "text",
-          value:
-            "Swing Check Valves (Series 700/800) soft seat (class A), metal seat(class C) - unidirectional\n• Connection Waffer – DN50-1200 - PN6/10/16/25 - Tmax 125°C\n• Body GGG40/C95800 - Plate CF8/C95800 - Seat (class A) / EPDM/NBR/Lintegral\n\nOther Valves - SS Ball Valves (DN15-100) / Ball Check valves (DN25-400) / Diaphragm Valves (DN15-300) / Y strainer DN15-300)",
         },
         {
           type: "pdfs",
@@ -168,13 +97,13 @@ export default function NewsArticlePage() {
         {
           type: "text",
           value:
-            "For more information about ABO Valve products and their applications, please contact our technical team. We can provide you with comprehensive product documentation, technical specifications, and customized solutions based on your specific requirements.\n\nContact: office@firsttech.ro | +40723229022",
+            "Pentru mai multe informatii despre produsele ABO Valve si aplicatiile lor, va rugam sa contactati echipa noastra de vanzari. Va putem furniza documentatie completa a produselor, specificatii tehnice si solutii personalizate in functie de cerintele dumneavoastra specifice.\n\nContact: office@firsttech.ro | +40723229022",
         },
       ],
       excerpt:
-        "ABO Valve is the largest manufacturer of butterfly valves in the Czech Republic, providing high-quality industrial valve solutions with European engineering tradition.",
+        "Gama noastra de produse din domeniul robinetilor industriali devine mai bogata prin inceperea colaborarii cu cel mai mare producator ceh de vane fluture, ABO Valve sro.",
       category: "Industrial Valves",
-      image: "/documents/ABO/main-picture-abo.png",
+      image: "/images/abo/poza-1-abo.png",
       featured: false,
     },
     {
@@ -219,7 +148,7 @@ export default function NewsArticlePage() {
         "In perioada 14 – 20 iunie 2025, autobuzul de prezentare al partenerului nostru – Omicron Electronics GmbH, s-a aflat pe teritoriul Romaniei pentru un turneu de prezentare a noii truse de testare relee de protectie – CMC 500.",
       category: "Industrial Valves INFO",
       image: "/revizuirepaginawebfirsttech-30-iulie/1 roadshow.JPG",
-      featured: true,
+      featured: false,
     },
     {
       id: 3,
