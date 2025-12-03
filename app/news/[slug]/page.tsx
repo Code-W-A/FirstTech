@@ -39,28 +39,8 @@ export default function NewsArticlePage() {
             },
           ],
         },
-        {
-          type: "pdfs",
-          pdfs: [
-            {
-              title: "ReGenX Product Information",
-              url: "/documents/ENVIROFLEX/ReGenX.pdf",
-            },
-            {
-              title: "RePureX Product Information",
-              url: "/documents/ENVIROFLEX/RePureX.pdf",
-            },
-            {
-              title: "Used-Lubricant Re-refinery Solutions",
-              url: "/documents/ENVIROFLEX/Used-Lubricant Re-refinery.pdf",
-            },
-          ],
-        },
-        {
-          type: "text",
-          value:
-            "Pentru mai multe informatii despre produsele ENVIROFLEX si aplicatiile lor, va rugam sa contactati echipa noastra tehnica. Va putem furniza documentatie completa a produselor, specificatii tehnice si solutii personalizate in functie de cerintele dumneavoastra specifice.\n\nContact: tehnic@firsttech.ro | +40726722011",
-        },
+   
+     
       ],
       excerpt:
         "Incepand cu Noiembrie 2025, pachetul nostru de produse pentru mentenanta echipamentelor din statiile de transformare si nu numai, se imbogateste cu produsele Enviroflex GmbH.",
@@ -85,20 +65,7 @@ export default function NewsArticlePage() {
           src: "/images/abo/poza-1-abo.png",
           alt: "ABO Valve Industrial Solutions",
         },
-        {
-          type: "pdfs",
-          pdfs: [
-            {
-              title: "ABO Valves Complete Catalogue",
-              url: "/documents/ABO/ABO Valves catalogue.pdf",
-            },
-          ],
-        },
-        {
-          type: "text",
-          value:
-            "Pentru mai multe informatii despre produsele ABO Valve si aplicatiile lor, va rugam sa contactati echipa noastra de vanzari. Va putem furniza documentatie completa a produselor, specificatii tehnice si solutii personalizate in functie de cerintele dumneavoastra specifice.\n\nContact: office@firsttech.ro | +40723229022",
-        },
+     
       ],
       excerpt:
         "Gama noastra de produse din domeniul robinetilor industriali devine mai bogata prin inceperea colaborarii cu cel mai mare producator ceh de vane fluture, ABO Valve sro.",

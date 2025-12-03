@@ -30,7 +30,7 @@ export default function AboValvePage() {
           {/* Main Image */}
           <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-8 h-[300px] md:h-[400px]">
             <Image
-              src="/documents/ABO/main-picture-abo.png"
+              src="/images/abo/poza-1-abo.png"
               fill
               alt="ABO Valve Industrial Solutions"
               className="object-contain"

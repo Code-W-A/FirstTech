@@ -24,14 +24,24 @@ export default function EnviroflexPage() {
             </p>
           </div>
 
-          {/* Main Image */}
-          <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 mb-8 h-[300px] md:h-[400px]">
-            <Image
-              src="/documents/ENVIROFLEX/main-picture-enviroflex.png"
-              fill
-              alt="ENVIROFLEX Oil Treatment Systems"
-              className="object-contain"
-            />
+          {/* Main Images */}
+          <div className="space-y-6 mb-8">
+            <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 h-[300px] md:h-[400px]">
+              <Image
+                src="/images/enviroflex/poza-1-enviroflex.png"
+                fill
+                alt="ENVIROFLEX Oil Treatment Systems"
+                className="object-contain"
+              />
+            </div>
+            <div className="relative rounded-lg overflow-hidden shadow-lg border border-gray-200 h-[300px] md:h-[400px]">
+              <Image
+                src="/images/enviroflex/poza-2-enviroflex.png"
+                fill
+                alt="ENVIROFLEX Regeneration Equipment"
+                className="object-contain"
+              />
+            </div>
           </div>
 
           <div className="prose max-w-none border-b border-gray-200 pb-8">
